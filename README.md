@@ -18,9 +18,10 @@ Recorded ETH/USDC bars and synthetic wallet fills in the local demo. [Desktop vi
 
 ## Why Lumen
 
-- **Bring your own history.** Pass OHLCV bars to a chart, then append new bars or replace the latest one as trades arrive. The renderer runs in the browser.
-- **Read trades in context.** Click a wallet marker to inspect individual fills. Open a wallet-flow pane alongside volume, RSI or a moving average.
-- **Test an idea on the same data.** Draw levels, replay bars, run a local backtest or place a paper order. Share a chart state with a tool through typed JSON commands.
+- **Fast, lightweight startup.** First mount is ~39.6 KB gzip with a Rust/WASM engine running directly in the browser—no heavy iframe, no server round-trip, and smooth interaction on desktop and mobile.
+- **100% customizable, zero vendor lock-in.** MIT-licensed full source code you actually own. Customize themes, multi-pane layouts, canvas overlays, custom indicators, plugins, and Pine-compatible scripts without fighting a closed-source iframe or watermark.
+- **Built for real trading & on-chain workflows.** Stream your own OHLCV data, inspect wallet fills and wallet-flow panes alongside 100 built-in indicators, draw levels, replay bars, run local backtests, or place paper orders—all in one surface.
+- **AI-native chart control.** Drive the chart programmatically with typed JSON commands (`chart.exec()`), cross-window `agentBridge`, or a local CLI relay—so AI agents can read state, add indicators, draw levels, run backtests, and capture screenshots out of the box.
 
 <a id="gallery"></a>
 
