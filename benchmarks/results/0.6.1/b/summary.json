@@ -1,0 +1,1983 @@
+{
+  "environment": {
+    "collectedAt": "2026-12-03T03:30:40.428Z",
+    "platform": "darwin",
+    "kernel": "27.2.0",
+    "architecture": "arm64",
+    "cpu": "Apple M4 Max",
+    "logicalCpuCount": 14,
+    "ramBytes": 38654705664,
+    "node": "22.23.2",
+    "chrome": "158.0.8127.89",
+    "channel": "chrome",
+    "playwright": "1.60.0",
+    "lightweightCharts": "5.3.0",
+    "viewport": [
+      1500,
+      1080
+    ],
+    "deviceScaleFactor": 1,
+    "headless": true,
+    "macOS": "27.2.1"
+  },
+  "protocol": {
+    "dataset": {
+      "seed": "0x4d724971",
+      "startUnixMs": 1760000040000,
+      "intervalMs": 60000,
+      "counts": [
+        10000,
+        100000
+      ]
+    },
+    "surface": {
+      "width": 1000,
+      "height": 480,
+      "plotWidth": 928,
+      "initialCandles": 116
+    },
+    "interaction": {
+      "dragCssPx": 132,
+      "dragSteps": 12,
+      "wheelInDeltaY": -100,
+      "wheelOutDeltaY": 100,
+      "wheelEventsPerDirection": 4
+    },
+    "feed": {
+      "sourceRateHz": 30,
+      "plannedEvents": 36,
+      "appendEvery": 3
+    }
+  },
+  "gzip": {
+    "lumen": {
+      "paths": [
+        "/lumen-adapter.mjs",
+        "/lumen/index.html",
+        "/lumen/market-metrics.mjs",
+        "/lumen/sdk.mjs"
+      ],
+      "bytes": 49637,
+      "productPaths": [
+        "/lumen/index.html",
+        "/lumen/market-metrics.mjs",
+        "/lumen/sdk.mjs"
+      ],
+      "productBytes": 48574
+    },
+    "direct": {
+      "paths": [
+        "/direct-adapter.mjs",
+        "/lumen/direct.mjs"
+      ],
+      "bytes": 44627,
+      "productPaths": [
+        "/lumen/direct.mjs"
+      ],
+      "productBytes": 43656
+    },
+    "lwc": {
+      "paths": [
+        "/lwc-adapter.mjs",
+        "/lwc/standalone.js"
+      ],
+      "bytes": 63537,
+      "productPaths": [
+        "/lwc/standalone.js"
+      ],
+      "productBytes": 62467
+    }
+  },
+  "grouped": [
+    {
+      "count": 10000,
+      "engine": "lumen",
+      "total": 5,
+      "successful": 5,
+      "failures": [],
+      "firstPaintMs": {
+        "n": 5,
+        "min": 33.199999997019766,
+        "median": 37.599999997019765,
+        "p95": 41.599999991059306,
+        "max": 41.599999991059306
+      },
+      "plotWidths": [
+        928
+      ],
+      "retainedJsMiB": {
+        "n": 5,
+        "min": 3.8349609375,
+        "median": 3.834972381591797,
+        "p95": 3.837207794189453,
+        "max": 3.837207794189453
+      },
+      "incrementalRetainedJsMiB": {
+        "n": 5,
+        "min": 1.7396202087402344,
+        "median": 1.7396316528320312,
+        "p95": 1.7418670654296875,
+        "max": 1.7418670654296875
+      },
+      "interactionFrameMs": {
+        "n": 165,
+        "min": 16.5,
+        "median": 16.69999999999999,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000068,
+        "under16_7Ms": 64,
+        "boundary16_7Ms": 91,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "interactionWallMs": {
+        "n": 5,
+        "min": 538.1089159999974,
+        "median": 541.4258329999975,
+        "p95": 552.661083,
+        "max": 552.661083
+      },
+      "interactionCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 23.90699999999999,
+          "median": 29.053,
+          "p95": 37.051,
+          "max": 37.051
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 4.440782026785946,
+          "median": 5.279139761695557,
+          "p95": 6.704108745793488,
+          "max": 6.704108745793488
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 8.676999999999998,
+          "median": 10.554999999999998,
+          "p95": 14.095999999999997,
+          "max": 14.095999999999997
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0.49899999999999944,
+          "median": 0.5510000000000012,
+          "p95": 0.6370000000000005,
+          "max": 0.6370000000000005
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 42.426,
+          "median": 50.599999999999994,
+          "p95": 62.94999999999999,
+          "max": 62.94999999999999
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 7.8807302575990565,
+          "median": 9.194385156155823,
+          "p95": 11.39034426999811,
+          "max": 11.39034426999811
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 27.357999999999993,
+          "median": 31.257999999999342,
+          "p95": 46.761999999999986,
+          "max": 46.761999999999986
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "interactionRanges": [
+        {
+          "round": 1,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 2,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 3,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 4,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 5,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        }
+      ],
+      "feedFrameMs": {
+        "n": 370,
+        "min": 16.5,
+        "median": 16.69999999999999,
+        "p95": 16.700000000000045,
+        "max": 16.800000000000182,
+        "under16_7Ms": 140,
+        "boundary16_7Ms": 213,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "feedRenderLagMs": {
+        "n": 5,
+        "min": 18.39990234375,
+        "median": 20.099853515625,
+        "p95": 22.5,
+        "max": 22.5
+      },
+      "feedDelivered": {
+        "n": 5,
+        "min": 36,
+        "median": 36,
+        "p95": 36,
+        "max": 36
+      },
+      "feedReceivedWithinWindow": {
+        "n": 5,
+        "min": 35,
+        "median": 35,
+        "p95": 35,
+        "max": 35
+      },
+      "feedObservedQuoteValues": {
+        "n": 5,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "feedSourceScheduleMs": {
+        "n": 5,
+        "min": 1203.099853515625,
+        "median": 1204.39990234375,
+        "p95": 1204.699951171875,
+        "max": 1204.699951171875
+      },
+      "feedTimesMs": {
+        "n": 5,
+        "min": 1223.099853515625,
+        "median": 1224.89990234375,
+        "p95": 1225.699951171875,
+        "max": 1225.699951171875
+      },
+      "feedCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 54.28300000000001,
+          "median": 82.91000000000001,
+          "p95": 123.93099999999998,
+          "max": 123.93099999999998
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 4.419171358063091,
+          "median": 6.744737459678886,
+          "p95": 10.062378170635819,
+          "max": 10.062378170635819
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 21.27,
+          "median": 32.003,
+          "p95": 49.282999999999994,
+          "max": 49.282999999999994
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 6.519999999999998,
+          "median": 10.769999999999998,
+          "p95": 16.669999999999998,
+          "max": 16.669999999999998
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 102.93399999999997,
+          "median": 145.554,
+          "p95": 211.737,
+          "max": 211.737
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 8.379842392109243,
+          "median": 11.840833629310099,
+          "p95": 17.19164508247264,
+          "max": 17.19164508247264
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 63.40900000000005,
+          "median": 85.99399999999999,
+          "p95": 135.70899999999986,
+          "max": 135.70899999999986
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "count": 10000,
+      "engine": "direct",
+      "total": 5,
+      "successful": 5,
+      "failures": [],
+      "firstPaintMs": {
+        "n": 5,
+        "min": 18.19999998807907,
+        "median": 22.899999994039533,
+        "p95": 33.2000000089407,
+        "max": 33.2000000089407
+      },
+      "plotWidths": [
+        928
+      ],
+      "retainedJsMiB": {
+        "n": 5,
+        "min": 2.4508209228515625,
+        "median": 2.4508209228515625,
+        "p95": 2.4508209228515625,
+        "max": 2.4508209228515625
+      },
+      "incrementalRetainedJsMiB": {
+        "n": 5,
+        "min": 0.3554801940917969,
+        "median": 0.3554801940917969,
+        "p95": 0.3554801940917969,
+        "max": 0.3554801940917969
+      },
+      "interactionFrameMs": {
+        "n": 165,
+        "min": 16.5,
+        "median": 16.69999999999999,
+        "p95": 16.700000000000045,
+        "max": 16.800000000000068,
+        "under16_7Ms": 63,
+        "boundary16_7Ms": 96,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "interactionWallMs": {
+        "n": 5,
+        "min": 541.0536670000001,
+        "median": 546.8874580000047,
+        "p95": 549.7437079999982,
+        "max": 549.7437079999982
+      },
+      "interactionCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 28.400999999999996,
+          "median": 30.327000000000005,
+          "p95": 36.269000000000005,
+          "max": 36.269000000000005
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 5.166225567787688,
+          "median": 5.525315172389208,
+          "p95": 6.703401568480636,
+          "max": 6.703401568480636
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 11.379,
+          "median": 12.714,
+          "p95": 15.024,
+          "max": 15.024
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0.44399999999999995,
+          "median": 0.589000000000001,
+          "p95": 0.7630000000000007,
+          "max": 0.7630000000000007
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 49.412000000000006,
+          "median": 52.443,
+          "p95": 64.5,
+          "max": 64.5
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 8.988188365040855,
+          "median": 9.554657684096915,
+          "p95": 11.921183411922053,
+          "max": 11.921183411922053
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 32.04600000000024,
+          "median": 35.76500000000004,
+          "p95": 43.05700000000012,
+          "max": 43.05700000000012
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "interactionRanges": [
+        {
+          "round": 1,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 2,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 3,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 4,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        },
+        {
+          "round": 5,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9868,
+            "to": 9983
+          },
+          "zoomedIn": {
+            "from": 9894,
+            "to": 9960
+          },
+          "final": {
+            "from": 9868,
+            "to": 9984
+          }
+        }
+      ],
+      "feedFrameMs": {
+        "n": 370,
+        "min": 16.5,
+        "median": 16.699999999999932,
+        "p95": 16.700000000000045,
+        "max": 16.800000000000068,
+        "under16_7Ms": 138,
+        "boundary16_7Ms": 220,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "feedRenderLagMs": {
+        "n": 5,
+        "min": 18.599853515625,
+        "median": 19.5,
+        "p95": 20.199951171875,
+        "max": 20.199951171875
+      },
+      "feedDelivered": {
+        "n": 5,
+        "min": 36,
+        "median": 36,
+        "p95": 36,
+        "max": 36
+      },
+      "feedReceivedWithinWindow": {
+        "n": 5,
+        "min": 35,
+        "median": 35,
+        "p95": 35,
+        "max": 35
+      },
+      "feedObservedQuoteValues": {
+        "n": 5,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "feedSourceScheduleMs": {
+        "n": 5,
+        "min": 1203.60009765625,
+        "median": 1204.39990234375,
+        "p95": 1205.099853515625,
+        "max": 1205.099853515625
+      },
+      "feedTimesMs": {
+        "n": 5,
+        "min": 1223.7001953125,
+        "median": 1224.199951171875,
+        "p95": 1224.800048828125,
+        "max": 1224.800048828125
+      },
+      "feedCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 63.83199999999999,
+          "median": 92.00699999999999,
+          "p95": 105.22700000000002,
+          "max": 105.22700000000002
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 5.197275322387069,
+          "median": 7.49138403510983,
+          "p95": 8.547643116993463,
+          "max": 8.547643116993463
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 25.259,
+          "median": 37.765,
+          "p95": 41.265,
+          "max": 41.265
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 7.814,
+          "median": 13.12,
+          "p95": 13.623,
+          "max": 13.623
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 116.80100000000002,
+          "median": 156.53500000000003,
+          "p95": 179.681,
+          "max": 179.681
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 9.51007261138821,
+          "median": 12.731863565680237,
+          "p95": 14.59557967921258,
+          "max": 14.59557967921258
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 71.68299999999972,
+          "median": 108.35600000000012,
+          "p95": 134.76900000000035,
+          "max": 134.76900000000035
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "count": 10000,
+      "engine": "lwc",
+      "total": 5,
+      "successful": 5,
+      "failures": [],
+      "firstPaintMs": {
+        "n": 5,
+        "min": 23.89999999701977,
+        "median": 35.89999999701977,
+        "p95": 36.70000000596046,
+        "max": 36.70000000596046
+      },
+      "plotWidths": [
+        928
+      ],
+      "retainedJsMiB": {
+        "n": 5,
+        "min": 10.524700164794922,
+        "median": 10.525470733642578,
+        "p95": 10.525882720947266,
+        "max": 10.525882720947266
+      },
+      "incrementalRetainedJsMiB": {
+        "n": 5,
+        "min": 8.429359436035156,
+        "median": 8.430130004882812,
+        "p95": 8.4305419921875,
+        "max": 8.4305419921875
+      },
+      "interactionFrameMs": {
+        "n": 165,
+        "min": 16.59999999999991,
+        "median": 16.69999999999999,
+        "p95": 16.700000000000045,
+        "max": 16.800000000000068,
+        "under16_7Ms": 63,
+        "boundary16_7Ms": 95,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "interactionWallMs": {
+        "n": 5,
+        "min": 541.9489160000012,
+        "median": 545.3916670000035,
+        "p95": 548.3417499999996,
+        "max": 548.3417499999996
+      },
+      "interactionCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 40.239,
+          "median": 43.39699999999999,
+          "p95": 69.654,
+          "max": 69.654
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 7.424869542501291,
+          "median": 7.9625064412459245,
+          "p95": 12.70266216278444,
+          "max": 12.70266216278444
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 25.121,
+          "median": 27.938000000000002,
+          "p95": 46.261,
+          "max": 46.261
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 68.52099999999999,
+          "median": 75.57700000000003,
+          "p95": 111.894,
+          "max": 111.894
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 12.643442578635923,
+          "median": 13.830558411746651,
+          "p95": 20.405887386834962,
+          "max": 20.405887386834962
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 48.00199999999988,
+          "median": 51.574999999999704,
+          "p95": 67.11700000000009,
+          "max": 67.11700000000009
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "interactionRanges": [
+        {
+          "round": 1,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9870,
+            "to": 9985
+          },
+          "zoomedIn": {
+            "from": 9889,
+            "to": 9967
+          },
+          "final": {
+            "from": 9868,
+            "to": 9987
+          }
+        },
+        {
+          "round": 2,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9870,
+            "to": 9985
+          },
+          "zoomedIn": {
+            "from": 9889,
+            "to": 9967
+          },
+          "final": {
+            "from": 9868,
+            "to": 9987
+          }
+        },
+        {
+          "round": 3,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9870,
+            "to": 9985
+          },
+          "zoomedIn": {
+            "from": 9889,
+            "to": 9967
+          },
+          "final": {
+            "from": 9868,
+            "to": 9987
+          }
+        },
+        {
+          "round": 4,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9870,
+            "to": 9985
+          },
+          "zoomedIn": {
+            "from": 9889,
+            "to": 9967
+          },
+          "final": {
+            "from": 9868,
+            "to": 9987
+          }
+        },
+        {
+          "round": 5,
+          "initial": {
+            "from": 9884,
+            "to": 9999
+          },
+          "drag": {
+            "from": 9870,
+            "to": 9985
+          },
+          "zoomedIn": {
+            "from": 9889,
+            "to": 9967
+          },
+          "final": {
+            "from": 9868,
+            "to": 9987
+          }
+        }
+      ],
+      "feedFrameMs": {
+        "n": 372,
+        "min": 16.5,
+        "median": 16.699999999999932,
+        "p95": 16.799999999999955,
+        "max": 33.400000000000006,
+        "under16_7Ms": 144,
+        "boundary16_7Ms": 206,
+        "over25Ms": 1,
+        "over50Ms": 0
+      },
+      "feedRenderLagMs": {
+        "n": 5,
+        "min": 20.199951171875,
+        "median": 28.400146484375,
+        "p95": 30.89990234375,
+        "max": 30.89990234375
+      },
+      "feedDelivered": {
+        "n": 5,
+        "min": 36,
+        "median": 36,
+        "p95": 36,
+        "max": 36
+      },
+      "feedReceivedWithinWindow": {
+        "n": 5,
+        "min": 35,
+        "median": 35,
+        "p95": 35,
+        "max": 35
+      },
+      "feedObservedQuoteValues": {
+        "n": 5,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "feedSourceScheduleMs": {
+        "n": 5,
+        "min": 1204.10009765625,
+        "median": 1204.60009765625,
+        "p95": 1204.89990234375,
+        "max": 1204.89990234375
+      },
+      "feedTimesMs": {
+        "n": 5,
+        "min": 1224.699951171875,
+        "median": 1233.60009765625,
+        "p95": 1235.300048828125,
+        "max": 1235.300048828125
+      },
+      "feedCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 198.53099999999998,
+          "median": 213.92400000000004,
+          "p95": 265.293,
+          "max": 265.293
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 16.15259500041339,
+          "median": 17.28437679551975,
+          "p95": 21.422052416776857,
+          "max": 21.422052416776857
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 177.09799999999998,
+          "median": 192.66000000000003,
+          "p95": 237.10799999999998,
+          "max": 237.10799999999998
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 279.8590000000001,
+          "median": 300.907,
+          "p95": 376.73099999999994,
+          "max": 376.73099999999994
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 22.769487305361338,
+          "median": 24.31232572506806,
+          "p95": 30.420520816699877,
+          "max": 30.420520816699877
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 68.98199999999987,
+          "median": 77.80899999999991,
+          "p95": 94.63500000000025,
+          "max": 94.63500000000025
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "count": 100000,
+      "engine": "lumen",
+      "total": 5,
+      "successful": 5,
+      "failures": [],
+      "firstPaintMs": {
+        "n": 5,
+        "min": 35.79999999105931,
+        "median": 40.29999999105931,
+        "p95": 47.400000002980235,
+        "max": 47.400000002980235
+      },
+      "plotWidths": [
+        928
+      ],
+      "retainedJsMiB": {
+        "n": 5,
+        "min": 21.00048065185547,
+        "median": 21.002613067626953,
+        "p95": 21.002613067626953,
+        "max": 21.002613067626953
+      },
+      "incrementalRetainedJsMiB": {
+        "n": 5,
+        "min": 10.321998596191406,
+        "median": 10.32400894165039,
+        "p95": 10.32400894165039,
+        "max": 10.32400894165039
+      },
+      "interactionFrameMs": {
+        "n": 165,
+        "min": 16.59999999999991,
+        "median": 16.69999999999999,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000068,
+        "under16_7Ms": 64,
+        "boundary16_7Ms": 92,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "interactionWallMs": {
+        "n": 5,
+        "min": 547.1215409999986,
+        "median": 547.596749999997,
+        "p95": 549.8359579999997,
+        "max": 549.8359579999997
+      },
+      "interactionCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 23.699000000000012,
+          "median": 39.938,
+          "p95": 47.304999999999986,
+          "max": 47.304999999999986
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 4.331147232502561,
+          "median": 7.29965775556991,
+          "p95": 8.603475147763984,
+          "max": 8.603475147763984
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 8.651,
+          "median": 15.771,
+          "p95": 18.767000000000003,
+          "max": 18.767000000000003
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0.44500000000000095,
+          "median": 0.6610000000000001,
+          "p95": 1.0790000000000002,
+          "max": 1.0790000000000002
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 41.897999999999975,
+          "median": 67.00199999999995,
+          "p95": 78.44099999999995,
+          "max": 78.44099999999995
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 7.657133497083931,
+          "median": 12.22528613212665,
+          "p95": 14.266255027285792,
+          "max": 14.266255027285792
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 25.108000000000352,
+          "median": 41.88700000000001,
+          "p95": 45.96800000000001,
+          "max": 45.96800000000001
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "interactionRanges": [
+        {
+          "round": 1,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 2,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 3,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 4,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 5,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        }
+      ],
+      "feedFrameMs": {
+        "n": 370,
+        "min": 16.5,
+        "median": 16.699999999999932,
+        "p95": 16.700000000000045,
+        "max": 16.800000000000182,
+        "under16_7Ms": 142,
+        "boundary16_7Ms": 210,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "feedRenderLagMs": {
+        "n": 5,
+        "min": 20.399658203125,
+        "median": 22.2998046875,
+        "p95": 24.399658203125,
+        "max": 24.399658203125
+      },
+      "feedDelivered": {
+        "n": 5,
+        "min": 36,
+        "median": 36,
+        "p95": 36,
+        "max": 36
+      },
+      "feedReceivedWithinWindow": {
+        "n": 5,
+        "min": 35,
+        "median": 35,
+        "p95": 35,
+        "max": 35
+      },
+      "feedObservedQuoteValues": {
+        "n": 5,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "feedSourceScheduleMs": {
+        "n": 5,
+        "min": 1200.400146484375,
+        "median": 1202.60009765625,
+        "p95": 1204.7001953125,
+        "max": 1204.7001953125
+      },
+      "feedTimesMs": {
+        "n": 5,
+        "min": 1224.699951171875,
+        "median": 1225.099853515625,
+        "p95": 1225.400146484375,
+        "max": 1225.400146484375
+      },
+      "feedCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 78.618,
+          "median": 124.91199999999999,
+          "p95": 136.806,
+          "max": 136.806
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 6.396600326286137,
+          "median": 10.15208410740955,
+          "p95": 11.101039064023821,
+          "max": 11.101039064023821
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 29.425,
+          "median": 47.525999999999996,
+          "p95": 50.24600000000001,
+          "max": 50.24600000000001
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 10.197999999999999,
+          "median": 15.604999999999999,
+          "p95": 18.205,
+          "max": 18.205
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 189.299,
+          "median": 257.5810000000001,
+          "p95": 270.24600000000004,
+          "max": 270.24600000000004
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 15.401944149757558,
+          "median": 20.934609777048323,
+          "p95": 21.928946120025305,
+          "max": 21.928946120025305
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 74.00300000000027,
+          "median": 126.30600000000047,
+          "p95": 140.35500000000002,
+          "max": 140.35500000000002
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "count": 100000,
+      "engine": "direct",
+      "total": 5,
+      "successful": 5,
+      "failures": [],
+      "firstPaintMs": {
+        "n": 5,
+        "min": 21.500000005960466,
+        "median": 24.700000000000003,
+        "p95": 28.299999997019768,
+        "max": 28.299999997019768
+      },
+      "plotWidths": [
+        928
+      ],
+      "retainedJsMiB": {
+        "n": 5,
+        "min": 11.035087585449219,
+        "median": 11.035087585449219,
+        "p95": 11.035087585449219,
+        "max": 11.035087585449219
+      },
+      "incrementalRetainedJsMiB": {
+        "n": 5,
+        "min": 0.35648345947265625,
+        "median": 0.35648345947265625,
+        "p95": 0.35648345947265625,
+        "max": 0.35648345947265625
+      },
+      "interactionFrameMs": {
+        "n": 165,
+        "min": 16.59999999999991,
+        "median": 16.69999999999999,
+        "p95": 16.799999999999955,
+        "max": 16.800000000000068,
+        "under16_7Ms": 67,
+        "boundary16_7Ms": 88,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "interactionWallMs": {
+        "n": 5,
+        "min": 540.1926249999997,
+        "median": 544.2787499999977,
+        "p95": 548.2549579999977,
+        "max": 548.2549579999977
+      },
+      "interactionCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 24.686,
+          "median": 30.171000000000003,
+          "p95": 43.35,
+          "max": 43.35
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 4.535543597834768,
+          "median": 5.50309660856731,
+          "p95": 7.942950624724332,
+          "max": 7.942950624724332
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 10.122000000000002,
+          "median": 12.367,
+          "p95": 18.419999999999998,
+          "max": 18.419999999999998
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0.3579999999999998,
+          "median": 0.6359999999999995,
+          "p95": 0.9449999999999996,
+          "max": 0.9449999999999996
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 42.892,
+          "median": 51.68100000000003,
+          "p95": 69.358,
+          "max": 69.358
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 7.896846839797585,
+          "median": 9.426453741253763,
+          "p95": 12.708354542782706,
+          "max": 12.708354542782706
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 28.52800000000011,
+          "median": 33.838999999999956,
+          "p95": 47.255999999999965,
+          "max": 47.255999999999965
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "interactionRanges": [
+        {
+          "round": 1,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 2,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 3,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 4,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        },
+        {
+          "round": 5,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99868,
+            "to": 99983
+          },
+          "zoomedIn": {
+            "from": 99894,
+            "to": 99960
+          },
+          "final": {
+            "from": 99868,
+            "to": 99984
+          }
+        }
+      ],
+      "feedFrameMs": {
+        "n": 370,
+        "min": 16.5,
+        "median": 16.699999999999932,
+        "p95": 16.700000000000045,
+        "max": 16.800000000000182,
+        "under16_7Ms": 140,
+        "boundary16_7Ms": 215,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "feedRenderLagMs": {
+        "n": 5,
+        "min": 17.7001953125,
+        "median": 19.60009765625,
+        "p95": 23.10009765625,
+        "max": 23.10009765625
+      },
+      "feedDelivered": {
+        "n": 5,
+        "min": 36,
+        "median": 36,
+        "p95": 36,
+        "max": 36
+      },
+      "feedReceivedWithinWindow": {
+        "n": 5,
+        "min": 35,
+        "median": 35,
+        "p95": 35,
+        "max": 35
+      },
+      "feedObservedQuoteValues": {
+        "n": 5,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "feedSourceScheduleMs": {
+        "n": 5,
+        "min": 1200.900146484375,
+        "median": 1204.300048828125,
+        "p95": 1205.2001953125,
+        "max": 1205.2001953125
+      },
+      "feedTimesMs": {
+        "n": 5,
+        "min": 1222.5,
+        "median": 1224.300048828125,
+        "p95": 1225.199951171875,
+        "max": 1225.199951171875
+      },
+      "feedCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 61.597999999999985,
+          "median": 69.48600000000002,
+          "p95": 92.84,
+          "max": 92.84
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 5.0106537481810225,
+          "median": 5.655671542845391,
+          "p95": 7.52286323856886,
+          "max": 7.52286323856886
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 24.276000000000007,
+          "median": 27.195000000000004,
+          "p95": 36.775999999999996,
+          "max": 36.775999999999996
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 7.88,
+          "median": 9.037,
+          "p95": 12.441,
+          "max": 12.441
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 103.938,
+          "median": 116.79000000000002,
+          "p95": 153.51599999999993,
+          "max": 153.51599999999993
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 8.454776604409872,
+          "median": 9.505884343449228,
+          "p95": 12.439464378846797,
+          "max": 12.439464378846797
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 72.57800000000003,
+          "median": 79.53699999999975,
+          "p95": 105.26799999999969,
+          "max": 105.26799999999969
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "count": 100000,
+      "engine": "lwc",
+      "total": 5,
+      "successful": 5,
+      "failures": [],
+      "firstPaintMs": {
+        "n": 5,
+        "min": 141.99999999403954,
+        "median": 154.79999999701977,
+        "p95": 157.5,
+        "max": 157.5
+      },
+      "plotWidths": [
+        928
+      ],
+      "retainedJsMiB": {
+        "n": 5,
+        "min": 85.88238906860352,
+        "median": 85.88310241699219,
+        "p95": 85.88310241699219,
+        "max": 85.88310241699219
+      },
+      "incrementalRetainedJsMiB": {
+        "n": 5,
+        "min": 75.20376968383789,
+        "median": 75.20449829101562,
+        "p95": 75.20453262329102,
+        "max": 75.20453262329102
+      },
+      "interactionFrameMs": {
+        "n": 166,
+        "min": 16.59999999999991,
+        "median": 16.699999999999932,
+        "p95": 16.700000000000045,
+        "max": 16.799999999999955,
+        "under16_7Ms": 62,
+        "boundary16_7Ms": 102,
+        "over25Ms": 0,
+        "over50Ms": 0
+      },
+      "interactionWallMs": {
+        "n": 5,
+        "min": 538.1443750000035,
+        "median": 547.1403339999997,
+        "p95": 552.3300420000014,
+        "max": 552.3300420000014
+      },
+      "interactionCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 40.72699999999998,
+          "median": 46.52,
+          "p95": 49.02399999999999,
+          "max": 49.02399999999999
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 7.443611349624977,
+          "median": 8.567703438445205,
+          "p95": 9.033265771418879,
+          "max": 9.033265771418879
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 28.467000000000006,
+          "median": 31.516000000000002,
+          "p95": 33.91000000000001,
+          "max": 33.91000000000001
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 92.11599999999999,
+          "median": 108.6,
+          "p95": 116.31799999999998,
+          "max": 116.31799999999998
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 16.835900092863568,
+          "median": 19.662156997065846,
+          "p95": 21.614645698006086,
+          "max": 21.614645698006086
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 37.92200000000001,
+          "median": 46.2349999999998,
+          "p95": 47.429000000000165,
+          "max": 47.429000000000165
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      },
+      "interactionRanges": [
+        {
+          "round": 1,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99870,
+            "to": 99985
+          },
+          "zoomedIn": {
+            "from": 99889,
+            "to": 99967
+          },
+          "final": {
+            "from": 99868,
+            "to": 99987
+          }
+        },
+        {
+          "round": 2,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99870,
+            "to": 99985
+          },
+          "zoomedIn": {
+            "from": 99889,
+            "to": 99967
+          },
+          "final": {
+            "from": 99868,
+            "to": 99987
+          }
+        },
+        {
+          "round": 3,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99870,
+            "to": 99985
+          },
+          "zoomedIn": {
+            "from": 99889,
+            "to": 99967
+          },
+          "final": {
+            "from": 99868,
+            "to": 99987
+          }
+        },
+        {
+          "round": 4,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99870,
+            "to": 99985
+          },
+          "zoomedIn": {
+            "from": 99889,
+            "to": 99967
+          },
+          "final": {
+            "from": 99868,
+            "to": 99987
+          }
+        },
+        {
+          "round": 5,
+          "initial": {
+            "from": 99884,
+            "to": 99999
+          },
+          "drag": {
+            "from": 99870,
+            "to": 99985
+          },
+          "zoomedIn": {
+            "from": 99889,
+            "to": 99967
+          },
+          "final": {
+            "from": 99868,
+            "to": 99987
+          }
+        }
+      ],
+      "feedFrameMs": {
+        "n": 124,
+        "min": 16.59999999999991,
+        "median": 50,
+        "p95": 100.10000000000014,
+        "max": 133.4000000000001,
+        "under16_7Ms": 10,
+        "boundary16_7Ms": 19,
+        "over25Ms": 93,
+        "over50Ms": 49
+      },
+      "feedRenderLagMs": {
+        "n": 5,
+        "min": 89.800048828125,
+        "median": 117.800048828125,
+        "p95": 149,
+        "max": 149
+      },
+      "feedDelivered": {
+        "n": 5,
+        "min": 36,
+        "median": 36,
+        "p95": 36,
+        "max": 36
+      },
+      "feedReceivedWithinWindow": {
+        "n": 5,
+        "min": 32,
+        "median": 33,
+        "p95": 33,
+        "max": 33
+      },
+      "feedObservedQuoteValues": {
+        "n": 5,
+        "min": 21,
+        "median": 22,
+        "p95": 26,
+        "max": 26
+      },
+      "feedSourceScheduleMs": {
+        "n": 5,
+        "min": 1200.599853515625,
+        "median": 1204.39990234375,
+        "p95": 1204.60009765625,
+        "max": 1204.60009765625
+      },
+      "feedTimesMs": {
+        "n": 5,
+        "min": 1294.39990234375,
+        "median": 1322.400146484375,
+        "p95": 1349.800048828125,
+        "max": 1349.800048828125
+      },
+      "feedCpuMs": {
+        "rendererTaskMs": {
+          "n": 5,
+          "min": 1257.3210000000001,
+          "median": 1278.54,
+          "p95": 1296.8580000000002,
+          "max": 1296.8580000000002
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "min": 95.26768815957205,
+          "median": 95.32059236486488,
+          "p95": 95.83916850829203,
+          "max": 95.83916850829203
+        },
+        "scriptMs": {
+          "n": 5,
+          "min": 1249.927,
+          "median": 1270.334,
+          "p95": 1287.741,
+          "max": 1287.741
+        },
+        "layoutMs": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "min": 2758.4129999999996,
+          "median": 2772.8109999999997,
+          "p95": 2873.8450000000003,
+          "max": 2873.8450000000003
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "min": 206.23283217943586,
+          "median": 209.21534067596457,
+          "p95": 214.22634563902062,
+          "max": 214.22634563902062
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "min": 36.83499999999995,
+          "median": 39.74900000000004,
+          "p95": 42.783000000000015,
+          "max": 42.783000000000015
+        },
+        "processIdChanges": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "p95": 0,
+          "max": 0
+        }
+      }
+    }
+  ]
+}

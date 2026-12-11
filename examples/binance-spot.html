@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Binance Spot snapshot · Lumen Chart</title>
+  <style>
+    :root { color-scheme: dark; background: #11151e; color: #e8edf7; font: 16px/1.5 system-ui, sans-serif; }
+    body { margin: 0; padding: clamp(1rem, 4vw, 3rem); }
+    main { max-width: 78rem; margin-inline: auto; }
+    h1 { margin: 0 0 .5rem; font-size: clamp(1.35rem, 4vw, 2rem); }
+    p { margin: .5rem 0; }
+    form { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: end; margin-top: 1.25rem; }
+    label { display: grid; gap: .25rem; }
+    select, button { font: inherit; min-height: 2.75rem; border: 1px solid #566178; border-radius: .45rem; padding: .35rem .75rem; }
+    button { background: #b3ead5; border-color: #b3ead5; color: #142520; font-weight: 650; cursor: pointer; }
+    button:disabled { opacity: .6; cursor: wait; }
+    a { color: #b3ead5; }
+    #status { min-height: 1.5em; margin-block: .75rem; }
+    #status[data-error] { color: #ffaea8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Binance Spot snapshot</h1>
+    <p>Read-only market data in UTC. The snapshot may include the current unfinished candle.</p>
+    <p>Choose Taker Buy or Taker Sell under the chart’s studies. Both series are in base-asset units.</p>
+    <form id="controls">
+      <label for="symbol">Market
+        <select id="symbol">
+          <option>BTCUSDT</option>
+          <option>ETHUSDT</option>
+          <option>SOLUSDT</option>
+        </select>
+      </label>
+      <label for="interval">Candle interval
+        <select id="interval">
+          <option value="1m">1 minute</option>
+          <option value="5m">5 minutes</option>
+          <option value="15m">15 minutes</option>
+          <option value="1h" selected>1 hour</option>
+          <option value="4h">4 hours</option>
+          <option value="1d">1 day</option>
+        </select>
+      </label>
+      <button type="submit" id="load">Load snapshot</button>
+    </form>
+    <p id="status" role="status">Select a market and load a snapshot.</p>
+    <div id="chart" hidden></div>
+    <p><a href="https://developers.binance.com/en/docs/catalog/core-trading-spot-trading/api/rest-api/market#klinecandlestick-data">Binance Spot K-line fields</a></p>
+  </main>
+  <script type="module">
+    import { createChart } from '../lib/sdk.mjs';
+
+    const duration = { '1m': 60_000, '5m': 300_000, '15m': 900_000,
+      '1h': 3_600_000, '4h': 14_400_000, '1d': 86_400_000 };
+    const pair = { BTCUSDT: 'BTC', ETHUSDT: 'ETH', SOLUSDT: 'SOL' };
+    const controls = document.querySelector('#controls');
+    const market = document.querySelector('#symbol');
+    const period = document.querySelector('#interval');
+    const load = document.querySelector('#load');
+    const status = document.querySelector('#status');
+    const container = document.querySelector('#chart');
+    let chart;
+    let activeRequest;
+    let current;
+    let pending = false;
+
+    function parseSnapshot(payload, intervalMs) {
+      if (!Array.isArray(payload) || !payload.length) throw new Error('Binance returned no candles.');
+      const rows = [];
+      const buyPoints = [];
+      const sellPoints = [];
+      const readDecimal = field => typeof field === 'string' && /^\d+(?:\.\d+)?$/.test(field)
+        ? Number(field) : NaN;
+      for (const entry of payload) {
+        if (!Array.isArray(entry) || entry.length !== 12) throw new Error('Invalid Binance candle.');
+        const [time, openRaw, highRaw, lowRaw, closeRaw, volumeRaw, closeTime, , , buyRaw] = entry;
+        const [open, high, low, close, volume, buy] = [openRaw, highRaw, lowRaw, closeRaw, volumeRaw, buyRaw].map(readDecimal);
+        if (!Number.isSafeInteger(time) || time < 0 || time % intervalMs !== 0 ||
+          closeTime !== time + intervalMs - 1 || (rows.length && time <= rows.at(-1).time) ||
+          ![open, high, low, close, volume, buy].every(Number.isFinite) || low <= 0 ||
+          low > Math.min(open, close) || high < Math.max(open, close) || buy > volume) {
+          throw new Error('Invalid Binance candle.');
+        }
+        rows.push({ time, open, high, low, close, volume });
+        buyPoints.push({ time, value: buy });
+        sellPoints.push({ time, value: volume - buy });
+      }
+      return { rows, buyPoints, sellPoints };
+    }
+
+    controls.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (pending) return;
+      const symbol = market.value;
+      const interval = period.value;
+      const intervalMs = duration[interval];
+      const unit = pair[symbol];
+      const key = symbol + '/' + interval;
+      const request = new AbortController();
+      let timedOut = false;
+      const timeout = setTimeout(() => {
+        timedOut = true;
+        request.abort();
+      }, 12_000);
+      activeRequest = request;
+      pending = load.disabled = market.disabled = period.disabled = true;
+      status.removeAttribute('data-error');
+      status.textContent = 'Loading ' + symbol + ' · ' + interval + ' from Binance…';
+      if (current !== key) container.hidden = true;
+
+      try {
+        const url = new URL('https://data-api.binance.vision/api/v3/klines');
+        url.search = new URLSearchParams({ symbol, interval, limit: '240', timeZone: '0' });
+        const response = await fetch(url, { signal: request.signal, cache: 'no-store', credentials: 'omit' });
+        if (!response.ok) throw new Error('Binance returned HTTP ' + response.status + '.');
+        const { rows, buyPoints, sellPoints } = parseSnapshot(await response.json(), intervalMs);
+        if (request.signal.aborted) throw request.signal.reason;
+        chart ??= createChart(container, { url: '../dist/index.html', height: 640 });
+        chart.setData(rows, unit + ' / USDT · ' + interval + ' UTC', {
+          intervalMs, volumeBasis: 'base', preserveView: current === key,
+        });
+        chart.setMetrics({
+          TAKER_BUY: { unit, points: buyPoints },
+          TAKER_SELL: { unit, points: sellPoints },
+        });
+        current = key;
+        container.hidden = false;
+        const loadedAt = new Date().toISOString().slice(0, 19).replace('T', ' ');
+        status.textContent = rows.length + ' candles · ' + symbol + ' · ' + interval + ' · Loaded ' + loadedAt + ' UTC';
+      } catch (error) {
+        chart?.destroy();
+        chart = current = undefined;
+        container.hidden = true;
+        status.setAttribute('data-error', '');
+        status.textContent = timedOut ? 'The Binance request timed out. Try again.'
+          : error instanceof TypeError ? 'Could not access Binance from this browser. Try again.'
+          : 'Snapshot unavailable. ' + (error instanceof Error ? error.message : 'Try again.');
+      } finally {
+        clearTimeout(timeout);
+        activeRequest = undefined;
+        pending = load.disabled = market.disabled = period.disabled = false;
+        load.textContent = current ? 'Refresh snapshot' : 'Load snapshot';
+      }
+    });
+
+    for (const select of [market, period]) {
+      select.addEventListener('change', () => {
+        const loaded = current === market.value + '/' + period.value;
+        load.textContent = loaded ? 'Refresh snapshot' : 'Load snapshot';
+        container.hidden = !loaded;
+        status.removeAttribute('data-error');
+        status.textContent = loaded ? 'Showing the last loaded snapshot.' : 'Load a snapshot for the selected market and interval.';
+      });
+    }
+    window.addEventListener('pagehide', event => {
+      if (event.persisted) return;
+      activeRequest?.abort();
+      chart?.destroy();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,1022 @@
+{
+  "valid": 12,
+  "planned": 12,
+  "pairs": [
+    {
+      "round": 1,
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "issues": [],
+      "prior": {
+        "threadPct": 9.230661488917326,
+        "processPct": 15.23692495069789,
+        "threadMs": 113.67999999999998,
+        "processMs": 187.64999999999998,
+        "threadMsPerUpdate": 3.157777777777777,
+        "processMsPerUpdate": 5.2124999999999995,
+        "scriptMs": 43.873,
+        "layoutMs": 14.140999999999998,
+        "lastUpdateMs": 20.300048828125,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.5477079999998
+      },
+      "direct": {
+        "threadPct": 7.0205079376334965,
+        "processPct": 11.958250018636077,
+        "threadMs": 86.396,
+        "processMs": 147.16099999999994,
+        "threadMsPerUpdate": 2.399888888888889,
+        "processMsPerUpdate": 4.087805555555554,
+        "scriptMs": 32.577,
+        "layoutMs": 10.913999999999998,
+        "lastUpdateMs": 20.800048828125,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.6232080000004
+      },
+      "delta": {
+        "threadPct": -2.2101535512838293,
+        "processPct": -3.278674932061813,
+        "threadMs": -27.283999999999978,
+        "processMs": -40.48900000000003,
+        "threadMsPerUpdate": -0.7578888888888882,
+        "processMsPerUpdate": -1.1246944444444456,
+        "scriptMs": -11.296,
+        "layoutMs": -3.2270000000000003,
+        "lastUpdateMs": 0.5,
+        "rAFP95Ms": 0,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": -0.9244999999993979
+      }
+    },
+    {
+      "round": 2,
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "issues": [],
+      "direct": {
+        "threadPct": 8.678329930084772,
+        "processPct": 14.373367145219142,
+        "threadMs": 106.80599999999998,
+        "processMs": 176.89599999999996,
+        "threadMsPerUpdate": 2.9668333333333328,
+        "processMsPerUpdate": 4.913777777777777,
+        "scriptMs": 39.816,
+        "layoutMs": 13.169,
+        "lastUpdateMs": 23.800048828125,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.7206670000005
+      },
+      "prior": {
+        "threadPct": 8.84607901398317,
+        "processPct": 14.90995891393232,
+        "threadMs": 108.77800000000002,
+        "processMs": 183.34399999999997,
+        "threadMsPerUpdate": 3.0216111111111115,
+        "processMsPerUpdate": 5.092888888888888,
+        "scriptMs": 44.18000000000001,
+        "layoutMs": 13.957,
+        "lastUpdateMs": 22,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1229.6747500000001
+      },
+      "delta": {
+        "threadPct": -0.16774908389839815,
+        "processPct": -0.536591768713178,
+        "threadMs": -1.9720000000000368,
+        "processMs": -6.4480000000000075,
+        "threadMsPerUpdate": -0.0547777777777787,
+        "processMsPerUpdate": -0.17911111111111122,
+        "scriptMs": -4.364000000000004,
+        "layoutMs": -0.7880000000000003,
+        "lastUpdateMs": 1.800048828125,
+        "rAFP95Ms": 0,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1.0459170000003724
+      }
+    },
+    {
+      "round": 3,
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "issues": [],
+      "direct": {
+        "threadPct": 9.57957421017889,
+        "processPct": 15.807363654726368,
+        "threadMs": 118.14900000000003,
+        "processMs": 194.95899999999997,
+        "threadMsPerUpdate": 3.2819166666666675,
+        "processMsPerUpdate": 5.415527777777777,
+        "scriptMs": 42.7,
+        "layoutMs": 16.154000000000003,
+        "lastUpdateMs": 20.199951171875,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1233.342917
+      },
+      "prior": {
+        "threadPct": 8.831430716059865,
+        "processPct": 14.942760994330026,
+        "threadMs": 108.957,
+        "processMs": 184.355,
+        "threadMsPerUpdate": 3.026583333333333,
+        "processMsPerUpdate": 5.120972222222222,
+        "scriptMs": 42.45099999999999,
+        "layoutMs": 13.068999999999999,
+        "lastUpdateMs": 22.39990234375,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1233.7412079999995
+      },
+      "delta": {
+        "threadPct": 0.7481434941190255,
+        "processPct": 0.8646026603963417,
+        "threadMs": 9.192000000000036,
+        "processMs": 10.603999999999985,
+        "threadMsPerUpdate": 0.2553333333333345,
+        "processMsPerUpdate": 0.29455555555555524,
+        "scriptMs": 0.24900000000000944,
+        "layoutMs": 3.0850000000000044,
+        "lastUpdateMs": -2.199951171875,
+        "rAFP95Ms": 0,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": -0.3982909999995172
+      }
+    },
+    {
+      "round": 4,
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "issues": [],
+      "prior": {
+        "threadPct": 9.089103042678627,
+        "processPct": 14.793433211115545,
+        "threadMs": 111.88000000000001,
+        "processMs": 182.09600000000003,
+        "threadMsPerUpdate": 3.107777777777778,
+        "processMsPerUpdate": 5.0582222222222235,
+        "scriptMs": 44.125,
+        "layoutMs": 13.955,
+        "lastUpdateMs": 18.199951171875,
+        "rAFP95Ms": 16.80000000000001,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.9245420000007
+      },
+      "direct": {
+        "threadPct": 9.443825746513346,
+        "processPct": 15.62444030274915,
+        "threadMs": 116.31099999999996,
+        "processMs": 192.432,
+        "threadMsPerUpdate": 3.23086111111111,
+        "processMsPerUpdate": 5.345333333333333,
+        "scriptMs": 41.30499999999999,
+        "layoutMs": 15.16,
+        "lastUpdateMs": 24.2001953125,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.6089169999977
+      },
+      "delta": {
+        "threadPct": 0.35472270383471916,
+        "processPct": 0.8310070916336052,
+        "threadMs": 4.430999999999955,
+        "processMs": 10.335999999999956,
+        "threadMsPerUpdate": 0.12308333333333188,
+        "processMsPerUpdate": 0.2871111111111091,
+        "scriptMs": -2.8200000000000074,
+        "layoutMs": 1.205,
+        "lastUpdateMs": 6.000244140625,
+        "rAFP95Ms": -5.684341886080802e-14,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 0.6843749999970896
+      }
+    },
+    {
+      "round": 5,
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "issues": [],
+      "prior": {
+        "threadPct": 7.713509589585335,
+        "processPct": 12.687265328042118,
+        "threadMs": 94.94099999999997,
+        "processMs": 156.16000000000005,
+        "threadMsPerUpdate": 2.6372499999999994,
+        "processMsPerUpdate": 4.337777777777779,
+        "scriptMs": 37.89900000000001,
+        "layoutMs": 11.996,
+        "lastUpdateMs": 23.099853515625,
+        "rAFP95Ms": 16.80000000000001,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.8404999999984
+      },
+      "direct": {
+        "threadPct": 9.951875808430703,
+        "processPct": 16.105714682699833,
+        "threadMs": 122.66,
+        "processMs": 198.50799999999995,
+        "threadMsPerUpdate": 3.407222222222222,
+        "processMsPerUpdate": 5.514111111111109,
+        "scriptMs": 46.006,
+        "layoutMs": 16.529000000000003,
+        "lastUpdateMs": 21.89990234375,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1232.5314579999977
+      },
+      "delta": {
+        "threadPct": 2.2383662188453677,
+        "processPct": 3.4184493546577155,
+        "threadMs": 27.719000000000023,
+        "processMs": 42.3479999999999,
+        "threadMsPerUpdate": 0.7699722222222225,
+        "processMsPerUpdate": 1.1763333333333303,
+        "scriptMs": 8.106999999999992,
+        "layoutMs": 4.533000000000003,
+        "lastUpdateMs": -1.199951171875,
+        "rAFP95Ms": -0.0999999999999659,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1.6909579999992275
+      }
+    },
+    {
+      "round": 6,
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "issues": [],
+      "direct": {
+        "threadPct": 8.9460004425826,
+        "processPct": 15.105597673856558,
+        "threadMs": 110.10399999999998,
+        "processMs": 185.91400000000007,
+        "threadMsPerUpdate": 3.058444444444444,
+        "processMsPerUpdate": 5.16427777777778,
+        "scriptMs": 40.339000000000006,
+        "layoutMs": 13.624,
+        "lastUpdateMs": 18.10009765625,
+        "rAFP95Ms": 16.80000000000001,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.7622910000027
+      },
+      "prior": {
+        "threadPct": 9.962868984714666,
+        "processPct": 16.244572092361043,
+        "threadMs": 122.47199999999997,
+        "processMs": 199.692,
+        "threadMsPerUpdate": 3.4019999999999992,
+        "processMsPerUpdate": 5.547000000000001,
+        "scriptMs": 51.083000000000006,
+        "layoutMs": 15.135000000000002,
+        "lastUpdateMs": 23.5,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1229.284458000002
+      },
+      "delta": {
+        "threadPct": -1.016868542132066,
+        "processPct": -1.1389744185044854,
+        "threadMs": -12.36799999999998,
+        "processMs": -13.777999999999935,
+        "threadMsPerUpdate": -0.34355555555555517,
+        "processMsPerUpdate": -0.3827222222222204,
+        "scriptMs": -10.744,
+        "layoutMs": -1.511000000000001,
+        "lastUpdateMs": -5.39990234375,
+        "rAFP95Ms": 0.0999999999999659,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1.4778330000008282
+      }
+    },
+    {
+      "round": 7,
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "issues": [],
+      "direct": {
+        "threadPct": 9.186130649918073,
+        "processPct": 15.402091786550505,
+        "threadMs": 113.05100000000002,
+        "processMs": 189.54900000000004,
+        "threadMsPerUpdate": 3.140305555555556,
+        "processMsPerUpdate": 5.265250000000001,
+        "scriptMs": 41.60699999999999,
+        "layoutMs": 13.903000000000002,
+        "lastUpdateMs": 19.599853515625,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.6705000000002
+      },
+      "prior": {
+        "threadPct": 8.605892209703532,
+        "processPct": 14.609196704387454,
+        "threadMs": 105.982,
+        "processMs": 179.91299999999998,
+        "threadMsPerUpdate": 2.9439444444444445,
+        "processMsPerUpdate": 4.997583333333333,
+        "scriptMs": 40.211000000000006,
+        "layoutMs": 12.477,
+        "lastUpdateMs": 20.10009765625,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.505083
+      },
+      "delta": {
+        "threadPct": 0.5802384402145417,
+        "processPct": 0.7928950821630512,
+        "threadMs": 7.069000000000017,
+        "processMs": 9.636000000000053,
+        "threadMsPerUpdate": 0.19636111111111143,
+        "processMsPerUpdate": 0.26766666666666783,
+        "scriptMs": 1.3959999999999866,
+        "layoutMs": 1.426000000000002,
+        "lastUpdateMs": -0.500244140625,
+        "rAFP95Ms": 0.09999999999990905,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": -0.8345829999998386
+      }
+    },
+    {
+      "round": 8,
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "issues": [],
+      "prior": {
+        "threadPct": 10.393805434873512,
+        "processPct": 16.954523286283795,
+        "threadMs": 127.71099999999998,
+        "processMs": 208.324,
+        "threadMsPerUpdate": 3.5475277777777774,
+        "processMsPerUpdate": 5.786777777777778,
+        "scriptMs": 49.555,
+        "layoutMs": 15.785,
+        "lastUpdateMs": 20.300048828125,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1228.722249999999
+      },
+      "direct": {
+        "threadPct": 8.629635134914592,
+        "processPct": 14.260495044710327,
+        "threadMs": 106.06699999999996,
+        "processMs": 175.27599999999998,
+        "threadMsPerUpdate": 2.9463055555555546,
+        "processMsPerUpdate": 4.868777777777777,
+        "scriptMs": 39.745999999999995,
+        "layoutMs": 12.911,
+        "lastUpdateMs": 17.2001953125,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1229.1017909999937
+      },
+      "delta": {
+        "threadPct": -1.76417029995892,
+        "processPct": -2.694028241573468,
+        "threadMs": -21.64400000000002,
+        "processMs": -33.04800000000003,
+        "threadMsPerUpdate": -0.6012222222222228,
+        "processMsPerUpdate": -0.918000000000001,
+        "scriptMs": -9.809000000000005,
+        "layoutMs": -2.8740000000000006,
+        "lastUpdateMs": -3.099853515625,
+        "rAFP95Ms": 0.09999999999990905,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 0.37954099999478785
+      }
+    },
+    {
+      "round": 9,
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "issues": [],
+      "prior": {
+        "threadPct": 9.853998536477832,
+        "processPct": 15.923700079981577,
+        "threadMs": 121.22800000000004,
+        "processMs": 195.9,
+        "threadMsPerUpdate": 3.3674444444444456,
+        "processMsPerUpdate": 5.441666666666666,
+        "scriptMs": 46.929,
+        "layoutMs": 15.404000000000002,
+        "lastUpdateMs": 18.400146484375,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.2417090000017
+      },
+      "direct": {
+        "threadPct": 8.517653606698826,
+        "processPct": 14.453096506790711,
+        "threadMs": 104.78300000000002,
+        "processMs": 177.79999999999998,
+        "threadMsPerUpdate": 2.910638888888889,
+        "processMsPerUpdate": 4.938888888888888,
+        "scriptMs": 38.531000000000006,
+        "layoutMs": 13.089,
+        "lastUpdateMs": 22.600341796875,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.1862089999995
+      },
+      "delta": {
+        "threadPct": -1.3363449297790062,
+        "processPct": -1.470603573190866,
+        "threadMs": -16.44500000000002,
+        "processMs": -18.100000000000023,
+        "threadMsPerUpdate": -0.45680555555555635,
+        "processMsPerUpdate": -0.5027777777777782,
+        "scriptMs": -8.397999999999996,
+        "layoutMs": -2.3150000000000013,
+        "lastUpdateMs": 4.2001953125,
+        "rAFP95Ms": 0.09999999999990905,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": -0.05550000000221189
+      }
+    },
+    {
+      "round": 10,
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "issues": [],
+      "direct": {
+        "threadPct": 8.62480776480435,
+        "processPct": 14.495378994347128,
+        "threadMs": 106.18499999999997,
+        "processMs": 178.46100000000004,
+        "threadMsPerUpdate": 2.9495833333333326,
+        "processMsPerUpdate": 4.957250000000001,
+        "scriptMs": 38.243,
+        "layoutMs": 13.962999999999997,
+        "lastUpdateMs": 20.800048828125,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.1578749999971
+      },
+      "prior": {
+        "threadPct": 8.49234687184221,
+        "processPct": 14.176454225725836,
+        "threadMs": 104.60299999999998,
+        "processMs": 174.61599999999999,
+        "threadMsPerUpdate": 2.9056388888888884,
+        "processMsPerUpdate": 4.850444444444444,
+        "scriptMs": 39.276,
+        "layoutMs": 13.737999999999998,
+        "lastUpdateMs": 23.39990234375,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.7325420000052
+      },
+      "delta": {
+        "threadPct": 0.1324608929621398,
+        "processPct": 0.31892476862129193,
+        "threadMs": 1.5819999999999936,
+        "processMs": 3.8450000000000557,
+        "threadMsPerUpdate": 0.04394444444444412,
+        "processMsPerUpdate": 0.10680555555555671,
+        "scriptMs": -1.0330000000000013,
+        "layoutMs": 0.22499999999999964,
+        "lastUpdateMs": -2.599853515625,
+        "rAFP95Ms": 0,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": -0.5746670000080485
+      }
+    },
+    {
+      "round": 11,
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "issues": [],
+      "direct": {
+        "threadPct": 8.446091057415318,
+        "processPct": 14.321773694075654,
+        "threadMs": 104.15300000000002,
+        "processMs": 176.609,
+        "threadMsPerUpdate": 2.8931388888888896,
+        "processMsPerUpdate": 4.905805555555556,
+        "scriptMs": 38.153000000000006,
+        "layoutMs": 12.965,
+        "lastUpdateMs": 19.300048828125,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1233.1503329999978
+      },
+      "prior": {
+        "threadPct": 8.398188633151888,
+        "processPct": 14.418523996283154,
+        "threadMs": 103.33799999999998,
+        "processMs": 177.41699999999997,
+        "threadMsPerUpdate": 2.8704999999999994,
+        "processMsPerUpdate": 4.928249999999999,
+        "scriptMs": 39.440000000000005,
+        "layoutMs": 12.924,
+        "lastUpdateMs": 19.800048828125,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1230.479625
+      },
+      "delta": {
+        "threadPct": 0.04790242426343028,
+        "processPct": -0.09675030220750003,
+        "threadMs": 0.8150000000000404,
+        "processMs": -0.8079999999999643,
+        "threadMsPerUpdate": 0.022638888888890207,
+        "processMsPerUpdate": -0.022444444444443157,
+        "scriptMs": -1.286999999999999,
+        "layoutMs": 0.04100000000000037,
+        "lastUpdateMs": -0.5,
+        "rAFP95Ms": 0,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 2.6707079999978305
+      }
+    },
+    {
+      "round": 12,
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "issues": [],
+      "prior": {
+        "threadPct": 8.283445535194307,
+        "processPct": 13.995304008972823,
+        "threadMs": 101.991,
+        "processMs": 172.31899999999993,
+        "threadMsPerUpdate": 2.833083333333333,
+        "processMsPerUpdate": 4.786638888888887,
+        "scriptMs": 42.059999999999995,
+        "layoutMs": 11.823999999999998,
+        "lastUpdateMs": 23.500244140625,
+        "rAFP95Ms": 16.700000000000045,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.2630000000063
+      },
+      "direct": {
+        "threadPct": 7.27710520114112,
+        "processPct": 12.184221518083987,
+        "threadMs": 89.60400000000001,
+        "processMs": 150.026,
+        "threadMsPerUpdate": 2.4890000000000003,
+        "processMsPerUpdate": 4.1673888888888895,
+        "scriptMs": 32.602000000000004,
+        "layoutMs": 10.975999999999997,
+        "lastUpdateMs": 19.900146484375,
+        "rAFP95Ms": 16.799999999999955,
+        "quotes": 37,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 1231.3137920000008
+      },
+      "delta": {
+        "threadPct": -1.0063403340531867,
+        "processPct": -1.811082490888836,
+        "threadMs": -12.386999999999986,
+        "processMs": -22.29299999999992,
+        "threadMsPerUpdate": -0.34408333333333285,
+        "processMsPerUpdate": -0.6192499999999974,
+        "scriptMs": -9.457999999999991,
+        "layoutMs": -0.8480000000000008,
+        "lastUpdateMs": -3.60009765625,
+        "rAFP95Ms": 0.09999999999990905,
+        "quotes": 0,
+        "gapsOver25ms": 0,
+        "processIdChanges": 0,
+        "wallMs": 0.05079199999454431
+      }
+    }
+  ],
+  "byMetric": {
+    "threadPct": {
+      "prior": {
+        "n": 12,
+        "min": 7.713509589585335,
+        "median": 8.838754865021517,
+        "p95": 10.393805434873512,
+        "max": 10.393805434873512
+      },
+      "direct": {
+        "n": 12,
+        "min": 7.0205079376334965,
+        "median": 8.653982532499683,
+        "p95": 9.951875808430703,
+        "max": 9.951875808430703
+      },
+      "delta": {
+        "n": 12,
+        "min": -2.2101535512838293,
+        "median": -0.05992332981748394,
+        "p95": 2.2383662188453677,
+        "max": 2.2383662188453677
+      }
+    },
+    "processPct": {
+      "prior": {
+        "n": 12,
+        "min": 12.687265328042118,
+        "median": 14.851696062523931,
+        "p95": 16.954523286283795,
+        "max": 16.954523286283795
+      },
+      "direct": {
+        "n": 12,
+        "min": 11.958250018636077,
+        "median": 14.47423775056892,
+        "p95": 16.105714682699833,
+        "max": 16.105714682699833
+      },
+      "delta": {
+        "n": 12,
+        "min": -3.278674932061813,
+        "median": -0.31667103546033903,
+        "p95": 3.4184493546577155,
+        "max": 3.4184493546577155
+      }
+    },
+    "threadMs": {
+      "prior": {
+        "n": 12,
+        "min": 94.94099999999997,
+        "median": 108.8675,
+        "p95": 127.71099999999998,
+        "max": 127.71099999999998
+      },
+      "direct": {
+        "n": 12,
+        "min": 86.396,
+        "median": 106.49549999999998,
+        "p95": 122.66,
+        "max": 122.66
+      },
+      "delta": {
+        "n": 12,
+        "min": -27.283999999999978,
+        "median": -0.5784999999999982,
+        "p95": 27.719000000000023,
+        "max": 27.719000000000023
+      }
+    },
+    "processMs": {
+      "prior": {
+        "n": 12,
+        "min": 156.16000000000005,
+        "median": 182.72,
+        "p95": 208.324,
+        "max": 208.324
+      },
+      "direct": {
+        "n": 12,
+        "min": 147.16099999999994,
+        "median": 178.1305,
+        "p95": 198.50799999999995,
+        "max": 198.50799999999995
+      },
+      "delta": {
+        "n": 12,
+        "min": -40.48900000000003,
+        "median": -3.627999999999986,
+        "p95": 42.3479999999999,
+        "max": 42.3479999999999
+      }
+    },
+    "threadMsPerUpdate": {
+      "prior": {
+        "n": 12,
+        "min": 2.6372499999999994,
+        "median": 3.024097222222222,
+        "p95": 3.5475277777777774,
+        "max": 3.5475277777777774
+      },
+      "direct": {
+        "n": 12,
+        "min": 2.399888888888889,
+        "median": 2.9582083333333324,
+        "p95": 3.407222222222222,
+        "max": 3.407222222222222
+      },
+      "delta": {
+        "n": 12,
+        "min": -0.7578888888888882,
+        "median": -0.016069444444444247,
+        "p95": 0.7699722222222225,
+        "max": 0.7699722222222225
+      }
+    },
+    "processMsPerUpdate": {
+      "prior": {
+        "n": 12,
+        "min": 4.337777777777779,
+        "median": 5.075555555555556,
+        "p95": 5.786777777777778,
+        "max": 5.786777777777778
+      },
+      "direct": {
+        "n": 12,
+        "min": 4.087805555555554,
+        "median": 4.948069444444444,
+        "p95": 5.514111111111109,
+        "max": 5.514111111111109
+      },
+      "delta": {
+        "n": 12,
+        "min": -1.1246944444444456,
+        "median": -0.10077777777777719,
+        "p95": 1.1763333333333303,
+        "max": 1.1763333333333303
+      }
+    },
+    "scriptMs": {
+      "prior": {
+        "n": 12,
+        "min": 37.89900000000001,
+        "median": 43.16199999999999,
+        "p95": 51.083000000000006,
+        "max": 51.083000000000006
+      },
+      "direct": {
+        "n": 12,
+        "min": 32.577,
+        "median": 39.781,
+        "p95": 46.006,
+        "max": 46.006
+      },
+      "delta": {
+        "n": 12,
+        "min": -11.296,
+        "median": -3.592000000000006,
+        "p95": 8.106999999999992,
+        "max": 8.106999999999992
+      }
+    },
+    "layoutMs": {
+      "prior": {
+        "n": 12,
+        "min": 11.823999999999998,
+        "median": 13.846499999999999,
+        "p95": 15.785,
+        "max": 15.785
+      },
+      "direct": {
+        "n": 12,
+        "min": 10.913999999999998,
+        "median": 13.3965,
+        "p95": 16.529000000000003,
+        "max": 16.529000000000003
+      },
+      "delta": {
+        "n": 12,
+        "min": -3.2270000000000003,
+        "median": -0.37349999999999994,
+        "p95": 4.533000000000003,
+        "max": 4.533000000000003
+      }
+    },
+    "lastUpdateMs": {
+      "prior": {
+        "n": 12,
+        "min": 18.199951171875,
+        "median": 21.1500244140625,
+        "p95": 23.500244140625,
+        "max": 23.500244140625
+      },
+      "direct": {
+        "n": 12,
+        "min": 17.2001953125,
+        "median": 20.5,
+        "p95": 24.2001953125,
+        "max": 24.2001953125
+      },
+      "delta": {
+        "n": 12,
+        "min": -5.39990234375,
+        "median": -0.85009765625,
+        "p95": 6.000244140625,
+        "max": 6.000244140625
+      }
+    },
+    "rAFP95Ms": {
+      "prior": {
+        "n": 12,
+        "min": 16.700000000000045,
+        "median": 16.700000000000045,
+        "p95": 16.80000000000001,
+        "max": 16.80000000000001
+      },
+      "direct": {
+        "n": 12,
+        "min": 16.700000000000045,
+        "median": 16.799999999999955,
+        "p95": 16.80000000000001,
+        "max": 16.80000000000001
+      },
+      "delta": {
+        "n": 12,
+        "min": -0.0999999999999659,
+        "median": 0,
+        "p95": 0.0999999999999659,
+        "max": 0.0999999999999659
+      }
+    },
+    "quotes": {
+      "prior": {
+        "n": 12,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "direct": {
+        "n": 12,
+        "min": 37,
+        "median": 37,
+        "p95": 37,
+        "max": 37
+      },
+      "delta": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    "gapsOver25ms": {
+      "prior": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "direct": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "delta": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    "processIdChanges": {
+      "prior": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "direct": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "delta": {
+        "n": 12,
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    "wallMs": {
+      "prior": {
+        "n": 12,
+        "min": 1228.722249999999,
+        "median": 1230.8825209999995,
+        "p95": 1233.7412079999995,
+        "max": 1233.7412079999995
+      },
+      "direct": {
+        "n": 12,
+        "min": 1229.1017909999937,
+        "median": 1230.960083,
+        "p95": 1233.342917,
+        "max": 1233.342917
+      },
+      "delta": {
+        "n": 12,
+        "min": -0.9244999999993979,
+        "median": 0.21516649999466608,
+        "p95": 2.6707079999978305,
+        "max": 2.6707079999978305
+      }
+    }
+  },
+  "pooledFrameMs": {
+    "prior": {
+      "n": 888,
+      "min": 16.49999999999997,
+      "median": 16.69999999999999,
+      "p95": 16.700000000000045,
+      "max": 16.800000000000182,
+      "over25Ms": 0,
+      "over50Ms": 0
+    },
+    "direct": {
+      "n": 888,
+      "min": 16.5,
+      "median": 16.699999999999932,
+      "p95": 16.799999999999955,
+      "max": 16.800000000000182,
+      "over25Ms": 0,
+      "over50Ms": 0
+    }
+  }
+}

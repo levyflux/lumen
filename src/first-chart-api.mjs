@@ -1,0 +1,27 @@
+// Stable model APIs before the UI chunk exists. Models are adopted, not replayed
+// from stale serialized copies. Promise-based feature APIs queue to the owner.
+import {createDecimalPriceFormatter} from './price-format.mjs';
+import {createIndicatorCollection} from './indicator-registry.mjs';
+import {createDrawingBook} from './drawings.mjs';
+import {createAlertBook} from './price-alerts.mjs';
+import {createWalletFlow} from './wallet-flow.mjs';
+export function createFirstModels({options,container,storage,schedule,full,ensure,formatPrice}){
+ const path=container.ownerDocument.defaultView.location?.pathname||globalThis.location?.pathname||'',models={scriptsQueue:[]};let label=options.label||'OHLCV',flow,book,indicators,alerts,lastPrice=null;
+ const indicator=()=>indicators??=(models.indicators=createIndicatorCollection({storage,scope:path+':'+(options.drawingScope||options.markerScope||label),onChange(){models.indicatorsChanged?.();schedule();}})),drawing=()=>{if(!book){book=models.drawings=createDrawingBook(storage);book.open(['symbol',options.drawingScope||label,label],true);}return book;},alert=()=>{if(!alerts){alerts=models.alertBook=createAlertBook(options.drawingScope||options.markerScope||'chart',{storage});alerts.baseline(lastPrice);}return alerts;};
+ // Match the public namespace shape. Serializers may probe toJSON, then or
+ // symbols; probing an absent property must never enqueue a workspace call.
+ function namespace(key,names){
+  return Object.fromEntries(names.split(' ').map(name=>[name,(...args)=>{
+   const chart=full();
+   return chart?chart[key][name](...args):ensure().then(chart=>chart[key][name](...args));
+  }]));
+ }
+ const drawings={export:()=>full()?.drawings.export()||{version:3,drawings:structuredClone(drawing().rows)},import(value){if(full())return full().drawings.import(value);if(![2,3].includes(value?.version)||!Array.isArray(value.drawings))throw TypeError('Expected drawings schema version 2 or 3');drawing().replace(value.drawings);schedule();},subscribe:fn=>full()?.drawings.subscribe(fn)||drawing().subscribe(fn)};
+ const indicatorAPI={add:(...a)=>full()?.indicators.add(...a)??indicator().add(...a),remove:key=>full()?.indicators.remove(key)??indicator().remove(key),update:(...a)=>{if(full())return full().indicators.update(...a);return indicator().update(...a);},list:()=>full()?.indicators.list()||indicator().list(),ready:()=>ensure().then(c=>c.indicators.ready())};
+ const libraryAPI={list:()=>full()?.scripts.libraries.list()||[]},scriptAlerts={list:()=>full()?.scripts.alerts.list()||[],set:(...a)=>ensure().then(c=>c.scripts.alerts.set(...a))};for(const name of ['save','remove'])libraryAPI[name]=(...a)=>ensure().then(c=>c.scripts.libraries[name](...a));
+ let sequence=0;const scriptAPI={add(source,inputs){if(full())return full().scripts.add(source,inputs);const key='script-paint-'+Date.now()+'-'+(++sequence);models.scriptsQueue.push({source,inputs,key});return key;},list:()=>full()?.scripts.list()||models.scriptsQueue.map(r=>({...r,ready:false,name:'正在载入脚本'})),libraries:libraryAPI,alerts:scriptAlerts};for(const key of ['update','remove','compile','analyze','ready','open','export','import','backtest'])scriptAPI[key]=(...a)=>ensure().then(c=>c.scripts[key](...a));
+ const format=formatPrice||createDecimalPriceFormatter();
+ const alertAPI=Object.assign(()=>full()?full().alerts():alert().list(),{list:()=>full()?.alerts.list()||alert().list(),create:(price,condition)=>full()?full().alerts.create(price,condition):alert().add(Number.isFinite(price)?Number(format(price).replaceAll(',','')):NaN,condition),remove:id=>{if(full())return full().alerts.remove(id);const exists=alert().list().some(r=>r.id===id);alert().remove(id);return exists;},rearm:id=>full()?.alerts.rearm(id)??alert().rearm(id),setCondition:(...a)=>full()?.alerts.setCondition(...a)??alert().setCondition(...a)});for(const key of ['open','createAdvanced','configure','export','import','setDefaults','alarm'])alertAPI[key]=(...a)=>ensure().then(c=>c.alerts[key](...a));
+ const flowModel=()=>flow??=createWalletFlow({storage,scope:path+':'+(options.drawingScope||options.markerScope||'chart'),options:options.walletFlow||{},onChange:schedule}),flowAPI={};for(const key of ['addTrades','replaceTrades','clear','list','filtered','setFilter','configure','setWatched'])flowAPI[key]=(...a)=>(full()?.walletFlow||flowModel())[key](...a);for(const key of ['count','filter','options'])Object.defineProperty(flowAPI,key,{get:()=> (full()?.walletFlow||flowModel())[key]});
+ return {currentBaseline:()=>alerts?alerts.current:lastPrice,panes(base){const names=[...base],publicKeys=new Set();if(flow?.options.enabled&&flow.count)names.push('WALLET_FLOW');for(const row of indicators?.list()||[])if(indicators.definition(row.key)?.pane==='separate'){names.push(row.key);publicKeys.add(row.key);}return {names,isPublic:key=>publicKeys.has(key)};},models,drawings,indicators:indicatorAPI,scripts:scriptAPI,alerts:alertAPI,walletFlow:flowAPI,namespace,quote:p=>{lastPrice=p;},baseline:p=>{lastPrice=p;alerts?.baseline(p);},changeLabel(value){label=value;indicators?.open(path+':'+(options.drawingScope||options.markerScope||label));book?.open(['symbol',options.drawingScope||label,label],true);},adopt(chart){models.scriptsQueue.length=0;if(flow){chart.walletFlow.replaceTrades(flow.list());chart.walletFlow.configure(flow.options);chart.walletFlow.setFilter(flow.filter);flow=null;}},destroy(){if(!full())indicators?.destroy();models.scriptsQueue.length=0;}};
+}

@@ -1,0 +1,32 @@
+import {rangeMetrics45,areaHit45} from './drawing45.mjs';
+import {expandedGeometry} from './drawing-expanded.mjs';
+import {rayEndpoint} from './drawing-model.mjs';
+export const NEW_TOOLS=['水平射线','交叉线','信息线','趋势角','安德鲁斯叉','斐波扩展','斐波时间','椭圆','三角形','画笔','气泡标注','价格标签','日期范围','日期价格范围'];
+export const THREE_POINT=new Set(['平行通道','安德鲁斯叉','斐波扩展','三角形']);
+export function simplifyPath(points,tolerance=1){if(points.length<3)return points.slice();const first=points[0],last=points.at(-1),dx=last[0]-first[0],dy=last[1]-first[1];let far=0,index=0;for(let i=1;i<points.length-1;i++){const t=Math.max(0,Math.min(1,((points[i][0]-first[0])*dx+(points[i][1]-first[1])*dy)/(dx*dx+dy*dy||1))),d=Math.hypot(points[i][0]-first[0]-t*dx,points[i][1]-first[1]-t*dy);if(d>far){far=d;index=i;}}return far>tolerance?[...simplifyPath(points.slice(0,index+1),tolerance).slice(0,-1),...simplifyPath(points.slice(index),tolerance)]:[first,last];}
+export function extraGeometry(row,v){
+ const g=geometry(row,v);
+ if(!g||!v.localLabel)return g;
+ // Authored annotations and host labels must survive a language switch verbatim.
+ const custom=row[0]==='注释框'?row[4]?.text:['气泡标注','价格便签','旗标'].includes(row[0])&&row[3];
+ if(!custom)for(const entry of g.texts)entry[0]=v.localLabel(entry[0]);
+ return g;
+}
+function geometry(row,v){const expanded=expandedGeometry(row,v);if(expanded)return expanded;const [kind,a,b,c,style]=row,A={x:v.x(a[0]),y:v.y(a[1])},B={x:v.x(b[0]),y:v.y(b[1])},C=Array.isArray(c)&&typeof c[0]==='number'?{x:v.x(c[0]),y:v.y(c[1])}:null,segments=[],texts=[],polygons=[];let ellipse;
+ const line=(p,q)=>segments.push([p,q]),text=(s,p)=>texts.push([s,p]),ray=(p,q)=>{const end=rayEndpoint(p.x,p.y,q.x,q.y,v);line(p,{x:end[0],y:end[1]});},fmt=v.formatPrice||String;
+ if(kind==='水平射线')line(A,{x:v.width,y:A.y});
+ else if(kind==='交叉线'){line({x:0,y:A.y},{x:v.width,y:A.y});line({x:A.x,y:v.top},{x:A.x,y:v.bottom});}
+ else if(kind==='安德鲁斯叉'&&C){const M={x:(B.x+C.x)/2,y:(B.y+C.y)/2},delta={x:M.x-A.x,y:M.y-A.y};ray(A,M);ray(B,{x:B.x+delta.x,y:B.y+delta.y});ray(C,{x:C.x+delta.x,y:C.y+delta.y});line(B,C);}
+ else if(kind==='斐波扩展'&&C){for(const f of style?.levels||[0,.618,1,1.618,2.618]){const price=c[1]+f*(b[1]-a[1]),yy=v.y(price);line({x:C.x,y:yy},{x:v.width,y:yy});text(f+' · '+fmt(price),{x:C.x+4,y:yy-3});}line(A,B);line(B,C);}
+ else if(kind==='斐波时间'){for(const n of [0,1,2,3,5,8,13,21]){const xx=v.x(a[0]+(b[0]-a[0])*n);if(xx>=0&&xx<=v.width){line({x:xx,y:v.top},{x:xx,y:v.bottom});text(String(n),{x:xx+3,y:v.top+14});}}}
+ else if(kind==='椭圆')ellipse={x:(A.x+B.x)/2,y:(A.y+B.y)/2,rx:Math.abs(B.x-A.x)/2,ry:Math.abs(B.y-A.y)/2};
+ else if(kind==='三角形'&&C){line(A,B);line(B,C);line(C,A);polygons.push([A,B,C]);}
+ else if(kind==='画笔'){const path=(c||[a,b]).map(p=>({x:v.x(p[0]),y:v.y(p[1])}));for(let i=1;i<path.length;i++)line(path[i-1],path[i]);}
+ else if(['气泡标注','价格标签'].includes(kind)){line(A,B);text(kind==='价格标签'?fmt(a[1]):String(c||'标注'),B);}
+ else if(['信息线','趋势角','日期范围','日期价格范围'].includes(kind)){const delta=b[1]-a[1],bars=Math.round(Math.abs(b[0]-a[0])/(v.intervalMs||60000)),angle=Math.atan2(A.y-B.y,B.x-A.x)*180/Math.PI;if(kind!=='日期范围')line(A,B);const x1=Math.min(A.x,B.x),x2=Math.max(A.x,B.x),y1=Math.min(A.y,B.y),y2=Math.max(A.y,B.y);if(kind.includes('范围')){line({x:x1,y:y2},{x:x2,y:y2});line({x:x1,y:y1},{x:x1,y:y2});line({x:x2,y:y1},{x:x2,y:y2});polygons.push([{x:x1,y:y1},{x:x2,y:y1},{x:x2,y:y2},{x:x1,y:y2}]);}const sample=v.barsInRange?.(a[0],b[0]),metrics=sample?rangeMetrics45(sample):null,barCount=v.indexAtTime?Math.round(Math.abs(v.indexAtTime(b[0])-v.indexAtTime(a[0]))):metrics?Math.max(0,metrics.bars-1):bars;text(kind==='趋势角'?angle.toFixed(1)+'°':(kind==='日期范围'?'':fmt(delta)+' · '+(a[1]?100*delta/a[1]:0).toFixed(2)+'% · ')+barCount+' bars · '+(Math.abs(b[0]-a[0])/60000).toFixed(1)+'m'+(kind==='信息线'?' · '+angle.toFixed(1)+'°':'')+(metrics&&kind.includes('范围')?' · Vol '+(v.formatVolume||String)(metrics.volume):''),{x:x1+4,y:y1-5});}
+ else return null;return {segments,texts,polygons,ellipse};
+}
+export function renderLongtail(ctx,row,v,ink){const g=extraGeometry(row,v);if(!g)return false;ctx.strokeStyle=ctx.fillStyle=ink;ctx.beginPath();for(const [a,b]of g.segments){ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);}if(g.ellipse)ctx.ellipse(g.ellipse.x,g.ellipse.y,g.ellipse.rx,g.ellipse.ry,0,0,Math.PI*2);if(row[0]==='荧光笔'){ctx.save();ctx.globalAlpha=.22;ctx.lineWidth=row[4]?.width?row[4].width*6:14;ctx.lineCap='round';ctx.lineJoin='round';ctx.stroke();ctx.restore();}else ctx.stroke();for(const [index,path]of g.polygons.entries()){ctx.save();ctx.globalAlpha=g.polygonOpacities?.[index]??.07;ctx.beginPath();path.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));ctx.closePath();ctx.fill();ctx.restore();}for(const [text,p]of g.texts){const left=Math.max(4,Math.min(v.width-24,p.x)),top=Math.max(v.top+14,Math.min(v.bottom-4,p.y));ctx.fillText(text,left,top,Math.max(1,v.width-left-4));}return true;}
+export function longtailHit(row,cursor,v,tolerance){const g=extraGeometry(row,v);if(!g)return null;const dist=(a,b)=>{const dx=b.x-a.x,dy=b.y-a.y,t=Math.max(0,Math.min(1,((cursor.x-a.x)*dx+(cursor.y-a.y)*dy)/(dx*dx+dy*dy||1)));return Math.hypot(cursor.x-a.x-t*dx,cursor.y-a.y-t*dy);};if(g.ellipse){const e=g.ellipse;if(e.rx&&e.ry&&Math.abs(Math.hypot((cursor.x-e.x)/e.rx,(cursor.y-e.y)/e.ry)-1)*Math.min(e.rx,e.ry)<=tolerance)return true;}return areaHit45(row[0],g,cursor)||g.segments.some(([a,b])=>dist(a,b)<=(row[0]==='荧光笔'?Math.max(tolerance,row[4]?.width?row[4].width*3:7):tolerance))||g.texts.some(([text,p])=>cursor.x>=p.x-4&&cursor.x<=p.x+Math.min(v.width-p.x,String(text).length*7)&&Math.abs(cursor.y-p.y)<15);}
+
+export function longtailBounds(row,v){const g=extraGeometry(row,v);if(!g)return null;const points=g.segments.flat();for(const [text,p]of g.texts){const left=Math.max(4,Math.min(v.width-24,p.x)),top=Math.max(v.top+14,Math.min(v.bottom-4,p.y));points.push({x:left,y:top-14},{x:Math.min(v.width,left+(v.textWidth?.(text)||String(text).length*8)),y:top+4});}if(g.ellipse){const e=g.ellipse;points.push({x:e.x-e.rx,y:e.y-e.ry},{x:e.x+e.rx,y:e.y+e.ry});}if(!points.length)return [];const pad=row[0]==='荧光笔'?(row[4]?.width?row[4].width*3+2:8):4;return [{left:Math.max(0,Math.min(...points.map(p=>p.x))-pad),right:Math.min(v.width,Math.max(...points.map(p=>p.x))+pad),top:Math.max(v.top,Math.min(...points.map(p=>p.y))-pad),bottom:Math.min(v.bottom,Math.max(...points.map(p=>p.y))+pad),kind:'drawing'}];}

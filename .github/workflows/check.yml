@@ -1,0 +1,28 @@
+name: Check chart
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: rustup target add wasm32-unknown-unknown
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            dist/.build/target
+          key: ${{ runner.os }}-wasm-${{ hashFiles('Cargo.lock') }}
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      # The suite checks the packed runtime manifest, source maps and media exclusions.
+      - run: npm test
+        env:
+          npm_config_offline: 'true'
+      - run: npm pack --offline --dry-run --ignore-scripts

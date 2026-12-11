@@ -1,0 +1,13 @@
+//@version=lumen1
+indicator("Multi-line bands", overlay=true)
+length = input.int(14, title="Length", minval=2, maxval=200)
+bands(src, n) =>
+    var samples = 0
+    samples := samples + 1
+    mean = ta.ema(src, n)
+    spread = ta.atr(n)
+    [mean + spread, mean - spread]
+[upper, lower] = bands(close, length)
+u = plot(upper, title="Upper", color=color.green)
+l = plot(lower, title="Lower", color=color.purple)
+fill(u, l, color=color.new(color.blue, 94))

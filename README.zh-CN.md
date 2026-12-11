@@ -1,0 +1,321 @@
+<h1 align="center">Lumen</h1>
+
+<p align="center"><strong>在浏览器里，把 K 线、指标和钱包成交放在同一条时间轴上。</strong></p>
+
+<div align="center">
+
+[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.6.2-rc.52](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.zh-CN.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
+
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+</div>
+
+<p align="center"><img src="docs/demo/hero.zh.gif" width="800" alt="平移 ETH/USDC K 线、切换主图样式、画趋势线并打开四窗格布局"></p>
+
+<p align="center"><a href="#quick-start"><strong>快速开始</strong></a> · <a href="#docs"><strong>文档</strong></a> · <a href="#gallery"><strong>图集</strong></a></p>
+
+本机演示使用录制的 ETH/USDC 行情和合成的钱包成交样本。[桌面视频](docs/demo/hero.zh.mp4) · [移动端视频](docs/demo/mobile.zh.mp4)
+
+## 为什么用 Lumen
+
+- **接自己的行情。** 传入 OHLCV 历史数据，随后追加新 K 线，或随成交更新最后一根。图表直接在浏览器内绘制。
+- **看成交发生在哪里。** 点击钱包标记查看逐笔成交，在主图下对照钱包净流量、成交量和 RSI，也可以在价格上叠加均线。
+- **用同一份数据验证想法。** 画出价位、逐根回放、运行本地回测或提交模拟单。工具也可以通过有类型定义的 JSON 命令读取图表状态。
+
+<a id="gallery"></a>
+
+## 图表画廊
+
+先看同一段行情的六种主图样式，再看三种指标叠加。[全部样式、指标与工具](docs/chart-types.zh-CN.md)
+
+<table>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#style-candles"><img src="docs/gallery/gallery-style-candles.zh.png" width="240" alt=""><br>蜡烛</a></td>
+<td><a href="docs/chart-types.zh-CN.md#style-hollow"><img src="docs/gallery/gallery-style-hollow.zh.png" width="240" alt=""><br>空心</a></td>
+<td><a href="docs/chart-types.zh-CN.md#style-bars"><img src="docs/gallery/gallery-style-bars.zh.png" width="240" alt=""><br>OHLC</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#style-line"><img src="docs/gallery/gallery-style-line.zh.png" width="240" alt=""><br>线</a></td>
+<td><a href="docs/chart-types.zh-CN.md#style-area"><img src="docs/gallery/gallery-style-area.zh.png" width="240" alt=""><br>面积</a></td>
+<td><a href="docs/chart-types.zh-CN.md#style-heikin-ashi"><img src="docs/gallery/gallery-style-heikin-ashi.zh.png" width="240" alt=""><br>Heikin Ashi</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#indicator-sma"><img src="docs/gallery/gallery-indicator-sma.zh.png" width="240" alt=""><br>简单移动平均 SMA</a></td>
+<td><a href="docs/chart-types.zh-CN.md#indicator-ema"><img src="docs/gallery/gallery-indicator-ema.zh.png" width="240" alt=""><br>指数移动平均 EMA</a></td>
+<td><a href="docs/chart-types.zh-CN.md#indicator-boll"><img src="docs/gallery/gallery-indicator-boll.zh.png" width="240" alt=""><br>布林带 Bollinger Bands</a></td>
+</tr>
+</table>
+
+<details>
+<summary>展开其余 20 个场景 · RSI、MACD、布局、绘图、Pine 与模拟交易</summary>
+
+钱包成交为合成样本，DEX 与永续合约使用历史快照，外汇与股票设置面板使用离线样本。
+
+<table>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#indicator-rsi"><img src="docs/gallery/gallery-indicator-rsi.zh.png" width="240" alt=""><br>相对强弱 RSI</a></td>
+<td><a href="docs/chart-types.zh-CN.md#indicator-macd"><img src="docs/gallery/gallery-indicator-macd.zh.png" width="240" alt=""><br>MACD</a></td>
+<td><a href="docs/chart-types.zh-CN.md#indicator-vol"><img src="docs/gallery/gallery-indicator-vol.zh.png" width="240" alt=""><br>成交量 Volume + MA</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#layouts"><img src="docs/gallery/gallery-layout-4.zh.png" width="240" alt=""><br>四窗格工作区</a></td>
+<td><a href="docs/chart-types.zh-CN.md#layouts"><img src="docs/gallery/gallery-layout-3-left.zh.png" width="240" alt=""><br>一大两小窗格</a></td>
+<td><a href="docs/chart-types.zh-CN.md#themes"><img src="docs/gallery/gallery-theme-light.zh.png" width="240" alt=""><br>浅色模式</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#themes"><img src="docs/gallery/gallery-theme-dark.zh.png" width="240" alt=""><br>深色模式</a></td>
+<td><a href="docs/chart-types.zh-CN.md#drawings"><img src="docs/gallery/gallery-drawing-trend.zh.png" width="240" alt=""><br>趋势线</a></td>
+<td><a href="docs/chart-types.zh-CN.md#drawings"><img src="docs/gallery/gallery-drawing-fibonacci.zh.png" width="240" alt=""><br>斐波那契</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#drawings"><img src="docs/gallery/gallery-drawing-rectangle.zh.png" width="240" alt=""><br>矩形</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-perpetual.zh.png" width="240" alt=""><br>BTC 永续（归档快照）</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-pine.zh.png" width="240" alt=""><br>Pine 均线脚本</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-wallet.zh.png" width="240" alt=""><br>钱包标记（合成交易样本）</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-crypto.zh.png" width="240" alt=""><br>加密工作区（录制行情）</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-dex.zh.png" width="240" alt=""><br>DEX 池（归档快照）</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#providers"><img src="docs/gallery/gallery-providers-forex.zh.png" width="240" alt=""><br>外汇行情源设置</a></td>
+<td><a href="docs/chart-types.zh-CN.md#providers"><img src="docs/gallery/gallery-providers-stock.zh.png" width="240" alt=""><br>股票行情源设置</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-mobile.zh.png" width="240" alt=""><br>移动视图</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-alerts.zh.png" width="240" alt=""><br>本地提醒</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-paper.zh.png" width="240" alt=""><br>模拟交易面板</a></td>
+</tr>
+</table>
+
+</details>
+
+<a id="quick-start"></a>
+
+## 30 秒快速开始
+
+**打开工作区。** 在已构建的项目目录运行 `npm start`，打开[独立图表](http://127.0.0.1:4173/dist/index.html)或[录制行情演示](http://127.0.0.1:4173/examples/demo/)。刚克隆的项目请先[从源码构建](#build)。
+
+**嵌入两根 K 线。** 将下面的 HTML 存在 `package.json` 同级目录，用同一预览服务打开。import map 让浏览器直接解析公开入口 `lumen-ohlcv/chart`；已能解析该包的打包器可直接使用同一条 import。样本为合成行情，时间为 UTC 毫秒。
+
+```html
+<div id="chart"></div>
+<script type="importmap">
+  {"imports":{"lumen-ohlcv/chart":"./lib/lumen.mjs"}}
+</script>
+<script type="module">
+  import { Chart } from 'lumen-ohlcv/chart';
+
+  const chart = new Chart(document.querySelector('#chart'), {
+    height: 360, intervalMs: 60_000, initialPanes: []
+  });
+  chart.setData([
+    {time: 1704067200000, open: 100, high: 104, low: 99,  close: 103, volume: 25},
+    {time: 1704067260000, open: 103, high: 105, low: 101, close: 102, volume: 19}
+  ], 'Sample / USD');
+  await chart.ready;
+</script>
+```
+
+<a id="build"></a>
+
+## 构建与运行
+
+准备 Node.js 22（22.4 或更新版本）、npm、Python 3，以及带 Cargo 和 rustup 的稳定版 Rust。构建会编译 Rust 引擎，将独立页面、模块和 Worker 写入已忽略的 `dist/` 目录。
+
+```sh
+git clone https://github.com/levyflux/lumen.git
+cd lumen
+rustup target add wasm32-unknown-unknown
+npm ci && npm run build && npm test && npm start
+```
+
+### 给 Cursor、Codex 或 Claude Code 的构建提示词
+
+> 在本地克隆 https://github.com/levyflux/lumen 。检查 Node、Python、Cargo 和 Rust target；缺少 wasm32-unknown-unknown 时先用 rustup 安装。按上面的命令安装锁定依赖、构建并测试。启动预览，给我工作区地址和测试结果。使用现有的 `lumen-ohlcv/chart` 入口，把我的 OHLCV 数据嵌入我的页面。不要引入新依赖或提交 `dist/`；如有失败，报告具体命令与错误。
+
+## AI 工具接入与用 AI 操作图表
+
+图表接受 JSON 命令，返回 `{ok:true,data}` 或 `{ok:false,error:{code,message,path}}`。无需模型账号。根据谁持有图表实例，选择对应的入口。
+
+| 调用方 | 如何访问图表 |
+|---|---|
+| 页面 JavaScript | 对直接挂载的图表、`Chart` 或已连接的 `<lumen-chart>` 调用 `chart.exec(command)`。旧版 iframe SDK 有独立的数据接口。 |
+| 另一个窗口 | 挂载时启用 `agentBridge: {id: 'agent-chart', origin: [location.origin], readOnly: true}`。向图表窗口发送包含 `type: 'lumen:agent'`、`chart: 'agent-chart'`、请求 `id` 和 `command` 的消息，指定精确目标源。用消息来源、源地址、图表 ID 和请求 ID 匹配回复。 |
+| 本机 CLI | 运行 `npm run example:agent`，打开并保持[示例页面](http://127.0.0.1:4180/)。本机 HTTP/SSE 中继把 CLI 命令转给该页面。 |
+| Playwright | 在 [Agent 示例页](http://127.0.0.1:4173/examples/agent/)等到 `window.demoReady` 完成，再调用 `page.evaluate(() => window.chart.exec({cmd:'getState'}))`。该示例显式公开了图表实例。[浏览器夹具](tools/agent-browser.mjs) |
+
+<details>
+<summary>通过 postMessage 读取示例图表</summary>
+
+在示例页控制台运行下面的同源请求。桥接已在该页挂载时启用。
+
+```js
+const id = crypto.randomUUID();
+function receive(event) {
+  const reply = event.data;
+  if (event.origin !== location.origin || event.source !== window ||
+      reply?.type !== 'lumen:agent:result' || reply.chart !== 'agent-chart' || reply.id !== id) return;
+  window.removeEventListener('message', receive);
+  console.log(reply.result);
+}
+window.addEventListener('message', receive);
+window.postMessage({type:'lumen:agent', chart:'agent-chart', id, command:{cmd:'getState'}}, location.origin);
+```
+
+</details>
+
+只读检查可用 `LUMEN_AGENT_READ_ONLY=1 npm run example:agent` 启动中继。打开示例页后，在另一个终端运行：
+
+```sh
+node examples/agent/cli.mjs '{"cmd":"listCommands"}'
+node examples/agent/cli.mjs '{"cmd":"getState"}'
+```
+
+### 在录制行情上试三组命令
+
+以默认可写模式打开 Agent 示例页。先在页面控制台运行下面的辅助函数，再任选一组命令。接入自己的 K 线时，使用前面嵌入示例里的 `setData`。
+
+```js
+await window.demoReady;
+async function run(command) {
+  const result = await window.chart.exec(command);
+  if (!result.ok) throw Error([result.error.code, result.error.path, result.error.message].join(' '));
+  return result.data;
+}
+```
+
+**1. 添加 EMA，查看当前实例，再移除该实例。**
+
+```js
+const ema = await run({cmd:'addIndicator', id:'EMA', params:{period:20}});
+console.table((await run({cmd:'getState'})).indicators);
+await run({cmd:'removeIndicator', key:ema.key});
+```
+
+**2. 标出最新价，再在上方 1% 设置本地价格提醒。**
+
+```js
+const state = await run({cmd:'getState'});
+if (state.lastPrice === null || state.range.to === null) throw Error('No bars');
+await run({cmd:'drawLine', kind:'horizontal', points:[[state.range.to, state.lastPrice]]});
+await run({cmd:'setAlert', price:state.lastPrice * 1.01, condition:'up'});
+```
+
+**3. 导出图表画布，并查看均线交叉策略的模拟结果。**
+
+```js
+const png = await run({cmd:'screenshot', type:'image/png'});
+const result = await run({cmd:'backtest', strategy:'EMA_CROSS', params:{fast:3, slow:8}});
+const link = document.createElement('a');
+link.href = png;
+link.download = 'chart.png';
+link.click();
+console.table(result.stats);
+```
+
+<details>
+<summary>完整命令清单 · 46 个命令的参数和返回值</summary>
+
+`?` 表示可选字段，时间为 UTC 毫秒。`data` 为成功结果中的载荷。布局命令需要挂载布局宿主。`setTimeframe` 的公开类型支持 1m、5m、15m、1h、4h、1d；运行时 schema 另接受 1s，实际可用周期由行情源或宿主决定。
+
+| 命令 | 参数 | 返回 |
+|---|---|---|
+| `listCommands` | — | JSON Schema 映射，含只读标记 |
+| `getState` | — | 品种、周期、最新价、范围、指标、绘图和提醒 |
+| `setTimeframe` | `interval` | 行情源或宿主切换到支持周期后的状态 |
+| `setRange` | `bars, end? / from, to` | 可见范围 |
+| `scrollToTime` | `time` | 最接近给定时间的可见范围 |
+| `addIndicator` | `id, params?` | {key} |
+| `updateIndicator` | `key, params` | 指标实例列表 |
+| `removeIndicator` | `key` | {removed} |
+| `drawLine` | `kind, points, color?, style?` | {index, row} · 水平线一个锚点；趋势线、射线、矩形两个 |
+| `removeDrawing` | `index` | {removed} |
+| `placePosition` | `side, time, endTime, entry, tp, sl, account?, risk?` | 风险收益绘图的 {index, row} |
+| `setAlert` | `price, condition?` | 价格提醒 |
+| `removeAlert` | `id` | {removed} |
+| `alerts.create` | `price, options, condition?` | 高级价格提醒 |
+| `alerts.configure` | `id, options` | 提醒选项 |
+| `alerts.export` | `includeSecrets?` | JSON 字符串；默认省略敏感信息 |
+| `alerts.import` | `json, mode?` | 价格提醒列表 |
+| `setAppearance` | `appearance` | 已应用的外观选项 |
+| `setTheme` | `theme` | {theme} |
+| `screenshot` | `type?, quality?` | 画布图像 data URL |
+| `replayStart` | `time` | 回放状态 |
+| `replayStep` | — | 前进一根后的回放状态 |
+| `replayPlay` | `speed?` | 回放状态 |
+| `replayPause` | — | 暂停后的回放状态 |
+| `replayStop` | — | 停止后的回放状态 |
+| `backtest` | `strategy?, params?, fees?, slippage?, initialCapital?, size?, periodsPerYear?` | 成交、权益、统计和模型假设 |
+| `sweep` | `grid + backtest 的可选参数` | 参数组合与各组统计 |
+| `script.analyze` | `source` | 分析结果与诊断 |
+| `script.add` | `source, inputs?` | {key} |
+| `script.list` | — | 已保存脚本与状态 |
+| `script.remove` | `key` | {removed} |
+| `script.backtest` | `key` | 已保存策略的回测结果 |
+| `script.alerts.list` | — | 脚本提醒设置与状态 |
+| `script.alerts.set` | `key, condition, enabled, mode?` | 更新后的条件设置 |
+| `paper.state` | — | 模拟账户状态 |
+| `paper.place` | `order` | 模拟单 |
+| `paper.modify` | `id, price` | 修改后的模拟单 |
+| `paper.cancel` | `id` | 已取消的模拟单 |
+| `paper.close` | `quantity?` | 模拟平仓成交；无持仓且全部平仓时为 null |
+| `paper.undo` | — | 撤销后的账户状态 |
+| `paper.reset` | `initialBalance?` | 重置后的账户状态 |
+| `watchlist.export` | `format?` | 自选列表文本（JSON、CSV 或 TXT） |
+| `watchlist.import` | `source, format?, mode?` | 条目、重复数和未知品种 |
+| `layout.export` | — | 布局 JSON 字符串 |
+| `layout.import` | `source, mode?` | 导入后的布局状态 |
+| `layout.set` | `preset` | 切换后的布局状态 |
+
+[AgentCommand / AgentResult](types/lumen.d.ts) · [JSON Schema & dispatcher](src/agent-commands.mjs)
+
+</details>
+
+桥接只接受与发送方精确匹配的 HTTP(S) 源。只读模式同时约束本地 exec 与桥接请求；每条命令是否可读可查 schema 的 `x-lumen-readOnly`。可读内容包括图表数据和截图，导出提醒时保持 `includeSecrets` 关闭。中继信任本机进程。命令按数据校验；脚本由受限的 Lumen Script 解析器处理，模拟单只进入模拟账户。[桥接协议及限制](docs/agents.md) · [中继与 CLI 示例](examples/agent/README.md)
+
+### 给图表 Agent 的系统提示词
+
+> 只通过指定 Lumen 图表的 JSON 命令接口操作。先调用 listCommands 获取 schema 和只读标记，再用 getState 确认品种、时间范围和指标实例键。只使用该图表列出的命令；只读会话只调用标记为只读的命令。依次执行用户请求的更改，每次检查 ok，再次读取状态后报告结果。校验失败时返回具体路径。保护凭据，将回测和模拟成交明确标为模拟结果。
+
+## 性能对比
+
+rc.48 桌面基准使用 Apple M4 Max、无头 Chromium 和软件渲染。屏幕显示 160 根 K 线、成交量和两条均线。每格取同一会话三次运行的中位数。
+
+| 桌面测量 | Lumen rc.48 默认配置 | Lightweight Charts 5.3.0 | TradingView |
+|---|---:|---:|---|
+| 冷首绘，1 万 / 10 万 / 100 万根（ms） | 11 / 12 / 16 | 59 / 238 / 2,528 | 未基准测试 |
+| JS 堆增量，100 万根（MB） | 384 | 1,218 | 未基准测试 |
+| 首挂结束前收到的 gzip 字节 | 39,971（首图） | 62,467（整库） | 未基准测试 |
+| 平移缩放每步 p95，1 万 / 10 万 / 100 万根（ms） | 1.88 / 1.27 / 1.33 | 0.99 / 2.01 / 10.89 | 未基准测试 |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/perf/perf-comparison.dark.svg">
+  <img src="docs/perf/perf-comparison.light.svg" alt="上表桌面对比的首绘、内存、gzip 字节与平移缩放 p95">
+</picture>
+
+这组测量中，1 万根时 Lightweight Charts 的平移缩放 p95 更低，10 万和 100 万根时 Lumen 更低。CPU 调频会影响跨会话的尾延迟。页首徽章来自**当前 rc.52 的构建依赖图**（39,635 B gzip）。[测量方法与关闭附加功能的结果](docs/performance.md#rc48-desktop-comparison)
+
+<a id="docs"></a>
+
+## 文档导航
+
+| 目标 | 文档 |
+| --- | --- |
+| 接入自己的 K 线或行情源 | [第一个图表](docs/getting-started.md) · [行情接口](docs/datafeed.md) |
+| 添加指标、绘图工具和画布图层 | [指标目录](docs/indicators.md) · [绘图](docs/drawings.md) · [插件](docs/plugins.md) |
+| 查看钱包事件与净流量 | [钱包流与样本来源](docs/wallet-flow.md) |
+| 构建多窗格联动工作区 | [布局](docs/layouts.md) · [图表设置](docs/settings.md) |
+| 回放、回测或模拟交易 | [回放](docs/replay.md) · [回测](docs/backtest.md) · [模拟交易](docs/paper-trading.md) |
+| 导入脚本、行情文件或配置服务商 | [Pine 兼容范围](docs/pine-compat.md) · [行情源配置](docs/market-providers.md) |
+
+## 使用限制与语言
+
+Pine 兼容子集的 56 个原创样例中，51 个通过、2 个近似运行、3 个不支持。提醒依赖页面保持打开并收到行情，模拟交易不会向券商下单。实时覆盖取决于宿主行情源与用户权限。[Pine 范围](docs/pine-compat.md) · [提醒条件](docs/alerts.md)
+
+图表设置支持即时切换中文和英文。品种名、用户注释与行情源的诊断信息保留原文。[工作区语言](docs/i18n.zh-CN.md)
+
+[所有示例与联网条件](docs/getting-started.md#example-directory) · [API](docs/api.md) · [触屏操作](docs/mobile.md) · [贡献指南](CONTRIBUTING.md) · [安全报告](SECURITY.md) · [MIT 许可证](LICENSE)
+
+[ci-badge]: https://github.com/levyflux/lumen/actions/workflows/check.yml/badge.svg
+[ci-run]: https://github.com/levyflux/lumen/actions/workflows/check.yml

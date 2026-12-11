@@ -1,0 +1,117 @@
+{
+  "name": "lumen-ohlcv",
+  "version": "0.6.2-rc.52",
+  "description": "Browser-native OHLCV charts with local indicators, wallet-flow overlays and multi-pane workspaces.",
+  "keywords": [
+    "candlestick",
+    "ohlcv",
+    "financial-charts",
+    "canvas",
+    "technical-analysis",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.4.0"
+  },
+  "sideEffects": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/levyflux/lumen.git"
+  },
+  "homepage": "https://github.com/levyflux/lumen#readme",
+  "bugs": {
+    "url": "https://github.com/levyflux/lumen/issues"
+  },
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./types/lumen.d.ts",
+      "import": "./lib/sdk.mjs",
+      "default": "./lib/sdk.mjs"
+    },
+    "./index.html": {
+      "types": "./types/html-asset.d.ts",
+      "default": "./dist/index.html"
+    },
+    "./direct": {
+      "types": "./types/direct.d.ts",
+      "import": "./dist/direct.mjs",
+      "default": "./dist/direct.mjs"
+    },
+    "./chart": {
+      "types": "./types/chart.d.ts",
+      "import": "./lib/lumen.mjs",
+      "default": "./lib/lumen.mjs"
+    },
+    "./element": {
+      "types": "./types/lumen-element.d.ts",
+      "import": "./lib/lumen-element.mjs",
+      "default": "./lib/lumen-element.mjs"
+    },
+    "./lumen-element.mjs": {
+      "types": "./types/lumen-element.d.ts",
+      "import": "./lib/lumen-element.mjs",
+      "default": "./lib/lumen-element.mjs"
+    },
+    "./direct/dev": {
+      "types": "./types/direct.d.ts",
+      "import": "./dist/direct.dev.mjs",
+      "default": "./dist/direct.dev.mjs"
+    },
+    "./market-providers": {
+      "types": "./types/market-providers.d.ts",
+      "import": "./lib/market-providers.mjs",
+      "default": "./lib/market-providers.mjs"
+    }
+  },
+  "files": [
+    "dist/index.html",
+    "src",
+    "Cargo.toml",
+    "Cargo.lock",
+    "build.py",
+    "LICENSE",
+    "README.md",
+    "examples",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "scripts",
+    "THIRD_PARTY_NOTICES.txt",
+    "types",
+    "docs/hero.png",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "docs/*.md",
+    "docs/badges",
+    "SECURITY.md",
+    "lib",
+    "dist/*.mjs",
+    "dist/design-tokens.css",
+    "dist/live.css"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "bench": "node scripts/bench.mjs",
+    "build": "python3 build.py",
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "test:browser": "node tests/workspace-browser.mjs && node tests/drawing-browser.mjs && node tests/wallet-markers-browser.mjs && node tests/wallet-list-browser.mjs && node tests/tail-bridge-browser.mjs && node tests/direct-browser.mjs",
+    "example:dex": "node examples/real-markets/serve.mjs dex",
+    "example:cex": "node examples/real-markets/serve.mjs cex",
+    "test:markets": "node tests/real-markets-browser.mjs",
+    "example:pair": "node examples/live-markets/serve.mjs",
+    "example:pair:archive": "node examples/real-markets/serve.mjs pair",
+    "example:live": "node examples/live-markets/serve.mjs",
+    "test:live": "node tests/live-browser.mjs",
+    "example:agent": "node examples/agent/relay.mjs"
+  },
+  "devDependencies": {
+    "@d3fc/d3fc-shape": "6.0.1",
+    "d3-path": "3.1.0",
+    "d3-array": "3.2.5",
+    "d3-time": "3.1.1",
+    "esbuild": "0.28.2",
+    "playwright": "1.60.0"
+  },
+  "types": "./types/lumen.d.ts"
+}

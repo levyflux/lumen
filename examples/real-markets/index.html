@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lumen Markets · 行情工作台</title><link rel="stylesheet" href="./page.css">
+</head>
+<body>
+<header class="appbar">
+  <div class="brand" aria-label="Lumen Markets"><i class="brand-mark" aria-hidden="true"></i>Lumen<span>Markets</span></div>
+  <nav aria-label="市场工作区"><a href="?market=dex" id="dex">DEX 现货</a><a href="?market=cex" id="cex">永续合约</a><a href="?market=pair" id="pair">双图对照</a></nav>
+  <button class="source-toggle" id="sources" type="button" disabled>数据来源</button>
+</header>
+<main>
+  <section class="summary" aria-labelledby="title">
+    <div class="instrument"><span id="coin-icon" aria-hidden="true">Ξ</span><div><h1 id="title">读取行情</h1><span class="venue" id="venue"></span></div></div>
+    <dl class="highlights" id="highlights"></dl>
+    <button class="record-toggle" id="open-records" type="button" disabled aria-controls="records" aria-expanded="false">成交记录</button>
+  </section>
+  <section class="workspace" id="workspace">
+    <div class="plots" id="plots">
+      <div class="plot-cell"><div class="plot-label" id="primary-label"></div><div id="chart" class="mount" aria-label="交互式行情图"></div></div>
+      <div class="plot-cell" id="peer-cell" hidden><div class="plot-label" id="peer-label"></div><div id="peer-chart" class="mount" aria-label="同时间窗 ETH 永续合约图"></div></div>
+    </div>
+    <dialog id="records" aria-labelledby="record-title">
+      <div class="panel-heading"><h2 id="record-title">成交记录</h2><button type="button" id="close-records" aria-label="收起记录">×</button></div>
+      <p id="ledger-hint"></p><div class="list-heading"><span id="list-left"></span><span id="list-right"></span></div>
+      <ol id="rows"></ol><section id="record-detail" aria-live="polite" hidden></section>
+    </dialog>
+  </section>
+  <footer><span id="status" role="status">正在读取真实行情快照…</span><span class="tz">UTC</span></footer>
+</main>
+<dialog id="source-dialog" aria-labelledby="source-title"><div class="panel-heading"><h2 id="source-title">数据来源</h2><form method="dialog"><button aria-label="关闭数据来源">×</button></form></div><p id="description"></p><div id="source-list"></div></dialog>
+<script type="module" src="./page.mjs"></script>
+</body></html>

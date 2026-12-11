@@ -1,0 +1,9 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Lumen SDK example</title><div id="chart"></div><script type="module">
+import {createChart} from '../lib/sdk.mjs';
+const chart=createChart(document.querySelector('#chart'),{url:'../dist/index.html',intervalMs:5000});
+const rows=Array.from({length:160},(_,i)=>{const p=10+Math.sin(i/8);return {time:1700000000000+i*5000,open:p,high:p+.25,low:p-.15,close:p+.1,volume:i+1};});
+chart.setData(rows,'SDK 示例 · 5 秒');
+chart.setTrades([{time:rows.at(-12).time+1200,wallet:'示例钱包',side:'buy',price:rows.at(-12).close,amount:2}]);
+chart.update({...rows.at(-1),close:rows.at(-1).high});
+window.addEventListener('pagehide',()=>chart.destroy(),{once:true});
+</script></html>

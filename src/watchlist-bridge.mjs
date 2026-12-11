@@ -1,0 +1,2 @@
+// No model, storage read, UI or observer until the public getter is used.
+export function createWatchlistBridge(args){let api,pending,closed=false;const load=()=>pending??=import('./watchlist-controls.mjs').then(m=>{if(closed)throw Error('Chart destroyed');return api=m.mountWatchlistControls(args);});return Object.fromEntries([...['list','preview','export','import','open'].map(name=>[name,(...values)=>load().then(a=>a[name](...values))]),['destroy',()=>{closed=true;api?.destroy();}]]);}

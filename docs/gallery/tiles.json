@@ -1,0 +1,226 @@
+[
+  {
+    "id": "style-candles",
+    "titleEn": "Candles",
+    "titleZh": "蜡烛",
+    "anchor": "style-candles",
+    "scene": "style",
+    "value": "candles"
+  },
+  {
+    "id": "style-hollow",
+    "titleEn": "Hollow candles",
+    "titleZh": "空心",
+    "anchor": "style-hollow",
+    "scene": "style",
+    "value": "hollow"
+  },
+  {
+    "id": "style-bars",
+    "titleEn": "Bars",
+    "titleZh": "OHLC",
+    "anchor": "style-bars",
+    "scene": "style",
+    "value": "bars"
+  },
+  {
+    "id": "style-line",
+    "titleEn": "Line",
+    "titleZh": "线",
+    "anchor": "style-line",
+    "scene": "style",
+    "value": "line"
+  },
+  {
+    "id": "style-area",
+    "titleEn": "Area",
+    "titleZh": "面积",
+    "anchor": "style-area",
+    "scene": "style",
+    "value": "area"
+  },
+  {
+    "id": "style-heikin-ashi",
+    "titleEn": "Heikin Ashi",
+    "titleZh": "Heikin Ashi",
+    "anchor": "style-heikin-ashi",
+    "scene": "style",
+    "value": "heikin-ashi"
+  },
+  {
+    "id": "indicator-sma",
+    "titleEn": "SMA",
+    "titleZh": "简单移动平均 SMA",
+    "anchor": "indicator-sma",
+    "scene": "indicator",
+    "value": "SMA"
+  },
+  {
+    "id": "indicator-ema",
+    "titleEn": "EMA",
+    "titleZh": "指数移动平均 EMA",
+    "anchor": "indicator-ema",
+    "scene": "indicator",
+    "value": "EMA"
+  },
+  {
+    "id": "indicator-boll",
+    "titleEn": "BOLL",
+    "titleZh": "布林带 Bollinger Bands",
+    "anchor": "indicator-boll",
+    "scene": "indicator",
+    "value": "BOLL"
+  },
+  {
+    "id": "indicator-rsi",
+    "titleEn": "RSI",
+    "titleZh": "相对强弱 RSI",
+    "anchor": "indicator-rsi",
+    "scene": "indicator",
+    "value": "RSI"
+  },
+  {
+    "id": "indicator-macd",
+    "titleEn": "MACD",
+    "titleZh": "MACD",
+    "anchor": "indicator-macd",
+    "scene": "indicator",
+    "value": "MACD"
+  },
+  {
+    "id": "indicator-vol",
+    "titleEn": "VOL",
+    "titleZh": "成交量 Volume + MA",
+    "anchor": "indicator-vol",
+    "scene": "indicator",
+    "value": "VOL"
+  },
+  {
+    "id": "layout-4",
+    "titleEn": "Four-pane workspace",
+    "titleZh": "四窗格工作区",
+    "anchor": "layouts",
+    "scene": "layout",
+    "value": "4"
+  },
+  {
+    "id": "layout-3-left",
+    "titleEn": "One plus two panes",
+    "titleZh": "一大两小窗格",
+    "anchor": "layouts",
+    "scene": "layout",
+    "value": "3-left"
+  },
+  {
+    "id": "theme-light",
+    "titleEn": "light mode",
+    "titleZh": "浅色模式",
+    "anchor": "themes",
+    "scene": "scheme",
+    "value": "light"
+  },
+  {
+    "id": "theme-dark",
+    "titleEn": "dark mode",
+    "titleZh": "深色模式",
+    "anchor": "themes",
+    "scene": "scheme",
+    "value": "dark"
+  },
+  {
+    "id": "drawing-trend",
+    "titleEn": "Trend line",
+    "titleZh": "趋势线",
+    "anchor": "drawings",
+    "scene": "drawing",
+    "value": "趋势线"
+  },
+  {
+    "id": "drawing-fibonacci",
+    "titleEn": "Fibonacci retracement",
+    "titleZh": "斐波那契",
+    "anchor": "drawings",
+    "scene": "drawing",
+    "value": "斐波那契"
+  },
+  {
+    "id": "drawing-rectangle",
+    "titleEn": "Rectangle",
+    "titleZh": "矩形",
+    "anchor": "drawings",
+    "scene": "drawing",
+    "value": "矩形"
+  },
+  {
+    "id": "perpetual",
+    "titleEn": "BTC perpetual (archived snapshot)",
+    "titleZh": "BTC 永续（归档快照）",
+    "anchor": "gallery-scenes",
+    "scene": "perpetual"
+  },
+  {
+    "id": "pine",
+    "titleEn": "Pine moving-average script",
+    "titleZh": "Pine 均线脚本",
+    "anchor": "gallery-scenes",
+    "scene": "pine"
+  },
+  {
+    "id": "wallet",
+    "titleEn": "Wallet markers (synthetic trades)",
+    "titleZh": "钱包标记（合成交易样本）",
+    "anchor": "gallery-scenes",
+    "scene": "wallet"
+  },
+  {
+    "id": "crypto",
+    "titleEn": "Crypto workspace (recorded bars)",
+    "titleZh": "加密工作区（录制行情）",
+    "anchor": "gallery-scenes",
+    "scene": "crypto"
+  },
+  {
+    "id": "dex",
+    "titleEn": "DEX pool (archived snapshot)",
+    "titleZh": "DEX 池（归档快照）",
+    "anchor": "gallery-scenes",
+    "scene": "dex"
+  },
+  {
+    "id": "providers-forex",
+    "titleEn": "forex provider settings",
+    "titleZh": "外汇行情源设置",
+    "anchor": "providers",
+    "scene": "provider",
+    "value": "forex"
+  },
+  {
+    "id": "providers-stock",
+    "titleEn": "stock provider settings",
+    "titleZh": "股票行情源设置",
+    "anchor": "providers",
+    "scene": "provider",
+    "value": "stock"
+  },
+  {
+    "id": "mobile",
+    "titleEn": "Mobile chart",
+    "titleZh": "移动视图",
+    "anchor": "gallery-scenes",
+    "scene": "mobile"
+  },
+  {
+    "id": "alerts",
+    "titleEn": "Local alerts",
+    "titleZh": "本地提醒",
+    "anchor": "gallery-scenes",
+    "scene": "alerts"
+  },
+  {
+    "id": "paper",
+    "titleEn": "Paper trading ticket",
+    "titleZh": "模拟交易面板",
+    "anchor": "gallery-scenes",
+    "scene": "paper"
+  }
+]

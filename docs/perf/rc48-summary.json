@@ -1,0 +1,92 @@
+{
+  "source": "lumen-bench-lwc/results/raw-rc48.jsonl",
+  "sourceSha256": "e733e2b1308250ffdf927daa6f60e694d684bcea605938457991be7bf1677d6d",
+  "dateUTC": "2026-12-10",
+  "machine": "Apple M4 Max, headless Chromium, software rendering",
+  "lwcVersion": "5.3.0",
+  "fixture": "Desktop 1440×900, 160 visible bars, candles + volume + two moving averages, normal scenario",
+  "method": "Median of three runs per cell. Each run pools its pan and zoom total step times before taking p95. Heap delta in decimal MB. loadedAtPaint sums gzip responses received by the cold mount cutoff.",
+  "cells": [
+    {
+      "engine": "lwc",
+      "count": 10000,
+      "repetitions": 3,
+      "coldPaintMs": 58.75,
+      "heapMB": 12.988342,
+      "firstMountGzipBytes": 62467,
+      "panZoomP95Ms": 0.9949999451637268
+    },
+    {
+      "engine": "lwc",
+      "count": 100000,
+      "repetitions": 3,
+      "coldPaintMs": 238.0799999833107,
+      "heapMB": 122.733311,
+      "firstMountGzipBytes": 62467,
+      "panZoomP95Ms": 2.0149999856948853
+    },
+    {
+      "engine": "lwc",
+      "count": 1000000,
+      "repetitions": 3,
+      "coldPaintMs": 2527.610000014305,
+      "heapMB": 1218.356036,
+      "firstMountGzipBytes": 62467,
+      "panZoomP95Ms": 10.894999980926514
+    },
+    {
+      "engine": "lumen-def@rc48",
+      "count": 10000,
+      "repetitions": 3,
+      "coldPaintMs": 11.100000023841858,
+      "heapMB": 5.270924,
+      "firstMountGzipBytes": 39971,
+      "panZoomP95Ms": 1.875
+    },
+    {
+      "engine": "lumen-def@rc48",
+      "count": 100000,
+      "repetitions": 3,
+      "coldPaintMs": 12.364999949932098,
+      "heapMB": 38.766969,
+      "firstMountGzipBytes": 39971,
+      "panZoomP95Ms": 1.274999976158142
+    },
+    {
+      "engine": "lumen-def@rc48",
+      "count": 1000000,
+      "repetitions": 3,
+      "coldPaintMs": 15.745000004768372,
+      "heapMB": 383.598052,
+      "firstMountGzipBytes": 39971,
+      "panZoomP95Ms": 1.3299999833106995
+    },
+    {
+      "engine": "lumen-min@rc48",
+      "count": 10000,
+      "repetitions": 3,
+      "coldPaintMs": 16.235000014305115,
+      "heapMB": 1.902801,
+      "firstMountGzipBytes": 39971,
+      "panZoomP95Ms": 2.1200000047683716
+    },
+    {
+      "engine": "lumen-min@rc48",
+      "count": 100000,
+      "repetitions": 3,
+      "coldPaintMs": 11.854999959468842,
+      "heapMB": 6.235525,
+      "firstMountGzipBytes": 39971,
+      "panZoomP95Ms": 1.6149999499320984
+    },
+    {
+      "engine": "lumen-min@rc48",
+      "count": 1000000,
+      "repetitions": 3,
+      "coldPaintMs": 15.349999964237213,
+      "heapMB": 49.428717,
+      "firstMountGzipBytes": 39971,
+      "panZoomP95Ms": 1.375
+    }
+  ]
+}

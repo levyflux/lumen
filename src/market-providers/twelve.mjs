@@ -1,0 +1,7 @@
+import {assetClass,marketError} from './policy.mjs';import {parseTime} from './sessions.mjs';import {checkedBars} from './bars.mjs';
+const intervals={'1m':'1min','5m':'5min','15m':'15min','1h':'1h','4h':'4h','1d':'1day','1w':'1week'};
+export function twelveAdapter(request){return {
+ async search(query,{signal}={}){const d=await request('/symbol_search',{symbol:query,outputsize:40},{signal});return (d.data||[]).map(x=>({symbol:x.symbol,name:x.instrument_name||x.symbol,exchange:x.exchange||'',assetClass:assetClass(x.instrument_type),timeZone:x.exchange_timezone||'UTC'}));},
+ async history({symbol,interval,from,to,signal}){if(!intervals[interval])throw marketError('INTERVAL','twelve');const d=await request('/time_series',{symbol,interval:intervals[interval],start_date:new Date(from).toISOString().slice(0,19),end_date:new Date(to).toISOString().slice(0,19),timezone:'UTC',outputsize:5000,order:'ASC'},{signal});if(!Array.isArray(d.values))throw marketError('DATA','twelve');return {rows:checkedBars(d.values.map(x=>({time:parseTime(x.datetime,'UTC'),open:+x.open,high:+x.high,low:+x.low,close:+x.close,volume:+(x.volume||0)})),'twelve'),meta:{historyNote:d.values.length>=5000?'本次达到5000根上限，请缩小区间请求更早数据':'',timeZone:d.meta?.exchange_timezone||'UTC',exchange:d.meta?.exchange||'',assetClass:assetClass(d.meta?.type||'')}};},
+ test:()=>request('/symbol_search',{symbol:'AAPL',outputsize:1}),marketState:({symbol,signal})=>request('/market_state',{symbol},{signal})
+};}

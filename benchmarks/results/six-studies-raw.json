@@ -1,0 +1,6146 @@
+{
+  "checkedAt": "2026-12-03T02:54:53.212Z",
+  "trials": 5,
+  "referenceFixtureSHA256": "72d2bae7158522f178e9869ec7f7ae79c053282b7b6d94df9ec01f8873c39bde",
+  "assets": {
+    "/": {
+      "sha256": "3952be7d934683644ff22a07bde70c5d1983df62b34c1450b998ee77c4c548df",
+      "rawBytes": 190,
+      "gzipBytes": 155
+    },
+    "/browser.mjs": {
+      "sha256": "f75788418651a9d67da48cefb493b421f794aea00d41517e63c60261706cf5b4",
+      "rawBytes": 6268,
+      "gzipBytes": 2490
+    },
+    "/lumen-adapter.mjs": {
+      "sha256": "42658ffc75ea2d9cc2d5e1ac57364a07177138c7cc0f78f43544a90f65edbd6b",
+      "rawBytes": 3403,
+      "gzipBytes": 1425
+    },
+    "/feed-worker.mjs": {
+      "sha256": "8acb827f0759eb3b6053f41c74859b28b7cc9b55ddc42dee1753a004a2178fde",
+      "rawBytes": 431,
+      "gzipBytes": 260
+    },
+    "/lumen/index.html": {
+      "sha256": "f6a9b9527fa1a7a955c1bfd42b61765ed4e536152dfca8997cbbd96ba7172714",
+      "rawBytes": 123596,
+      "gzipBytes": 45313
+    },
+    "/lumen/sdk.mjs": {
+      "sha256": "d176f7071a095fbaf55be6b65edf2a1c7eebc5a431c5e2f35c000a5b0b59d3b8",
+      "rawBytes": 6512,
+      "gzipBytes": 2363
+    },
+    "/lumen/market-metrics.mjs": {
+      "sha256": "e7966b32f2e6edf2cab0a73d9ee9e3f339c294a6160f6c11d41673e4cae9f481",
+      "rawBytes": 2203,
+      "gzipBytes": 898
+    }
+  },
+  "protocol": {
+    "purpose": "Independent Lumen-only supplemental six-default-study measurement",
+    "dataSeed": "0x4d724971",
+    "intervalMs": 60000,
+    "rendererViewport": [
+      1500,
+      1080
+    ],
+    "deviceScaleFactor": 1,
+    "chartViewport": [
+      1000,
+      480
+    ],
+    "pricePlotWidth": 928,
+    "initialVisibleCandles": 116,
+    "wasmDemo": false,
+    "studies": [
+      "EMA_PANE",
+      "RSI",
+      "MACD",
+      "STOCH",
+      "ATR",
+      "OBV"
+    ],
+    "feedRate": 30,
+    "updates": 36,
+    "replacements": 24,
+    "appends": 12,
+    "display": "Use the production default six panes. Fixed visible plot viewport; production vertical overflow and actual canvas height are measured.",
+    "firstPaint": "Published fixture qualification: initial price and range; next rAF; candle pixel count, dimensions and candle timestamp. Independent study endpoint checks after timing."
+  },
+  "expected": {
+    "10000": {
+      "first": {
+        "time": 1760599980000,
+        "open": 213.9,
+        "high": 214.92,
+        "low": 213.66,
+        "close": 214.3,
+        "volume": 242
+      },
+      "last": {
+        "time": 1760600700000,
+        "open": 213.9,
+        "high": 217.08,
+        "low": 213.56,
+        "close": 216.82,
+        "volume": 278
+      },
+      "firstStudies": {
+        "EMA_PANE": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+        "RSI": "59.43",
+        "MACD": "DIF 0.026869  DEA -0.16461  \u67f1 0.19148",
+        "STOCH": "K 81.33  D 74.09",
+        "ATR": "1.34",
+        "OBV": "7,272.00"
+      },
+      "lastStudies": {
+        "EMA_PANE": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+        "RSI": "77.95",
+        "MACD": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+        "STOCH": "K 93.37  D 93.49",
+        "ATR": "2.12",
+        "OBV": "10,434.00"
+      }
+    },
+    "100000": {
+      "first": {
+        "time": 1765999980000,
+        "open": 1375.08,
+        "high": 1376.08,
+        "low": 1374.78,
+        "close": 1374.98,
+        "volume": 445
+      },
+      "last": {
+        "time": 1766000700000,
+        "open": 1375.08,
+        "high": 1377.76,
+        "low": 1374.74,
+        "close": 1377.5,
+        "volume": 481
+      },
+      "firstStudies": {
+        "EMA_PANE": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+        "RSI": "59.89",
+        "MACD": "DIF 0.22836  DEA 0.10403  \u67f1 0.12433",
+        "STOCH": "K 66.97  D 75.87",
+        "ATR": "1.32",
+        "OBV": "352,918.00"
+      },
+      "lastStudies": {
+        "EMA_PANE": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+        "RSI": "80.19",
+        "MACD": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+        "STOCH": "K 93.14  D 92.91",
+        "ATR": "1.80",
+        "OBV": "359,406.00"
+      }
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "count": 10000,
+      "errors": [],
+      "first": {
+        "ms": 47.900000005960464,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.43",
+            "compactValue": "59.43",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.026869  DEA -0.16461  \u67f1 0.19148",
+            "compactValue": "0.026869",
+            "geometry": [
+              12,
+              356,
+              198.296875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 81.33  D 74.09",
+            "compactValue": "81.33",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.34",
+            "compactValue": "1.34",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "7,272.00",
+            "compactValue": "7,272.00",
+            "geometry": [
+              12,
+              485,
+              123.84375,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 30.399999991059303,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "feed": {
+        "feedMs": 1223.400146484375,
+        "sourceMs": 1203.900146484375,
+        "settleMs": 19.199951171875,
+        "offsets": [
+          {
+            "sourceMs": 38.2001953125,
+            "mainReceivedMs": 38.300048828125
+          },
+          {
+            "sourceMs": 71.2001953125,
+            "mainReceivedMs": 71.300048828125
+          },
+          {
+            "sourceMs": 104.300048828125,
+            "mainReceivedMs": 104.400146484375
+          },
+          {
+            "sourceMs": 138.300048828125,
+            "mainReceivedMs": 138.400146484375
+          },
+          {
+            "sourceMs": 171.400146484375,
+            "mainReceivedMs": 171.5
+          },
+          {
+            "sourceMs": 204.60009765625,
+            "mainReceivedMs": 204.699951171875
+          },
+          {
+            "sourceMs": 233.800048828125,
+            "mainReceivedMs": 234
+          },
+          {
+            "sourceMs": 270.400146484375,
+            "mainReceivedMs": 270.60009765625
+          },
+          {
+            "sourceMs": 300.300048828125,
+            "mainReceivedMs": 300.400146484375
+          },
+          {
+            "sourceMs": 333.5,
+            "mainReceivedMs": 333.800048828125
+          },
+          {
+            "sourceMs": 370.5,
+            "mainReceivedMs": 370.60009765625
+          },
+          {
+            "sourceMs": 400,
+            "mainReceivedMs": 400.199951171875
+          },
+          {
+            "sourceMs": 433.800048828125,
+            "mainReceivedMs": 433.900146484375
+          },
+          {
+            "sourceMs": 467,
+            "mainReceivedMs": 467.199951171875
+          },
+          {
+            "sourceMs": 505.10009765625,
+            "mainReceivedMs": 505.199951171875
+          },
+          {
+            "sourceMs": 538.2001953125,
+            "mainReceivedMs": 538.300048828125
+          },
+          {
+            "sourceMs": 567.7001953125,
+            "mainReceivedMs": 567.800048828125
+          },
+          {
+            "sourceMs": 604.800048828125,
+            "mainReceivedMs": 604.900146484375
+          },
+          {
+            "sourceMs": 638,
+            "mainReceivedMs": 638.10009765625
+          },
+          {
+            "sourceMs": 669.5,
+            "mainReceivedMs": 669.60009765625
+          },
+          {
+            "sourceMs": 700.10009765625,
+            "mainReceivedMs": 700.199951171875
+          },
+          {
+            "sourceMs": 738.300048828125,
+            "mainReceivedMs": 738.300048828125
+          },
+          {
+            "sourceMs": 770.5,
+            "mainReceivedMs": 770.5
+          },
+          {
+            "sourceMs": 803.800048828125,
+            "mainReceivedMs": 804
+          },
+          {
+            "sourceMs": 837.300048828125,
+            "mainReceivedMs": 837.300048828125
+          },
+          {
+            "sourceMs": 870.10009765625,
+            "mainReceivedMs": 870.199951171875
+          },
+          {
+            "sourceMs": 900.400146484375,
+            "mainReceivedMs": 900.5
+          },
+          {
+            "sourceMs": 934.300048828125,
+            "mainReceivedMs": 934.5
+          },
+          {
+            "sourceMs": 970.60009765625,
+            "mainReceivedMs": 970.699951171875
+          },
+          {
+            "sourceMs": 1000.300048828125,
+            "mainReceivedMs": 1000.5
+          },
+          {
+            "sourceMs": 1037.2001953125,
+            "mainReceivedMs": 1037.400146484375
+          },
+          {
+            "sourceMs": 1067,
+            "mainReceivedMs": 1067
+          },
+          {
+            "sourceMs": 1100.10009765625,
+            "mainReceivedMs": 1100.199951171875
+          },
+          {
+            "sourceMs": 1138.300048828125,
+            "mainReceivedMs": 1138.400146484375
+          },
+          {
+            "sourceMs": 1167.900146484375,
+            "mainReceivedMs": 1168.199951171875
+          },
+          {
+            "sourceMs": 1203.900146484375,
+            "mainReceivedMs": 1204
+          }
+        ],
+        "frames": [
+          16.599999999999994,
+          16.700000000000017,
+          16.599999999999994,
+          16.69999999999999,
+          16.700000000000017,
+          16.69999999999999,
+          16.599999999999994,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.69999999999999,
+          16.700000000000045,
+          16.599999999999966,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.5,
+          16.699999999999818,
+          16.700000000000045
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1760600700000,
+          "open": 213.9,
+          "high": 217.08,
+          "low": 213.56,
+          "close": 216.82,
+          "volume": 278
+        },
+        "range": {
+          "from": 9896,
+          "to": 10011
+        },
+        "mainCpuPercent": 10.700264990658763,
+        "pixelCounts": [
+          6154,
+          2630
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 1,
+      "count": 100000,
+      "errors": [],
+      "first": {
+        "ms": 38.70000000298023,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.89",
+            "compactValue": "59.89",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.22836  DEA 0.10403  \u67f1 0.12433",
+            "compactValue": "0.22836",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 66.97  D 75.87",
+            "compactValue": "66.97",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.32",
+            "compactValue": "1.32",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "352,918.00",
+            "compactValue": "352,918.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 30.299999999999997,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "feed": {
+        "feedMs": 1223.10009765625,
+        "sourceMs": 1199.800048828125,
+        "settleMs": 23,
+        "offsets": [
+          {
+            "sourceMs": 33.300048828125,
+            "mainReceivedMs": 33.5
+          },
+          {
+            "sourceMs": 71.400146484375,
+            "mainReceivedMs": 71.5
+          },
+          {
+            "sourceMs": 104.60009765625,
+            "mainReceivedMs": 104.599853515625
+          },
+          {
+            "sourceMs": 137.60009765625,
+            "mainReceivedMs": 137.699951171875
+          },
+          {
+            "sourceMs": 170.7001953125,
+            "mainReceivedMs": 170.800048828125
+          },
+          {
+            "sourceMs": 204.800048828125,
+            "mainReceivedMs": 205
+          },
+          {
+            "sourceMs": 238,
+            "mainReceivedMs": 238.199951171875
+          },
+          {
+            "sourceMs": 270.800048828125,
+            "mainReceivedMs": 271
+          },
+          {
+            "sourceMs": 305.10009765625,
+            "mainReceivedMs": 305.199951171875
+          },
+          {
+            "sourceMs": 335.900146484375,
+            "mainReceivedMs": 336.099853515625
+          },
+          {
+            "sourceMs": 369.300048828125,
+            "mainReceivedMs": 369.5
+          },
+          {
+            "sourceMs": 404.5,
+            "mainReceivedMs": 404.800048828125
+          },
+          {
+            "sourceMs": 437.5,
+            "mainReceivedMs": 437.599853515625
+          },
+          {
+            "sourceMs": 468.5,
+            "mainReceivedMs": 468.699951171875
+          },
+          {
+            "sourceMs": 504.800048828125,
+            "mainReceivedMs": 504.89990234375
+          },
+          {
+            "sourceMs": 537.7001953125,
+            "mainReceivedMs": 537.89990234375
+          },
+          {
+            "sourceMs": 570.800048828125,
+            "mainReceivedMs": 570.89990234375
+          },
+          {
+            "sourceMs": 601.400146484375,
+            "mainReceivedMs": 601.599853515625
+          },
+          {
+            "sourceMs": 635.10009765625,
+            "mainReceivedMs": 635.199951171875
+          },
+          {
+            "sourceMs": 671.300048828125,
+            "mainReceivedMs": 671.39990234375
+          },
+          {
+            "sourceMs": 701.300048828125,
+            "mainReceivedMs": 701.300048828125
+          },
+          {
+            "sourceMs": 738.5,
+            "mainReceivedMs": 738.5
+          },
+          {
+            "sourceMs": 771.5,
+            "mainReceivedMs": 771.599853515625
+          },
+          {
+            "sourceMs": 804.7001953125,
+            "mainReceivedMs": 804.699951171875
+          },
+          {
+            "sourceMs": 837.800048828125,
+            "mainReceivedMs": 837.89990234375
+          },
+          {
+            "sourceMs": 867.10009765625,
+            "mainReceivedMs": 867.300048828125
+          },
+          {
+            "sourceMs": 899.800048828125,
+            "mainReceivedMs": 899.800048828125
+          },
+          {
+            "sourceMs": 937.800048828125,
+            "mainReceivedMs": 938
+          },
+          {
+            "sourceMs": 970.900146484375,
+            "mainReceivedMs": 971.099853515625
+          },
+          {
+            "sourceMs": 1005.2001953125,
+            "mainReceivedMs": 1005.300048828125
+          },
+          {
+            "sourceMs": 1035.2001953125,
+            "mainReceivedMs": 1035.300048828125
+          },
+          {
+            "sourceMs": 1070.10009765625,
+            "mainReceivedMs": 1070.199951171875
+          },
+          {
+            "sourceMs": 1102.300048828125,
+            "mainReceivedMs": 1102.39990234375
+          },
+          {
+            "sourceMs": 1138.5,
+            "mainReceivedMs": 1138.599853515625
+          },
+          {
+            "sourceMs": 1169.300048828125,
+            "mainReceivedMs": 1169.5
+          },
+          {
+            "sourceMs": 1199.800048828125,
+            "mainReceivedMs": 1200
+          }
+        ],
+        "frames": [
+          16.69999999999999,
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.599999999999994,
+          16.700000000000017,
+          16.599999999999966,
+          16.80000000000001,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.800000000000068,
+          16.59999999999991,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.800000000000068,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 36,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1766000700000,
+          "open": 1375.08,
+          "high": 1377.76,
+          "low": 1374.74,
+          "close": 1377.5,
+          "volume": 481
+        },
+        "range": {
+          "from": 99896,
+          "to": 100011
+        },
+        "mainCpuPercent": 10.679275095852399,
+        "pixelCounts": [
+          3932,
+          1490
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 2,
+      "count": 100000,
+      "errors": [],
+      "first": {
+        "ms": 45.599999999999994,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.89",
+            "compactValue": "59.89",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.22836  DEA 0.10403  \u67f1 0.12433",
+            "compactValue": "0.22836",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 66.97  D 75.87",
+            "compactValue": "66.97",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.32",
+            "compactValue": "1.32",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "352,918.00",
+            "compactValue": "352,918.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 37.599999997019765,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "feed": {
+        "feedMs": 1224,
+        "sourceMs": 1204.199951171875,
+        "settleMs": 19.60009765625,
+        "offsets": [
+          {
+            "sourceMs": 36.7998046875,
+            "mainReceivedMs": 37.099853515625
+          },
+          {
+            "sourceMs": 67.89990234375,
+            "mainReceivedMs": 68.099853515625
+          },
+          {
+            "sourceMs": 105.099853515625,
+            "mainReceivedMs": 105.300048828125
+          },
+          {
+            "sourceMs": 138.199951171875,
+            "mainReceivedMs": 138.300048828125
+          },
+          {
+            "sourceMs": 170.699951171875,
+            "mainReceivedMs": 170.89990234375
+          },
+          {
+            "sourceMs": 204.89990234375,
+            "mainReceivedMs": 205
+          },
+          {
+            "sourceMs": 235.699951171875,
+            "mainReceivedMs": 235.89990234375
+          },
+          {
+            "sourceMs": 268.699951171875,
+            "mainReceivedMs": 269
+          },
+          {
+            "sourceMs": 301.2998046875,
+            "mainReceivedMs": 301.599853515625
+          },
+          {
+            "sourceMs": 335.699951171875,
+            "mainReceivedMs": 336
+          },
+          {
+            "sourceMs": 370.89990234375,
+            "mainReceivedMs": 371.099853515625
+          },
+          {
+            "sourceMs": 403.099853515625,
+            "mainReceivedMs": 403.39990234375
+          },
+          {
+            "sourceMs": 436.5,
+            "mainReceivedMs": 437.099853515625
+          },
+          {
+            "sourceMs": 471.7998046875,
+            "mainReceivedMs": 472
+          },
+          {
+            "sourceMs": 504.89990234375,
+            "mainReceivedMs": 505.199951171875
+          },
+          {
+            "sourceMs": 538,
+            "mainReceivedMs": 538.300048828125
+          },
+          {
+            "sourceMs": 571.199951171875,
+            "mainReceivedMs": 571.39990234375
+          },
+          {
+            "sourceMs": 604.2998046875,
+            "mainReceivedMs": 604.599853515625
+          },
+          {
+            "sourceMs": 637.5,
+            "mainReceivedMs": 637.800048828125
+          },
+          {
+            "sourceMs": 666.2998046875,
+            "mainReceivedMs": 666.599853515625
+          },
+          {
+            "sourceMs": 703.699951171875,
+            "mainReceivedMs": 704.099853515625
+          },
+          {
+            "sourceMs": 736.89990234375,
+            "mainReceivedMs": 737.099853515625
+          },
+          {
+            "sourceMs": 768,
+            "mainReceivedMs": 768.199951171875
+          },
+          {
+            "sourceMs": 801.39990234375,
+            "mainReceivedMs": 801.699951171875
+          },
+          {
+            "sourceMs": 835.199951171875,
+            "mainReceivedMs": 835.5
+          },
+          {
+            "sourceMs": 868.2998046875,
+            "mainReceivedMs": 868.5
+          },
+          {
+            "sourceMs": 903.39990234375,
+            "mainReceivedMs": 903.599853515625
+          },
+          {
+            "sourceMs": 937.5,
+            "mainReceivedMs": 937.699951171875
+          },
+          {
+            "sourceMs": 971.599853515625,
+            "mainReceivedMs": 971.89990234375
+          },
+          {
+            "sourceMs": 1000.39990234375,
+            "mainReceivedMs": 1000.5
+          },
+          {
+            "sourceMs": 1035.89990234375,
+            "mainReceivedMs": 1036.099853515625
+          },
+          {
+            "sourceMs": 1068.2998046875,
+            "mainReceivedMs": 1068.599853515625
+          },
+          {
+            "sourceMs": 1104.599853515625,
+            "mainReceivedMs": 1104.800048828125
+          },
+          {
+            "sourceMs": 1136.89990234375,
+            "mainReceivedMs": 1137.099853515625
+          },
+          {
+            "sourceMs": 1168.099853515625,
+            "mainReceivedMs": 1168.300048828125
+          },
+          {
+            "sourceMs": 1204.199951171875,
+            "mainReceivedMs": 1204.5
+          }
+        ],
+        "frames": [
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.80000000000001,
+          16.599999999999966,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.800000000000068,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.600000000000136,
+          16.699999999999818
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1766000700000,
+          "open": 1375.08,
+          "high": 1377.76,
+          "low": 1374.74,
+          "close": 1377.5,
+          "volume": 481
+        },
+        "range": {
+          "from": 99896,
+          "to": 100011
+        },
+        "mainCpuPercent": 10.344919308691818,
+        "pixelCounts": [
+          3932,
+          1490
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 2,
+      "count": 10000,
+      "errors": [],
+      "first": {
+        "ms": 35.2,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.43",
+            "compactValue": "59.43",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.026869  DEA -0.16461  \u67f1 0.19148",
+            "compactValue": "0.026869",
+            "geometry": [
+              12,
+              356,
+              198.296875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 81.33  D 74.09",
+            "compactValue": "81.33",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.34",
+            "compactValue": "1.34",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "7,272.00",
+            "compactValue": "7,272.00",
+            "geometry": [
+              12,
+              485,
+              123.84375,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 32.79999999701977,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "feed": {
+        "feedMs": 1224.5,
+        "sourceMs": 1204.5,
+        "settleMs": 19.7001953125,
+        "offsets": [
+          {
+            "sourceMs": 38.10009765625,
+            "mainReceivedMs": 38.30029296875
+          },
+          {
+            "sourceMs": 71.300048828125,
+            "mainReceivedMs": 71.30029296875
+          },
+          {
+            "sourceMs": 103.400146484375,
+            "mainReceivedMs": 103.400146484375
+          },
+          {
+            "sourceMs": 137.60009765625,
+            "mainReceivedMs": 137.7001953125
+          },
+          {
+            "sourceMs": 170.10009765625,
+            "mainReceivedMs": 170.100341796875
+          },
+          {
+            "sourceMs": 204.2001953125,
+            "mainReceivedMs": 204.400146484375
+          },
+          {
+            "sourceMs": 238.400146484375,
+            "mainReceivedMs": 238.600341796875
+          },
+          {
+            "sourceMs": 267.60009765625,
+            "mainReceivedMs": 267.80029296875
+          },
+          {
+            "sourceMs": 301.400146484375,
+            "mainReceivedMs": 301.500244140625
+          },
+          {
+            "sourceMs": 336.400146484375,
+            "mainReceivedMs": 336.600341796875
+          },
+          {
+            "sourceMs": 370.7001953125,
+            "mainReceivedMs": 370.80029296875
+          },
+          {
+            "sourceMs": 400.400146484375,
+            "mainReceivedMs": 400.500244140625
+          },
+          {
+            "sourceMs": 437.60009765625,
+            "mainReceivedMs": 437.900146484375
+          },
+          {
+            "sourceMs": 468,
+            "mainReceivedMs": 468.2001953125
+          },
+          {
+            "sourceMs": 500.60009765625,
+            "mainReceivedMs": 500.80029296875
+          },
+          {
+            "sourceMs": 536.60009765625,
+            "mainReceivedMs": 536.80029296875
+          },
+          {
+            "sourceMs": 569.10009765625,
+            "mainReceivedMs": 569.30029296875
+          },
+          {
+            "sourceMs": 604.300048828125,
+            "mainReceivedMs": 604.400146484375
+          },
+          {
+            "sourceMs": 637.400146484375,
+            "mainReceivedMs": 637.600341796875
+          },
+          {
+            "sourceMs": 670.300048828125,
+            "mainReceivedMs": 670.400146484375
+          },
+          {
+            "sourceMs": 702.7001953125,
+            "mainReceivedMs": 702.900146484375
+          },
+          {
+            "sourceMs": 737.900146484375,
+            "mainReceivedMs": 738.000244140625
+          },
+          {
+            "sourceMs": 771,
+            "mainReceivedMs": 771.2001953125
+          },
+          {
+            "sourceMs": 800.400146484375,
+            "mainReceivedMs": 800.600341796875
+          },
+          {
+            "sourceMs": 837.60009765625,
+            "mainReceivedMs": 837.80029296875
+          },
+          {
+            "sourceMs": 866.10009765625,
+            "mainReceivedMs": 866.100341796875
+          },
+          {
+            "sourceMs": 904.300048828125,
+            "mainReceivedMs": 904.30029296875
+          },
+          {
+            "sourceMs": 937.7001953125,
+            "mainReceivedMs": 937.80029296875
+          },
+          {
+            "sourceMs": 970.800048828125,
+            "mainReceivedMs": 970.900146484375
+          },
+          {
+            "sourceMs": 1004.5,
+            "mainReceivedMs": 1004.600341796875
+          },
+          {
+            "sourceMs": 1036.300048828125,
+            "mainReceivedMs": 1036.400146484375
+          },
+          {
+            "sourceMs": 1071.5,
+            "mainReceivedMs": 1071.7001953125
+          },
+          {
+            "sourceMs": 1103.2001953125,
+            "mainReceivedMs": 1103.30029296875
+          },
+          {
+            "sourceMs": 1138.300048828125,
+            "mainReceivedMs": 1138.400146484375
+          },
+          {
+            "sourceMs": 1171.400146484375,
+            "mainReceivedMs": 1171.500244140625
+          },
+          {
+            "sourceMs": 1204.5,
+            "mainReceivedMs": 1204.7001953125
+          }
+        ],
+        "frames": [
+          16.69999999999999,
+          16.700000000000017,
+          16.599999999999994,
+          16.799999999999983,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.599999999999966,
+          16.80000000000001,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.599999999999966,
+          16.69999999999999,
+          16.700000000000045,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.799999999999955,
+          16.59999999999991,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1760600700000,
+          "open": 213.9,
+          "high": 217.08,
+          "low": 213.56,
+          "close": 216.82,
+          "volume": 278
+        },
+        "range": {
+          "from": 9896,
+          "to": 10011
+        },
+        "mainCpuPercent": 12.608044572771256,
+        "pixelCounts": [
+          6154,
+          2630
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 3,
+      "count": 10000,
+      "errors": [],
+      "first": {
+        "ms": 36.60000000596047,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.43",
+            "compactValue": "59.43",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.026869  DEA -0.16461  \u67f1 0.19148",
+            "compactValue": "0.026869",
+            "geometry": [
+              12,
+              356,
+              198.296875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 81.33  D 74.09",
+            "compactValue": "81.33",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.34",
+            "compactValue": "1.34",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "7,272.00",
+            "compactValue": "7,272.00",
+            "geometry": [
+              12,
+              485,
+              123.84375,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 31,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "feed": {
+        "feedMs": 1224.099853515625,
+        "sourceMs": 1204.900146484375,
+        "settleMs": 18.69970703125,
+        "offsets": [
+          {
+            "sourceMs": 38.10009765625,
+            "mainReceivedMs": 38.099853515625
+          },
+          {
+            "sourceMs": 71.199951171875,
+            "mainReceivedMs": 71.099853515625
+          },
+          {
+            "sourceMs": 104.199951171875,
+            "mainReceivedMs": 104.199951171875
+          },
+          {
+            "sourceMs": 137.300048828125,
+            "mainReceivedMs": 137.300048828125
+          },
+          {
+            "sourceMs": 167,
+            "mainReceivedMs": 167.099853515625
+          },
+          {
+            "sourceMs": 203.300048828125,
+            "mainReceivedMs": 203.39990234375
+          },
+          {
+            "sourceMs": 236.60009765625,
+            "mainReceivedMs": 236.599853515625
+          },
+          {
+            "sourceMs": 270.699951171875,
+            "mainReceivedMs": 270.800048828125
+          },
+          {
+            "sourceMs": 304.199951171875,
+            "mainReceivedMs": 304.300048828125
+          },
+          {
+            "sourceMs": 333.800048828125,
+            "mainReceivedMs": 333.800048828125
+          },
+          {
+            "sourceMs": 368.400146484375,
+            "mainReceivedMs": 368.39990234375
+          },
+          {
+            "sourceMs": 404,
+            "mainReceivedMs": 404.099853515625
+          },
+          {
+            "sourceMs": 437.699951171875,
+            "mainReceivedMs": 438
+          },
+          {
+            "sourceMs": 470,
+            "mainReceivedMs": 470.099853515625
+          },
+          {
+            "sourceMs": 503.699951171875,
+            "mainReceivedMs": 503.800048828125
+          },
+          {
+            "sourceMs": 537.900146484375,
+            "mainReceivedMs": 537.89990234375
+          },
+          {
+            "sourceMs": 571,
+            "mainReceivedMs": 571.099853515625
+          },
+          {
+            "sourceMs": 604.199951171875,
+            "mainReceivedMs": 604.300048828125
+          },
+          {
+            "sourceMs": 633.5,
+            "mainReceivedMs": 633.5
+          },
+          {
+            "sourceMs": 666.900146484375,
+            "mainReceivedMs": 667
+          },
+          {
+            "sourceMs": 704,
+            "mainReceivedMs": 703.89990234375
+          },
+          {
+            "sourceMs": 738.199951171875,
+            "mainReceivedMs": 738.5
+          },
+          {
+            "sourceMs": 771.300048828125,
+            "mainReceivedMs": 771.300048828125
+          },
+          {
+            "sourceMs": 803.5,
+            "mainReceivedMs": 803.5
+          },
+          {
+            "sourceMs": 837.10009765625,
+            "mainReceivedMs": 837.099853515625
+          },
+          {
+            "sourceMs": 870,
+            "mainReceivedMs": 870
+          },
+          {
+            "sourceMs": 903.300048828125,
+            "mainReceivedMs": 903.39990234375
+          },
+          {
+            "sourceMs": 936.60009765625,
+            "mainReceivedMs": 936.599853515625
+          },
+          {
+            "sourceMs": 970.699951171875,
+            "mainReceivedMs": 970.800048828125
+          },
+          {
+            "sourceMs": 1004.900146484375,
+            "mainReceivedMs": 1005
+          },
+          {
+            "sourceMs": 1036.60009765625,
+            "mainReceivedMs": 1036.599853515625
+          },
+          {
+            "sourceMs": 1070.800048828125,
+            "mainReceivedMs": 1070.800048828125
+          },
+          {
+            "sourceMs": 1104.5,
+            "mainReceivedMs": 1104.5
+          },
+          {
+            "sourceMs": 1137.699951171875,
+            "mainReceivedMs": 1137.800048828125
+          },
+          {
+            "sourceMs": 1170.900146484375,
+            "mainReceivedMs": 1170.89990234375
+          },
+          {
+            "sourceMs": 1204.900146484375,
+            "mainReceivedMs": 1204.89990234375
+          }
+        ],
+        "frames": [
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.599999999999994,
+          16.69999999999999,
+          16.700000000000045,
+          16.599999999999966,
+          16.600000000000023,
+          16.80000000000001,
+          16.599999999999966,
+          16.69999999999999,
+          16.700000000000045,
+          16.599999999999966,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.59999999999991,
+          16.800000000000068,
+          16.600000000000023,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.800000000000182
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1760600700000,
+          "open": 213.9,
+          "high": 217.08,
+          "low": 213.56,
+          "close": 216.82,
+          "volume": 278
+        },
+        "range": {
+          "from": 9896,
+          "to": 10011
+        },
+        "mainCpuPercent": 13.257219804039817,
+        "pixelCounts": [
+          6154,
+          2630
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 3,
+      "count": 100000,
+      "errors": [],
+      "first": {
+        "ms": 51,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.89",
+            "compactValue": "59.89",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.22836  DEA 0.10403  \u67f1 0.12433",
+            "compactValue": "0.22836",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 66.97  D 75.87",
+            "compactValue": "66.97",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.32",
+            "compactValue": "1.32",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "352,918.00",
+            "compactValue": "352,918.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 28.799999997019768,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "feed": {
+        "feedMs": 1221.39990234375,
+        "sourceMs": 1202.699951171875,
+        "settleMs": 18.5,
+        "offsets": [
+          {
+            "sourceMs": 37.300048828125,
+            "mainReceivedMs": 37.5
+          },
+          {
+            "sourceMs": 68.10009765625,
+            "mainReceivedMs": 68.300048828125
+          },
+          {
+            "sourceMs": 104.300048828125,
+            "mainReceivedMs": 104.5
+          },
+          {
+            "sourceMs": 137.39990234375,
+            "mainReceivedMs": 137.5
+          },
+          {
+            "sourceMs": 171.60009765625,
+            "mainReceivedMs": 171.699951171875
+          },
+          {
+            "sourceMs": 204.699951171875,
+            "mainReceivedMs": 204.800048828125
+          },
+          {
+            "sourceMs": 233.800048828125,
+            "mainReceivedMs": 233.800048828125
+          },
+          {
+            "sourceMs": 266.39990234375,
+            "mainReceivedMs": 266.60009765625
+          },
+          {
+            "sourceMs": 304.5,
+            "mainReceivedMs": 304.699951171875
+          },
+          {
+            "sourceMs": 337.800048828125,
+            "mainReceivedMs": 337.89990234375
+          },
+          {
+            "sourceMs": 370.89990234375,
+            "mainReceivedMs": 371.10009765625
+          },
+          {
+            "sourceMs": 403.699951171875,
+            "mainReceivedMs": 403.89990234375
+          },
+          {
+            "sourceMs": 434.300048828125,
+            "mainReceivedMs": 434.39990234375
+          },
+          {
+            "sourceMs": 469.39990234375,
+            "mainReceivedMs": 469.5
+          },
+          {
+            "sourceMs": 503.5,
+            "mainReceivedMs": 503.60009765625
+          },
+          {
+            "sourceMs": 533.199951171875,
+            "mainReceivedMs": 533.39990234375
+          },
+          {
+            "sourceMs": 571.5,
+            "mainReceivedMs": 571.60009765625
+          },
+          {
+            "sourceMs": 604.699951171875,
+            "mainReceivedMs": 604.800048828125
+          },
+          {
+            "sourceMs": 636.89990234375,
+            "mainReceivedMs": 637
+          },
+          {
+            "sourceMs": 671.10009765625,
+            "mainReceivedMs": 671.300048828125
+          },
+          {
+            "sourceMs": 703.699951171875,
+            "mainReceivedMs": 703.800048828125
+          },
+          {
+            "sourceMs": 737.89990234375,
+            "mainReceivedMs": 738
+          },
+          {
+            "sourceMs": 771,
+            "mainReceivedMs": 771.199951171875
+          },
+          {
+            "sourceMs": 804,
+            "mainReceivedMs": 804.10009765625
+          },
+          {
+            "sourceMs": 835.300048828125,
+            "mainReceivedMs": 835.300048828125
+          },
+          {
+            "sourceMs": 869.800048828125,
+            "mainReceivedMs": 869.89990234375
+          },
+          {
+            "sourceMs": 900.699951171875,
+            "mainReceivedMs": 900.800048828125
+          },
+          {
+            "sourceMs": 934.699951171875,
+            "mainReceivedMs": 934.800048828125
+          },
+          {
+            "sourceMs": 967.699951171875,
+            "mainReceivedMs": 967.800048828125
+          },
+          {
+            "sourceMs": 1003,
+            "mainReceivedMs": 1003.199951171875
+          },
+          {
+            "sourceMs": 1037.300048828125,
+            "mainReceivedMs": 1037.39990234375
+          },
+          {
+            "sourceMs": 1067.800048828125,
+            "mainReceivedMs": 1068
+          },
+          {
+            "sourceMs": 1105,
+            "mainReceivedMs": 1105.10009765625
+          },
+          {
+            "sourceMs": 1133.39990234375,
+            "mainReceivedMs": 1133.5
+          },
+          {
+            "sourceMs": 1171.300048828125,
+            "mainReceivedMs": 1171.39990234375
+          },
+          {
+            "sourceMs": 1202.699951171875,
+            "mainReceivedMs": 1202.89990234375
+          }
+        ],
+        "frames": [
+          16.69999999999999,
+          16.5,
+          16.700000000000017,
+          16.799999999999983,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.599999999999966,
+          16.69999999999999,
+          16.700000000000045,
+          16.69999999999999,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1766000700000,
+          "open": 1375.08,
+          "high": 1377.76,
+          "low": 1374.74,
+          "close": 1377.5,
+          "volume": 481
+        },
+        "range": {
+          "from": 99896,
+          "to": 100011
+        },
+        "mainCpuPercent": 11.86962678711713,
+        "pixelCounts": [
+          3932,
+          1490
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 4,
+      "count": 100000,
+      "errors": [],
+      "first": {
+        "ms": 46.70000000894069,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.89",
+            "compactValue": "59.89",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.22836  DEA 0.10403  \u67f1 0.12433",
+            "compactValue": "0.22836",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 66.97  D 75.87",
+            "compactValue": "66.97",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.32",
+            "compactValue": "1.32",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "352,918.00",
+            "compactValue": "352,918.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 24.89999999701977,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "feed": {
+        "feedMs": 1221.199951171875,
+        "sourceMs": 1204.39990234375,
+        "settleMs": 16.39990234375,
+        "offsets": [
+          {
+            "sourceMs": 38.099853515625,
+            "mainReceivedMs": 38.099853515625
+          },
+          {
+            "sourceMs": 71.099853515625,
+            "mainReceivedMs": 71.19970703125
+          },
+          {
+            "sourceMs": 104.2998046875,
+            "mainReceivedMs": 104.2998046875
+          },
+          {
+            "sourceMs": 138.39990234375,
+            "mainReceivedMs": 138.499755859375
+          },
+          {
+            "sourceMs": 167.2998046875,
+            "mainReceivedMs": 167.399658203125
+          },
+          {
+            "sourceMs": 201.199951171875,
+            "mainReceivedMs": 201.19970703125
+          },
+          {
+            "sourceMs": 238.5,
+            "mainReceivedMs": 238.599853515625
+          },
+          {
+            "sourceMs": 271.099853515625,
+            "mainReceivedMs": 271.19970703125
+          },
+          {
+            "sourceMs": 303,
+            "mainReceivedMs": 303.099853515625
+          },
+          {
+            "sourceMs": 338.199951171875,
+            "mainReceivedMs": 338.7998046875
+          },
+          {
+            "sourceMs": 371.099853515625,
+            "mainReceivedMs": 371.2998046875
+          },
+          {
+            "sourceMs": 401.2998046875,
+            "mainReceivedMs": 401.2998046875
+          },
+          {
+            "sourceMs": 435,
+            "mainReceivedMs": 434.999755859375
+          },
+          {
+            "sourceMs": 468.199951171875,
+            "mainReceivedMs": 468.19970703125
+          },
+          {
+            "sourceMs": 504.39990234375,
+            "mainReceivedMs": 504.599853515625
+          },
+          {
+            "sourceMs": 533.7998046875,
+            "mainReceivedMs": 533.69970703125
+          },
+          {
+            "sourceMs": 567.89990234375,
+            "mainReceivedMs": 567.899658203125
+          },
+          {
+            "sourceMs": 605.099853515625,
+            "mainReceivedMs": 605.499755859375
+          },
+          {
+            "sourceMs": 637.39990234375,
+            "mainReceivedMs": 637.499755859375
+          },
+          {
+            "sourceMs": 671.599853515625,
+            "mainReceivedMs": 671.69970703125
+          },
+          {
+            "sourceMs": 704.2998046875,
+            "mainReceivedMs": 704.2998046875
+          },
+          {
+            "sourceMs": 737.2998046875,
+            "mainReceivedMs": 737.399658203125
+          },
+          {
+            "sourceMs": 771.099853515625,
+            "mainReceivedMs": 771.19970703125
+          },
+          {
+            "sourceMs": 800.5,
+            "mainReceivedMs": 800.499755859375
+          },
+          {
+            "sourceMs": 834.5,
+            "mainReceivedMs": 834.499755859375
+          },
+          {
+            "sourceMs": 871.5,
+            "mainReceivedMs": 871.499755859375
+          },
+          {
+            "sourceMs": 904.599853515625,
+            "mainReceivedMs": 904.599853515625
+          },
+          {
+            "sourceMs": 937.699951171875,
+            "mainReceivedMs": 937.7998046875
+          },
+          {
+            "sourceMs": 968.699951171875,
+            "mainReceivedMs": 968.7998046875
+          },
+          {
+            "sourceMs": 1000.599853515625,
+            "mainReceivedMs": 1000.69970703125
+          },
+          {
+            "sourceMs": 1037.699951171875,
+            "mainReceivedMs": 1037.7998046875
+          },
+          {
+            "sourceMs": 1068,
+            "mainReceivedMs": 1068.19970703125
+          },
+          {
+            "sourceMs": 1102.2998046875,
+            "mainReceivedMs": 1102.399658203125
+          },
+          {
+            "sourceMs": 1134.5,
+            "mainReceivedMs": 1134.599853515625
+          },
+          {
+            "sourceMs": 1168.699951171875,
+            "mainReceivedMs": 1168.69970703125
+          },
+          {
+            "sourceMs": 1204.39990234375,
+            "mainReceivedMs": 1204.499755859375
+          }
+        ],
+        "frames": [
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.700000000000017,
+          16.599999999999994,
+          16.599999999999994,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.700000000000045,
+          16.69999999999999,
+          16.599999999999966,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.700000000000045,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.599999999999966,
+          16.69999999999999,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.59999999999991,
+          16.800000000000068,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.59999999999991
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1766000700000,
+          "open": 1375.08,
+          "high": 1377.76,
+          "low": 1374.74,
+          "close": 1377.5,
+          "volume": 481
+        },
+        "range": {
+          "from": 99896,
+          "to": 100011
+        },
+        "mainCpuPercent": 11.638641565940812,
+        "pixelCounts": [
+          3932,
+          1490
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 4,
+      "count": 10000,
+      "errors": [],
+      "first": {
+        "ms": 35.300000002980234,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.43",
+            "compactValue": "59.43",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.026869  DEA -0.16461  \u67f1 0.19148",
+            "compactValue": "0.026869",
+            "geometry": [
+              12,
+              356,
+              198.296875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 81.33  D 74.09",
+            "compactValue": "81.33",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.34",
+            "compactValue": "1.34",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "7,272.00",
+            "compactValue": "7,272.00",
+            "geometry": [
+              12,
+              485,
+              123.84375,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 33.4,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "feed": {
+        "feedMs": 1222.699951171875,
+        "sourceMs": 1202.5,
+        "settleMs": 19.89990234375,
+        "offsets": [
+          {
+            "sourceMs": 38.199951171875,
+            "mainReceivedMs": 38.5
+          },
+          {
+            "sourceMs": 70.099853515625,
+            "mainReceivedMs": 70.300048828125
+          },
+          {
+            "sourceMs": 104.199951171875,
+            "mainReceivedMs": 104.39990234375
+          },
+          {
+            "sourceMs": 138.39990234375,
+            "mainReceivedMs": 138.5
+          },
+          {
+            "sourceMs": 170.099853515625,
+            "mainReceivedMs": 170.300048828125
+          },
+          {
+            "sourceMs": 202.5,
+            "mainReceivedMs": 202.699951171875
+          },
+          {
+            "sourceMs": 236.699951171875,
+            "mainReceivedMs": 237.099853515625
+          },
+          {
+            "sourceMs": 271.099853515625,
+            "mainReceivedMs": 271.300048828125
+          },
+          {
+            "sourceMs": 302.89990234375,
+            "mainReceivedMs": 303.199951171875
+          },
+          {
+            "sourceMs": 336.800048828125,
+            "mainReceivedMs": 337
+          },
+          {
+            "sourceMs": 370.39990234375,
+            "mainReceivedMs": 370.699951171875
+          },
+          {
+            "sourceMs": 403.099853515625,
+            "mainReceivedMs": 403.300048828125
+          },
+          {
+            "sourceMs": 437.300048828125,
+            "mainReceivedMs": 437.5
+          },
+          {
+            "sourceMs": 470.099853515625,
+            "mainReceivedMs": 470.300048828125
+          },
+          {
+            "sourceMs": 501.5,
+            "mainReceivedMs": 501.699951171875
+          },
+          {
+            "sourceMs": 536.89990234375,
+            "mainReceivedMs": 537.099853515625
+          },
+          {
+            "sourceMs": 571.199951171875,
+            "mainReceivedMs": 571.5
+          },
+          {
+            "sourceMs": 603.39990234375,
+            "mainReceivedMs": 603.699951171875
+          },
+          {
+            "sourceMs": 637,
+            "mainReceivedMs": 637.199951171875
+          },
+          {
+            "sourceMs": 670.199951171875,
+            "mainReceivedMs": 670.39990234375
+          },
+          {
+            "sourceMs": 704.199951171875,
+            "mainReceivedMs": 704.699951171875
+          },
+          {
+            "sourceMs": 737.199951171875,
+            "mainReceivedMs": 737.5
+          },
+          {
+            "sourceMs": 770.5,
+            "mainReceivedMs": 770.800048828125
+          },
+          {
+            "sourceMs": 804.599853515625,
+            "mainReceivedMs": 804.699951171875
+          },
+          {
+            "sourceMs": 837.699951171875,
+            "mainReceivedMs": 837.800048828125
+          },
+          {
+            "sourceMs": 865.89990234375,
+            "mainReceivedMs": 866.099853515625
+          },
+          {
+            "sourceMs": 901.89990234375,
+            "mainReceivedMs": 902
+          },
+          {
+            "sourceMs": 937.199951171875,
+            "mainReceivedMs": 937.39990234375
+          },
+          {
+            "sourceMs": 971.300048828125,
+            "mainReceivedMs": 971.39990234375
+          },
+          {
+            "sourceMs": 1001.5,
+            "mainReceivedMs": 1001.599853515625
+          },
+          {
+            "sourceMs": 1037.5,
+            "mainReceivedMs": 1037.800048828125
+          },
+          {
+            "sourceMs": 1068.39990234375,
+            "mainReceivedMs": 1068.699951171875
+          },
+          {
+            "sourceMs": 1103.199951171875,
+            "mainReceivedMs": 1103.39990234375
+          },
+          {
+            "sourceMs": 1138.300048828125,
+            "mainReceivedMs": 1138.699951171875
+          },
+          {
+            "sourceMs": 1171,
+            "mainReceivedMs": 1171.199951171875
+          },
+          {
+            "sourceMs": 1202.5,
+            "mainReceivedMs": 1202.800048828125
+          }
+        ],
+        "frames": [
+          16.69999999999999,
+          16.700000000000017,
+          16.69999999999999,
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.69999999999999,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.599999999999966,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1760600700000,
+          "open": 213.9,
+          "high": 217.08,
+          "low": 213.56,
+          "close": 216.82,
+          "volume": 278
+        },
+        "range": {
+          "from": 9896,
+          "to": 10011
+        },
+        "mainCpuPercent": 9.420746527874952,
+        "pixelCounts": [
+          6154,
+          2630
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 5,
+      "count": 10000,
+      "errors": [],
+      "first": {
+        "ms": 39.99999999701977,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "213.42 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.43",
+            "compactValue": "59.43",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.026869  DEA -0.16461  \u67f1 0.19148",
+            "compactValue": "0.026869",
+            "geometry": [
+              12,
+              356,
+              198.296875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 81.33  D 74.09",
+            "compactValue": "81.33",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.34",
+            "compactValue": "1.34",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "7,272.00",
+            "compactValue": "7,272.00",
+            "geometry": [
+              12,
+              485,
+              123.84375,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 35.199999997019766,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          3140,
+          2950
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "feed": {
+        "feedMs": 1224.099853515625,
+        "sourceMs": 1203.800048828125,
+        "settleMs": 19.89990234375,
+        "offsets": [
+          {
+            "sourceMs": 38.10009765625,
+            "mainReceivedMs": 38.199951171875
+          },
+          {
+            "sourceMs": 71.199951171875,
+            "mainReceivedMs": 71.10009765625
+          },
+          {
+            "sourceMs": 104.300048828125,
+            "mainReceivedMs": 104.300048828125
+          },
+          {
+            "sourceMs": 136.300048828125,
+            "mainReceivedMs": 136.300048828125
+          },
+          {
+            "sourceMs": 171.60009765625,
+            "mainReceivedMs": 171.699951171875
+          },
+          {
+            "sourceMs": 204.800048828125,
+            "mainReceivedMs": 204.89990234375
+          },
+          {
+            "sourceMs": 238,
+            "mainReceivedMs": 238.10009765625
+          },
+          {
+            "sourceMs": 271.400146484375,
+            "mainReceivedMs": 271.5
+          },
+          {
+            "sourceMs": 304.5,
+            "mainReceivedMs": 304.5
+          },
+          {
+            "sourceMs": 336.400146484375,
+            "mainReceivedMs": 336.300048828125
+          },
+          {
+            "sourceMs": 371.400146484375,
+            "mainReceivedMs": 371.39990234375
+          },
+          {
+            "sourceMs": 404,
+            "mainReceivedMs": 404.10009765625
+          },
+          {
+            "sourceMs": 438.199951171875,
+            "mainReceivedMs": 438.10009765625
+          },
+          {
+            "sourceMs": 471.300048828125,
+            "mainReceivedMs": 471.300048828125
+          },
+          {
+            "sourceMs": 504,
+            "mainReceivedMs": 503.89990234375
+          },
+          {
+            "sourceMs": 536.10009765625,
+            "mainReceivedMs": 536
+          },
+          {
+            "sourceMs": 566.900146484375,
+            "mainReceivedMs": 566.800048828125
+          },
+          {
+            "sourceMs": 605,
+            "mainReceivedMs": 605
+          },
+          {
+            "sourceMs": 637.900146484375,
+            "mainReceivedMs": 638
+          },
+          {
+            "sourceMs": 667.60009765625,
+            "mainReceivedMs": 667.60009765625
+          },
+          {
+            "sourceMs": 701.699951171875,
+            "mainReceivedMs": 701.699951171875
+          },
+          {
+            "sourceMs": 734.699951171875,
+            "mainReceivedMs": 734.699951171875
+          },
+          {
+            "sourceMs": 767.199951171875,
+            "mainReceivedMs": 767.10009765625
+          },
+          {
+            "sourceMs": 804.300048828125,
+            "mainReceivedMs": 804.199951171875
+          },
+          {
+            "sourceMs": 838.10009765625,
+            "mainReceivedMs": 838.10009765625
+          },
+          {
+            "sourceMs": 867.400146484375,
+            "mainReceivedMs": 867.39990234375
+          },
+          {
+            "sourceMs": 904.5,
+            "mainReceivedMs": 904.5
+          },
+          {
+            "sourceMs": 937.60009765625,
+            "mainReceivedMs": 937.60009765625
+          },
+          {
+            "sourceMs": 971.800048828125,
+            "mainReceivedMs": 971.800048828125
+          },
+          {
+            "sourceMs": 1004.800048828125,
+            "mainReceivedMs": 1004.89990234375
+          },
+          {
+            "sourceMs": 1037.699951171875,
+            "mainReceivedMs": 1037.800048828125
+          },
+          {
+            "sourceMs": 1070.900146484375,
+            "mainReceivedMs": 1070.89990234375
+          },
+          {
+            "sourceMs": 1105,
+            "mainReceivedMs": 1105
+          },
+          {
+            "sourceMs": 1134.699951171875,
+            "mainReceivedMs": 1134.699951171875
+          },
+          {
+            "sourceMs": 1170.60009765625,
+            "mainReceivedMs": 1170.60009765625
+          },
+          {
+            "sourceMs": 1203.800048828125,
+            "mainReceivedMs": 1203.89990234375
+          }
+        ],
+        "frames": [
+          16.69999999999999,
+          16.700000000000017,
+          16.599999999999994,
+          16.69999999999999,
+          16.700000000000017,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.599999999999966,
+          16.80000000000001,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.799999999999955,
+          16.5,
+          16.799999999999955,
+          16.600000000000023,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1760600700000,
+          "open": 213.9,
+          "high": 217.08,
+          "low": 213.56,
+          "close": 216.82,
+          "volume": 278
+        },
+        "range": {
+          "from": 9896,
+          "to": 10011
+        },
+        "mainCpuPercent": 8.761985433499461,
+        "pixelCounts": [
+          6154,
+          2630
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "215.25 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              232.34375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "77.95",
+            "compactValue": "77.95",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83288  DEA 0.61143  \u67f1 0.22145",
+            "compactValue": "0.83288",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.37  D 93.49",
+            "compactValue": "93.37",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "2.12",
+            "compactValue": "2.12",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "10,434.00",
+            "compactValue": "10,434.00",
+            "geometry": [
+              12,
+              485,
+              131.046875,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    {
+      "round": 5,
+      "count": 100000,
+      "errors": [],
+      "first": {
+        "ms": 35.199999997019766,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "firstStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,374.30 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "59.89",
+            "compactValue": "59.89",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.22836  DEA 0.10403  \u67f1 0.12433",
+            "compactValue": "0.22836",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 66.97  D 75.87",
+            "compactValue": "66.97",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.32",
+            "compactValue": "1.32",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "352,918.00",
+            "compactValue": "352,918.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "feedMount": {
+        "ms": 31.599999997019765,
+        "range": {
+          "from": 99884,
+          "to": 99999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          2525,
+          2474
+        ],
+        "initial": {
+          "time": 1765999980000,
+          "open": 1375.08,
+          "high": 1376.08,
+          "low": 1374.78,
+          "close": 1374.98,
+          "volume": 445
+        }
+      },
+      "feed": {
+        "feedMs": 1225.39990234375,
+        "sourceMs": 1204,
+        "settleMs": 21,
+        "offsets": [
+          {
+            "sourceMs": 38.2001953125,
+            "mainReceivedMs": 38.10009765625
+          },
+          {
+            "sourceMs": 71.2001953125,
+            "mainReceivedMs": 71.10009765625
+          },
+          {
+            "sourceMs": 104.300048828125,
+            "mainReceivedMs": 104.10009765625
+          },
+          {
+            "sourceMs": 138.400146484375,
+            "mainReceivedMs": 138.300048828125
+          },
+          {
+            "sourceMs": 168.60009765625,
+            "mainReceivedMs": 168.5
+          },
+          {
+            "sourceMs": 204.800048828125,
+            "mainReceivedMs": 204.699951171875
+          },
+          {
+            "sourceMs": 236.2001953125,
+            "mainReceivedMs": 236.10009765625
+          },
+          {
+            "sourceMs": 271.300048828125,
+            "mainReceivedMs": 271.39990234375
+          },
+          {
+            "sourceMs": 304.60009765625,
+            "mainReceivedMs": 304.60009765625
+          },
+          {
+            "sourceMs": 333,
+            "mainReceivedMs": 333.10009765625
+          },
+          {
+            "sourceMs": 369.900146484375,
+            "mainReceivedMs": 369.89990234375
+          },
+          {
+            "sourceMs": 403.60009765625,
+            "mainReceivedMs": 403.5
+          },
+          {
+            "sourceMs": 436.60009765625,
+            "mainReceivedMs": 436.39990234375
+          },
+          {
+            "sourceMs": 469.400146484375,
+            "mainReceivedMs": 469.300048828125
+          },
+          {
+            "sourceMs": 504.400146484375,
+            "mainReceivedMs": 504.39990234375
+          },
+          {
+            "sourceMs": 534.300048828125,
+            "mainReceivedMs": 534.199951171875
+          },
+          {
+            "sourceMs": 568.900146484375,
+            "mainReceivedMs": 568.89990234375
+          },
+          {
+            "sourceMs": 603.400146484375,
+            "mainReceivedMs": 603.39990234375
+          },
+          {
+            "sourceMs": 637.400146484375,
+            "mainReceivedMs": 637.39990234375
+          },
+          {
+            "sourceMs": 666.900146484375,
+            "mainReceivedMs": 666.89990234375
+          },
+          {
+            "sourceMs": 705,
+            "mainReceivedMs": 705
+          },
+          {
+            "sourceMs": 734.5,
+            "mainReceivedMs": 734.5
+          },
+          {
+            "sourceMs": 769.2001953125,
+            "mainReceivedMs": 769.199951171875
+          },
+          {
+            "sourceMs": 803.2001953125,
+            "mainReceivedMs": 803.199951171875
+          },
+          {
+            "sourceMs": 834,
+            "mainReceivedMs": 833.89990234375
+          },
+          {
+            "sourceMs": 866.400146484375,
+            "mainReceivedMs": 866.39990234375
+          },
+          {
+            "sourceMs": 903.300048828125,
+            "mainReceivedMs": 903.199951171875
+          },
+          {
+            "sourceMs": 936,
+            "mainReceivedMs": 935.89990234375
+          },
+          {
+            "sourceMs": 967.7001953125,
+            "mainReceivedMs": 967.60009765625
+          },
+          {
+            "sourceMs": 1004.7001953125,
+            "mainReceivedMs": 1004.60009765625
+          },
+          {
+            "sourceMs": 1034.60009765625,
+            "mainReceivedMs": 1034.5
+          },
+          {
+            "sourceMs": 1069.7001953125,
+            "mainReceivedMs": 1069.699951171875
+          },
+          {
+            "sourceMs": 1103.2001953125,
+            "mainReceivedMs": 1103.199951171875
+          },
+          {
+            "sourceMs": 1134.300048828125,
+            "mainReceivedMs": 1134.300048828125
+          },
+          {
+            "sourceMs": 1169.7001953125,
+            "mainReceivedMs": 1169.60009765625
+          },
+          {
+            "sourceMs": 1204,
+            "mainReceivedMs": 1203.89990234375
+          }
+        ],
+        "frames": [
+          16.599999999999994,
+          16.69999999999999,
+          16.700000000000017,
+          16.69999999999999,
+          16.599999999999994,
+          16.700000000000017,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.80000000000001,
+          16.600000000000023,
+          16.69999999999999,
+          16.600000000000023,
+          16.69999999999999,
+          16.599999999999966,
+          16.700000000000045,
+          16.599999999999966,
+          16.69999999999999,
+          16.700000000000045,
+          16.69999999999999,
+          16.69999999999999,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.600000000000023,
+          16.799999999999955,
+          16.600000000000023,
+          16.699999999999932,
+          16.600000000000023,
+          16.700000000000045,
+          16.699999999999932,
+          16.700000000000045,
+          16.600000000000023,
+          16.600000000000023,
+          16.699999999999932,
+          16.699999999999932,
+          16.700000000000045,
+          16.700000000000045,
+          16.59999999999991,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.700000000000045,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991,
+          16.799999999999955,
+          16.600000000000136,
+          16.699999999999818,
+          16.600000000000136,
+          16.700000000000045,
+          16.59999999999991
+        ],
+        "observedQuoteValues": 37,
+        "delivered": 36,
+        "receivedWithinWindow": 35,
+        "appended": 12,
+        "planned": 36,
+        "last": {
+          "time": 1766000700000,
+          "open": 1375.08,
+          "high": 1377.76,
+          "low": 1374.74,
+          "close": 1377.5,
+          "volume": 481
+        },
+        "range": {
+          "from": 99896,
+          "to": 100011
+        },
+        "mainCpuPercent": 11.699112161359432,
+        "pixelCounts": [
+          3932,
+          1490
+        ]
+      },
+      "lastStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 0,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": false
+          }
+        ]
+      },
+      "scrolledStudies": {
+        "paneCount": 6,
+        "viewport": [
+          1000,
+          480
+        ],
+        "fullCanvas": [
+          1000,
+          553
+        ],
+        "scrollHeight": 553,
+        "scrollTop": 73,
+        "labels": [
+          {
+            "key": "EMA_PANE",
+            "name": "EMA 20 \u00b7 \u526f\u56fe",
+            "shown": true,
+            "readout": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "compactValue": "1,375.99 \u00b7 \u4e3b\u56fe\u5355\u4f4d",
+            "geometry": [
+              12,
+              270,
+              246.75,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "RSI",
+            "name": "RSI 14",
+            "shown": true,
+            "readout": "80.19",
+            "compactValue": "80.19",
+            "geometry": [
+              12,
+              313,
+              114.21875,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "MACD",
+            "name": "MACD (12, 26, 9)",
+            "shown": true,
+            "readout": "DIF 0.83782  DEA 0.65825  \u67f1 0.17957",
+            "compactValue": "0.83782",
+            "geometry": [
+              12,
+              356,
+              191.109375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "STOCH",
+            "name": "STOCH (14, 3)",
+            "shown": true,
+            "readout": "K 93.14  D 92.91",
+            "compactValue": "93.14",
+            "geometry": [
+              12,
+              399,
+              160.828125,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "ATR",
+            "name": "ATR 14",
+            "shown": true,
+            "readout": "1.80",
+            "compactValue": "1.80",
+            "geometry": [
+              12,
+              442,
+              110.84375,
+              23.390625
+            ],
+            "inViewport": true
+          },
+          {
+            "key": "OBV",
+            "name": "OBV",
+            "shown": true,
+            "readout": "359,406.00",
+            "compactValue": "359,406.00",
+            "geometry": [
+              12,
+              485,
+              138.25,
+              23.390625
+            ],
+            "inViewport": true
+          }
+        ]
+      },
+      "status": "ok"
+    }
+  ],
+  "chrome": "158.0.8127.89"
+}

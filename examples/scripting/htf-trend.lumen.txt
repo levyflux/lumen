@@ -1,0 +1,4 @@
+//@version=lumen1
+indicator("HTF trend filter", overlay=true)
+htf = request.security("60", ta.ema(close, 20), lookahead=barmerge.lookahead_off)
+plot(htf, title="HTF EMA 20", color=color.orange, linewidth=2, style=plot.style_stepline)

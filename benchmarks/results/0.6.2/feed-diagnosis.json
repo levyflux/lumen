@@ -1,0 +1,4574 @@
+{
+  "old": {
+    "runs": [
+      {
+        "variant": "direct",
+        "round": 1,
+        "rendererTaskMs": 107.275,
+        "wallMs": 1226.558083,
+        "rendererMainSingleCorePct": 8.746018756618476,
+        "scriptMs": 43.279,
+        "layoutMs": 14.769,
+        "rendererProcessMs": 179.661,
+        "rendererProcessSingleCorePct": 14.64757376679405,
+        "gpuProcessMs": 122.61,
+        "processIdChanges": 0,
+        "framesP95": 16.80000000000001,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 18.60009765625,
+        "sourceMs": 1205,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 1,
+        "rendererTaskMs": 56.683000000000014,
+        "wallMs": 1228.6371670000008,
+        "rendererMainSingleCorePct": 4.613485699639426,
+        "scriptMs": 23.276,
+        "layoutMs": 7.813999999999998,
+        "rendererProcessMs": 98.28100000000002,
+        "rendererProcessSingleCorePct": 7.99918825831841,
+        "gpuProcessMs": 65.94999999999996,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.2001953125,
+        "sourceMs": 1204.699951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 2,
+        "rendererTaskMs": 117.25800000000002,
+        "wallMs": 1232.0791250000002,
+        "rendererMainSingleCorePct": 9.517083572047373,
+        "scriptMs": 47.584,
+        "layoutMs": 19.267,
+        "rendererProcessMs": 190.473,
+        "rendererProcessSingleCorePct": 15.459477896762515,
+        "gpuProcessMs": 135.23799999999997,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 19.2998046875,
+        "sourceMs": 1204.300048828125,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 2,
+        "rendererTaskMs": 111.56300000000002,
+        "wallMs": 1233.1562920000015,
+        "rendererMainSingleCorePct": 9.046947311038808,
+        "scriptMs": 44.46000000000001,
+        "layoutMs": 15.498000000000001,
+        "rendererProcessMs": 184.73099999999997,
+        "rendererProcessSingleCorePct": 14.98033957239864,
+        "gpuProcessMs": 123.467,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 18.60009765625,
+        "sourceMs": 1204.39990234375,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 3,
+        "rendererTaskMs": 51.07700000000001,
+        "wallMs": 1228.3342919999996,
+        "rendererMainSingleCorePct": 4.158232846926009,
+        "scriptMs": 21.355000000000004,
+        "layoutMs": 7.055999999999998,
+        "rendererProcessMs": 86.455,
+        "rendererProcessSingleCorePct": 7.0383934213244315,
+        "gpuProcessMs": 60.13899999999994,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.69999999999996,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20,
+        "sourceMs": 1205,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 3,
+        "rendererTaskMs": 78.26700000000001,
+        "wallMs": 1227.6895839999997,
+        "rendererMainSingleCorePct": 6.375145722503746,
+        "scriptMs": 31.288000000000004,
+        "layoutMs": 10.396999999999998,
+        "rendererProcessMs": 133.19799999999998,
+        "rendererProcessSingleCorePct": 10.84948522296822,
+        "gpuProcessMs": 93.32000000000029,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999983,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 19.599853515625,
+        "sourceMs": 1204.199951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 4,
+        "rendererTaskMs": 57.172,
+        "wallMs": 1227.9144579999993,
+        "rendererMainSingleCorePct": 4.656024662590953,
+        "scriptMs": 22.865999999999996,
+        "layoutMs": 7.235,
+        "rendererProcessMs": 96.98100000000002,
+        "rendererProcessSingleCorePct": 7.89802574341869,
+        "gpuProcessMs": 65.78300000000014,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 22.10009765625,
+        "sourceMs": 1202,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 4,
+        "rendererTaskMs": 58.422000000000004,
+        "wallMs": 1230.5421669999996,
+        "rendererMainSingleCorePct": 4.747663393155387,
+        "scriptMs": 23.238,
+        "layoutMs": 8.223,
+        "rendererProcessMs": 99.724,
+        "rendererProcessSingleCorePct": 8.104070114323846,
+        "gpuProcessMs": 69.60100000000003,
+        "processIdChanges": 0,
+        "framesP95": 16.80000000000001,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.60009765625,
+        "sourceMs": 1205,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 5,
+        "rendererTaskMs": 114.57700000000001,
+        "wallMs": 1229.7833330000067,
+        "rendererMainSingleCorePct": 9.316844433116039,
+        "scriptMs": 47.56699999999999,
+        "layoutMs": 15.274,
+        "rendererProcessMs": 188.88500000000005,
+        "rendererProcessSingleCorePct": 15.359209621033221,
+        "gpuProcessMs": 128.43800000000005,
+        "processIdChanges": 0,
+        "framesP95": 16.800000000000068,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 23.900146484375,
+        "sourceMs": 1199.699951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 5,
+        "rendererTaskMs": 117.29799999999999,
+        "wallMs": 1229.9839589999974,
+        "rendererMainSingleCorePct": 9.536547134758221,
+        "scriptMs": 48.904999999999994,
+        "layoutMs": 18.107,
+        "rendererProcessMs": 189.07000000000002,
+        "rendererProcessSingleCorePct": 15.371745185499645,
+        "gpuProcessMs": 131.36099999999962,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.000244140625,
+        "sourceMs": 1203.89990234375,
+        "quoteValues": 37,
+        "delivered": 36
+      }
+    ],
+    "arms": {
+      "direct": {
+        "rendererTaskMs": {
+          "n": 5,
+          "median": 107.275,
+          "min": 57.172,
+          "max": 114.57700000000001
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "median": 8.746018756618476,
+          "min": 4.656024662590953,
+          "max": 9.316844433116039
+        },
+        "scriptMs": {
+          "n": 5,
+          "median": 43.279,
+          "min": 22.865999999999996,
+          "max": 47.56699999999999
+        },
+        "layoutMs": {
+          "n": 5,
+          "median": 14.769,
+          "min": 7.235,
+          "max": 15.498000000000001
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "median": 179.661,
+          "min": 96.98100000000002,
+          "max": 188.88500000000005
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "median": 14.64757376679405,
+          "min": 7.89802574341869,
+          "max": 15.359209621033221
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "median": 122.61,
+          "min": 65.78300000000014,
+          "max": 128.43800000000005
+        },
+        "wallMs": {
+          "n": 5,
+          "median": 1227.9144579999993,
+          "min": 1226.558083,
+          "max": 1233.1562920000015
+        },
+        "processIdChanges": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesP50": {
+          "n": 5,
+          "median": 16.69999999999999,
+          "min": 16.699999999999932,
+          "max": 16.69999999999999
+        },
+        "framesP95": {
+          "n": 5,
+          "median": 16.799999999999983,
+          "min": 16.700000000000045,
+          "max": 16.800000000000068
+        },
+        "framesOver25": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesOver50": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "frames": {
+          "n": 5,
+          "median": 74,
+          "min": 74,
+          "max": 74
+        },
+        "settleMs": {
+          "n": 5,
+          "median": 19.599853515625,
+          "min": 18.60009765625,
+          "max": 23.900146484375
+        },
+        "sourceMs": {
+          "n": 5,
+          "median": 1204.199951171875,
+          "min": 1199.699951171875,
+          "max": 1205
+        },
+        "quoteValues": {
+          "n": 5,
+          "median": 37,
+          "min": 37,
+          "max": 37
+        },
+        "delivered": {
+          "n": 5,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        }
+      },
+      "prior": {
+        "rendererTaskMs": {
+          "n": 5,
+          "median": 58.422000000000004,
+          "min": 51.07700000000001,
+          "max": 117.29799999999999
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "median": 4.747663393155387,
+          "min": 4.158232846926009,
+          "max": 9.536547134758221
+        },
+        "scriptMs": {
+          "n": 5,
+          "median": 23.276,
+          "min": 21.355000000000004,
+          "max": 48.904999999999994
+        },
+        "layoutMs": {
+          "n": 5,
+          "median": 8.223,
+          "min": 7.055999999999998,
+          "max": 19.267
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "median": 99.724,
+          "min": 86.455,
+          "max": 190.473
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "median": 8.104070114323846,
+          "min": 7.0383934213244315,
+          "max": 15.459477896762515
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "median": 69.60100000000003,
+          "min": 60.13899999999994,
+          "max": 135.23799999999997
+        },
+        "wallMs": {
+          "n": 5,
+          "median": 1229.9839589999974,
+          "min": 1228.3342919999996,
+          "max": 1232.0791250000002
+        },
+        "processIdChanges": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesP50": {
+          "n": 5,
+          "median": 16.69999999999999,
+          "min": 16.699999999999932,
+          "max": 16.69999999999999
+        },
+        "framesP95": {
+          "n": 5,
+          "median": 16.799999999999955,
+          "min": 16.700000000000045,
+          "max": 16.80000000000001
+        },
+        "framesOver25": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesOver50": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "frames": {
+          "n": 5,
+          "median": 74,
+          "min": 74,
+          "max": 74
+        },
+        "settleMs": {
+          "n": 5,
+          "median": 20.000244140625,
+          "min": 19.2998046875,
+          "max": 20.60009765625
+        },
+        "sourceMs": {
+          "n": 5,
+          "median": 1204.699951171875,
+          "min": 1203.89990234375,
+          "max": 1205
+        },
+        "quoteValues": {
+          "n": 5,
+          "median": 37,
+          "min": 37,
+          "max": 37
+        },
+        "delivered": {
+          "n": 5,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        }
+      }
+    },
+    "contrasts": {
+      "direct−prior": {
+        "rendererTaskMs": {
+          "n": 5,
+          "median": -1.250000000000007,
+          "min": -5.695000000000007,
+          "max": 50.59199999999999,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -5.695000000000007,
+            50.59199999999999
+          ],
+          "values": [
+            50.59199999999999,
+            -5.695000000000007,
+            27.189999999999998,
+            -1.250000000000007,
+            -2.720999999999975
+          ]
+        },
+        "rendererMainSingleCorePct": {
+          "n": 5,
+          "median": -0.0916387305644335,
+          "min": -0.4701362610085642,
+          "max": 4.1325330569790495,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -0.4701362610085642,
+            4.1325330569790495
+          ],
+          "values": [
+            4.1325330569790495,
+            -0.4701362610085642,
+            2.2169128755777363,
+            -0.0916387305644335,
+            -0.21970270164218242
+          ]
+        },
+        "scriptMs": {
+          "n": 5,
+          "median": -0.37200000000000344,
+          "min": -3.1239999999999952,
+          "max": 20.003000000000004,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -3.1239999999999952,
+            20.003000000000004
+          ],
+          "values": [
+            20.003000000000004,
+            -3.1239999999999952,
+            9.933,
+            -0.37200000000000344,
+            -1.338000000000001
+          ]
+        },
+        "layoutMs": {
+          "n": 5,
+          "median": -0.9880000000000004,
+          "min": -3.7689999999999984,
+          "max": 6.955000000000002,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -3.7689999999999984,
+            6.955000000000002
+          ],
+          "values": [
+            6.955000000000002,
+            -3.7689999999999984,
+            3.341,
+            -0.9880000000000004,
+            -2.833
+          ]
+        },
+        "rendererProcessMs": {
+          "n": 5,
+          "median": -0.18499999999997385,
+          "min": -5.742000000000047,
+          "max": 81.37999999999998,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -5.742000000000047,
+            81.37999999999998
+          ],
+          "values": [
+            81.37999999999998,
+            -5.742000000000047,
+            46.74299999999998,
+            -2.742999999999981,
+            -0.18499999999997385
+          ]
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 5,
+          "median": -0.012535564466423565,
+          "min": -0.47913832436387516,
+          "max": 6.64838550847564,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -0.47913832436387516,
+            6.64838550847564
+          ],
+          "values": [
+            6.64838550847564,
+            -0.47913832436387516,
+            3.811091801643788,
+            -0.2060443709051567,
+            -0.012535564466423565
+          ]
+        },
+        "gpuProcessMs": {
+          "n": 5,
+          "median": -2.9229999999995755,
+          "min": -11.770999999999972,
+          "max": 56.66000000000004,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -11.770999999999972,
+            56.66000000000004
+          ],
+          "values": [
+            56.66000000000004,
+            -11.770999999999972,
+            33.18100000000035,
+            -3.817999999999884,
+            -2.9229999999995755
+          ]
+        },
+        "wallMs": {
+          "n": 5,
+          "median": -0.6447079999998095,
+          "min": -2.6277090000003227,
+          "max": 1.0771670000012818,
+          "lower": 4,
+          "negative": 4,
+          "bootstrap95": [
+            -2.6277090000003227,
+            1.0771670000012818
+          ],
+          "values": [
+            -2.0790840000008757,
+            1.0771670000012818,
+            -0.6447079999998095,
+            -2.6277090000003227,
+            -0.20062599999073427
+          ]
+        },
+        "processIdChanges": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesP50": {
+          "n": 5,
+          "median": 0,
+          "min": -5.684341886080802e-14,
+          "max": 5.684341886080802e-14,
+          "lower": 1,
+          "negative": 1,
+          "bootstrap95": [
+            -5.684341886080802e-14,
+            5.684341886080802e-14
+          ],
+          "values": [
+            5.684341886080802e-14,
+            0,
+            2.842170943040401e-14,
+            -5.684341886080802e-14,
+            0
+          ]
+        },
+        "framesP95": {
+          "n": 5,
+          "median": 2.842170943040401e-14,
+          "min": -0.09999999999990905,
+          "max": 0.10000000000002274,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            -0.09999999999990905,
+            0.10000000000002274
+          ],
+          "values": [
+            5.684341886080802e-14,
+            -0.09999999999990905,
+            2.842170943040401e-14,
+            -5.684341886080802e-14,
+            0.10000000000002274
+          ]
+        },
+        "framesOver25": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesOver50": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "frames": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "settleMs": {
+          "n": 5,
+          "median": -0.400146484375,
+          "min": -1.60009765625,
+          "max": 3.89990234375,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -1.60009765625,
+            3.89990234375
+          ],
+          "values": [
+            -1.60009765625,
+            -0.69970703125,
+            -0.400146484375,
+            1.5,
+            3.89990234375
+          ]
+        },
+        "sourceMs": {
+          "n": 5,
+          "median": -0.800048828125,
+          "min": -4.199951171875,
+          "max": 0.300048828125,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            -4.199951171875,
+            0.300048828125
+          ],
+          "values": [
+            0.300048828125,
+            0.099853515625,
+            -0.800048828125,
+            -3,
+            -4.199951171875
+          ]
+        },
+        "quoteValues": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "delivered": {
+          "n": 5,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "fresh": {
+    "runs": [
+      {
+        "variant": "prior",
+        "round": 1,
+        "rendererTaskMs": 98.55600000000001,
+        "wallMs": 1243.155542,
+        "rendererMainSingleCorePct": 7.927889686389703,
+        "scriptMs": 41.623999999999995,
+        "layoutMs": 15.558,
+        "layoutCount": 36,
+        "styleMs": 2.5989999999999998,
+        "styleCount": 37,
+        "rendererProcessMs": 160.75,
+        "rendererProcessSingleCorePct": 12.930803473021882,
+        "gpuProcessMs": 120.422,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999983,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 31.400146484375,
+        "sourceMs": 1200.199951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 1,
+        "rendererTaskMs": 128.428,
+        "wallMs": 1234.8362080000002,
+        "rendererMainSingleCorePct": 10.400407695204219,
+        "scriptMs": 52.574,
+        "layoutMs": 18.115,
+        "layoutCount": 36,
+        "styleMs": 3.521000000000001,
+        "styleCount": 36,
+        "rendererProcessMs": 212.661,
+        "rendererProcessSingleCorePct": 17.22179821277155,
+        "gpuProcessMs": 138.22400000000002,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 23.800048828125,
+        "sourceMs": 1201.89990234375,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 1,
+        "rendererTaskMs": 19.728,
+        "wallMs": 1240.4671250000001,
+        "rendererMainSingleCorePct": 1.5903686282697738,
+        "scriptMs": 3.6719999999999997,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 44.157000000000004,
+        "rendererProcessSingleCorePct": 3.559707396518066,
+        "gpuProcessMs": 22.452000000000027,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 22.800048828125,
+        "sourceMs": 1204.800048828125,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 1,
+        "rendererTaskMs": 10.435,
+        "wallMs": 1234.9745839999996,
+        "rendererMainSingleCorePct": 0.8449566602578765,
+        "scriptMs": 1.4590000000000003,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 21.752000000000006,
+        "rendererProcessSingleCorePct": 1.7613317943391793,
+        "gpuProcessMs": 19.986000000000004,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999996,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "direct",
+        "round": 2,
+        "rendererTaskMs": 100.07500000000002,
+        "wallMs": 1230.1597919999995,
+        "rendererMainSingleCorePct": 8.135122010230688,
+        "scriptMs": 41.079,
+        "layoutMs": 14.511999999999999,
+        "layoutCount": 36,
+        "styleMs": 2.758,
+        "styleCount": 36,
+        "rendererProcessMs": 167.42499999999998,
+        "rendererProcessSingleCorePct": 13.610020510246043,
+        "gpuProcessMs": 110.51699999999998,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 16.300048828125,
+        "sourceMs": 1204.2001953125,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 2,
+        "rendererTaskMs": 14.488999999999999,
+        "wallMs": 1224.9337919999998,
+        "rendererMainSingleCorePct": 1.1828394395376434,
+        "scriptMs": 2.0289999999999995,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 29.57000000000001,
+        "rendererProcessSingleCorePct": 2.4140080217494737,
+        "gpuProcessMs": 22.096000000000004,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "prior",
+        "round": 2,
+        "rendererTaskMs": 99.118,
+        "wallMs": 1229.609708,
+        "rendererMainSingleCorePct": 8.060931802597642,
+        "scriptMs": 41.541,
+        "layoutMs": 16.711999999999996,
+        "layoutCount": 36,
+        "styleMs": 2.836,
+        "styleCount": 37,
+        "rendererProcessMs": 161.95400000000004,
+        "rendererProcessSingleCorePct": 13.171171221754866,
+        "gpuProcessMs": 124.04300000000002,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 21.499755859375,
+        "sourceMs": 1204.60009765625,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 2,
+        "rendererTaskMs": 21.032000000000004,
+        "wallMs": 1230.0454170000012,
+        "rendererMainSingleCorePct": 1.7098555638128916,
+        "scriptMs": 3.9630000000000014,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 45.050999999999995,
+        "rendererProcessSingleCorePct": 3.6625476894890907,
+        "gpuProcessMs": 21.928999999999977,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 23.099853515625,
+        "sourceMs": 1199.800048828125,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 3,
+        "rendererTaskMs": 20.687000000000005,
+        "wallMs": 1235.144166,
+        "rendererMainSingleCorePct": 1.674865215693372,
+        "scriptMs": 3.9459999999999997,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 43.98200000000001,
+        "rendererProcessSingleCorePct": 3.5608798722205206,
+        "gpuProcessMs": 23.258000000000003,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 23.300048828125,
+        "sourceMs": 1204.60009765625,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 3,
+        "rendererTaskMs": 84.34400000000001,
+        "wallMs": 1232.5604169999988,
+        "rendererMainSingleCorePct": 6.842991129415776,
+        "scriptMs": 35.661,
+        "layoutMs": 12.057,
+        "layoutCount": 36,
+        "styleMs": 2.181,
+        "styleCount": 37,
+        "rendererProcessMs": 144.573,
+        "rendererProcessSingleCorePct": 11.729485873956973,
+        "gpuProcessMs": 108.99400000000003,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 19.099853515625,
+        "sourceMs": 1204.199951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 3,
+        "rendererTaskMs": 15.592000000000002,
+        "wallMs": 1231.7863329999982,
+        "rendererMainSingleCorePct": 1.2658039452366634,
+        "scriptMs": 2.4030000000000005,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 30.272999999999993,
+        "rendererProcessSingleCorePct": 2.4576502587320097,
+        "gpuProcessMs": 18.051000000000037,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999996,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "direct",
+        "round": 3,
+        "rendererTaskMs": 67.80600000000001,
+        "wallMs": 1228.7569169999988,
+        "rendererMainSingleCorePct": 5.518259882153736,
+        "scriptMs": 26.578000000000003,
+        "layoutMs": 8.485,
+        "layoutCount": 36,
+        "styleMs": 1.786,
+        "styleCount": 36,
+        "rendererProcessMs": 113.67399999999999,
+        "rendererProcessSingleCorePct": 9.251138156563485,
+        "gpuProcessMs": 77.15700000000014,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.5,
+        "sourceMs": 1204.699951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 4,
+        "rendererTaskMs": 16.197999999999997,
+        "wallMs": 1234.556542000002,
+        "rendererMainSingleCorePct": 1.3120500721464703,
+        "scriptMs": 2.286,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 32.98800000000001,
+        "rendererProcessSingleCorePct": 2.672052585502394,
+        "gpuProcessMs": 25.49899999999994,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "worker",
+        "round": 4,
+        "rendererTaskMs": 15.823999999999998,
+        "wallMs": 1233.400958000002,
+        "rendererMainSingleCorePct": 1.2829566814719446,
+        "scriptMs": 3.0559999999999996,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 34.31100000000001,
+        "rendererProcessSingleCorePct": 2.781820443502522,
+        "gpuProcessMs": 19.72800000000019,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 27.800048828125,
+        "sourceMs": 1201.699951171875,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 4,
+        "rendererTaskMs": 74.731,
+        "wallMs": 1233.465250000001,
+        "rendererMainSingleCorePct": 6.058622243310051,
+        "scriptMs": 30.379000000000005,
+        "layoutMs": 9.306000000000001,
+        "layoutCount": 36,
+        "styleMs": 2.0820000000000003,
+        "styleCount": 36,
+        "rendererProcessMs": 129.748,
+        "rendererProcessSingleCorePct": 10.518983003371995,
+        "gpuProcessMs": 90.05599999999991,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 21.800048828125,
+        "sourceMs": 1202.699951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 4,
+        "rendererTaskMs": 97.85300000000001,
+        "wallMs": 1239.9462910000002,
+        "rendererMainSingleCorePct": 7.891712787098453,
+        "scriptMs": 41.70600000000001,
+        "layoutMs": 14.690000000000001,
+        "layoutCount": 36,
+        "styleMs": 2.7610000000000006,
+        "styleCount": 37,
+        "rendererProcessMs": 158.052,
+        "rendererProcessSingleCorePct": 12.746681138304236,
+        "gpuProcessMs": 119.2089999999999,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 27.2998046875,
+        "sourceMs": 1204.2001953125,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 5,
+        "rendererTaskMs": 76.46100000000001,
+        "wallMs": 1227.2955419999998,
+        "rendererMainSingleCorePct": 6.230039740501235,
+        "scriptMs": 34.052,
+        "layoutMs": 10.598999999999998,
+        "layoutCount": 36,
+        "styleMs": 2.226,
+        "styleCount": 37,
+        "rendererProcessMs": 127.38199999999999,
+        "rendererProcessSingleCorePct": 10.379081129262344,
+        "gpuProcessMs": 96.638,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.699951171875,
+        "sourceMs": 1202.5,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 5,
+        "rendererTaskMs": 89.78899999999997,
+        "wallMs": 1224.3357499999984,
+        "rendererMainSingleCorePct": 7.333690942210917,
+        "scriptMs": 35.08,
+        "layoutMs": 11.020999999999999,
+        "layoutCount": 36,
+        "styleMs": 2.1449999999999996,
+        "styleCount": 36,
+        "rendererProcessMs": 155.16900000000004,
+        "rendererProcessSingleCorePct": 12.673729407966748,
+        "gpuProcessMs": 108.28400000000005,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999996,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 18.7998046875,
+        "sourceMs": 1201.39990234375,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 5,
+        "rendererTaskMs": 17.281000000000002,
+        "wallMs": 1233.742374999998,
+        "rendererMainSingleCorePct": 1.4006976132273992,
+        "scriptMs": 3.0930000000000004,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 36.565000000000005,
+        "rendererProcessSingleCorePct": 2.9637467870875445,
+        "gpuProcessMs": 18.940999999999875,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999997,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 19.800048828125,
+        "sourceMs": 1204.39990234375,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 5,
+        "rendererTaskMs": 14.21,
+        "wallMs": 1234.9935420000002,
+        "rendererMainSingleCorePct": 1.1506133041787192,
+        "scriptMs": 2.0829999999999997,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 28.148000000000014,
+        "rendererProcessSingleCorePct": 2.279202201690542,
+        "gpuProcessMs": 21.95300000000011,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "direct",
+        "round": 6,
+        "rendererTaskMs": 86.24900000000001,
+        "wallMs": 1227.6573750000025,
+        "rendererMainSingleCorePct": 7.025494389263115,
+        "scriptMs": 35.628,
+        "layoutMs": 11.280999999999999,
+        "layoutCount": 36,
+        "styleMs": 2.4539999999999997,
+        "styleCount": 36,
+        "rendererProcessMs": 153.07,
+        "rendererProcessSingleCorePct": 12.468462546400595,
+        "gpuProcessMs": 99.28900000000019,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 19.39990234375,
+        "sourceMs": 1204.5,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 6,
+        "rendererTaskMs": 15.568000000000001,
+        "wallMs": 1233.0045830000017,
+        "rendererMainSingleCorePct": 1.262606823579015,
+        "scriptMs": 2.398000000000001,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 30.84000000000001,
+        "rendererProcessSingleCorePct": 2.501207248148563,
+        "gpuProcessMs": 17.840000000000078,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "prior",
+        "round": 6,
+        "rendererTaskMs": 64.90899999999999,
+        "wallMs": 1224.9447079999954,
+        "rendererMainSingleCorePct": 5.298933051923536,
+        "scriptMs": 27.048999999999996,
+        "layoutMs": 10.236999999999998,
+        "layoutCount": 36,
+        "styleMs": 1.888,
+        "styleCount": 37,
+        "rendererProcessMs": 110.445,
+        "rendererProcessSingleCorePct": 9.016325331151226,
+        "gpuProcessMs": 82.04699999999976,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 16.60009765625,
+        "sourceMs": 1205,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 6,
+        "rendererTaskMs": 17.528000000000002,
+        "wallMs": 1242.110332999997,
+        "rendererMainSingleCorePct": 1.4111467825620323,
+        "scriptMs": 3.2759999999999994,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 38.049000000000014,
+        "rendererProcessSingleCorePct": 3.0632544460122535,
+        "gpuProcessMs": 20.80100000000007,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 75,
+        "settleMs": 31.39990234375,
+        "sourceMs": 1202.7998046875,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 7,
+        "rendererTaskMs": 22.187,
+        "wallMs": 1242.460042000006,
+        "rendererMainSingleCorePct": 1.7857314722399655,
+        "scriptMs": 4.21,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 47.707,
+        "rendererProcessSingleCorePct": 3.8397210684703666,
+        "gpuProcessMs": 24.561999999999973,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 75,
+        "settleMs": 28.900146484375,
+        "sourceMs": 1204.39990234375,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 7,
+        "rendererTaskMs": 107.306,
+        "wallMs": 1237.359875000002,
+        "rendererMainSingleCorePct": 8.6721738895889,
+        "scriptMs": 44.711,
+        "layoutMs": 16.05,
+        "layoutCount": 36,
+        "styleMs": 3.0480000000000005,
+        "styleCount": 37,
+        "rendererProcessMs": 177.021,
+        "rendererProcessSingleCorePct": 14.30634721365922,
+        "gpuProcessMs": 145.451,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999996,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 29.499755859375,
+        "sourceMs": 1201.10009765625,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 7,
+        "rendererTaskMs": 20.116,
+        "wallMs": 1234.8082920000015,
+        "rendererMainSingleCorePct": 1.6290787914469216,
+        "scriptMs": 2.9090000000000003,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 38.753999999999984,
+        "rendererProcessSingleCorePct": 3.138462889428016,
+        "gpuProcessMs": 25.8149999999997,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "direct",
+        "round": 7,
+        "rendererTaskMs": 91.69800000000001,
+        "wallMs": 1233.3894999999975,
+        "rendererMainSingleCorePct": 7.434634395703887,
+        "scriptMs": 36.129999999999995,
+        "layoutMs": 12.386999999999999,
+        "layoutCount": 36,
+        "styleMs": 2.5540000000000003,
+        "styleCount": 36,
+        "rendererProcessMs": 155.235,
+        "rendererProcessSingleCorePct": 12.586048446172141,
+        "gpuProcessMs": 98.92799999999991,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20,
+        "sourceMs": 1204.900146484375,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 8,
+        "rendererTaskMs": 11.761000000000001,
+        "wallMs": 1232.5665829999998,
+        "rendererMainSingleCorePct": 0.9541878030941232,
+        "scriptMs": 1.7999999999999996,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 24.735000000000007,
+        "rendererProcessSingleCorePct": 2.0067881395742826,
+        "gpuProcessMs": 20.25200000000016,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "worker",
+        "round": 8,
+        "rendererTaskMs": 19.619,
+        "wallMs": 1239.0207500000033,
+        "rendererMainSingleCorePct": 1.5834278804450974,
+        "scriptMs": 3.396000000000001,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 40.459999999999994,
+        "rendererProcessSingleCorePct": 3.265482034905379,
+        "gpuProcessMs": 16.376000000000168,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 25.599853515625,
+        "sourceMs": 1204.699951171875,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 8,
+        "rendererTaskMs": 107.659,
+        "wallMs": 1232.4001250000001,
+        "rendererMainSingleCorePct": 8.735718036380433,
+        "scriptMs": 42.215,
+        "layoutMs": 14.752,
+        "layoutCount": 36,
+        "styleMs": 3.037000000000001,
+        "styleCount": 36,
+        "rendererProcessMs": 179.17,
+        "rendererProcessSingleCorePct": 14.538297778897093,
+        "gpuProcessMs": 126.13399999999997,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.89990234375,
+        "sourceMs": 1204.7998046875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 8,
+        "rendererTaskMs": 86.393,
+        "wallMs": 1238.8784159999996,
+        "rendererMainSingleCorePct": 6.973484958995365,
+        "scriptMs": 36.071000000000005,
+        "layoutMs": 13.512,
+        "layoutCount": 36,
+        "styleMs": 2.6,
+        "styleCount": 37,
+        "rendererProcessMs": 143.083,
+        "rendererProcessSingleCorePct": 11.549398080723366,
+        "gpuProcessMs": 103.06300000000013,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 29.10009765625,
+        "sourceMs": 1203.599853515625,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 9,
+        "rendererTaskMs": 109.82300000000001,
+        "wallMs": 1233.8744589999988,
+        "rendererMainSingleCorePct": 8.900662397129668,
+        "scriptMs": 46.51,
+        "layoutMs": 17.569000000000003,
+        "layoutCount": 36,
+        "styleMs": 3.136,
+        "styleCount": 37,
+        "rendererProcessMs": 177.81899999999996,
+        "rendererProcessSingleCorePct": 14.411433732416704,
+        "gpuProcessMs": 130.57199999999992,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.800048828125,
+        "sourceMs": 1204.599853515625,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 9,
+        "rendererTaskMs": 119.02,
+        "wallMs": 1231.0895830000009,
+        "rendererMainSingleCorePct": 9.667858589946327,
+        "scriptMs": 48.422000000000004,
+        "layoutMs": 16.620000000000005,
+        "layoutCount": 36,
+        "styleMs": 3.3550000000000004,
+        "styleCount": 36,
+        "rendererProcessMs": 200.28499999999997,
+        "rendererProcessSingleCorePct": 16.26892167440262,
+        "gpuProcessMs": 137.2819999999999,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.60009765625,
+        "sourceMs": 1204.599853515625,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 9,
+        "rendererTaskMs": 9.619,
+        "wallMs": 1241.5840829999943,
+        "rendererMainSingleCorePct": 0.7747360917158314,
+        "scriptMs": 1.6290000000000002,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 21.058,
+        "rendererProcessSingleCorePct": 1.696059114185672,
+        "gpuProcessMs": 9.386999999999812,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 27.39990234375,
+        "sourceMs": 1202.89990234375,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 9,
+        "rendererTaskMs": 11.215,
+        "wallMs": 1235.340707999996,
+        "rendererMainSingleCorePct": 0.9078467120343642,
+        "scriptMs": 1.6389999999999998,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 23.037000000000003,
+        "rendererProcessSingleCorePct": 1.86482966608432,
+        "gpuProcessMs": 14.939000000000036,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "direct",
+        "round": 10,
+        "rendererTaskMs": 124.419,
+        "wallMs": 1245.0803749999977,
+        "rendererMainSingleCorePct": 9.992848855239584,
+        "scriptMs": 48.992,
+        "layoutMs": 17.201,
+        "layoutCount": 36,
+        "styleMs": 3.312,
+        "styleCount": 36,
+        "rendererProcessMs": 207.23500000000007,
+        "rendererProcessSingleCorePct": 16.644306999056223,
+        "gpuProcessMs": 136.77399999999994,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 75,
+        "settleMs": 32.400146484375,
+        "sourceMs": 1204.89990234375,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 10,
+        "rendererTaskMs": 18.904999999999998,
+        "wallMs": 1235.7355840000018,
+        "rendererMainSingleCorePct": 1.5298580250319933,
+        "scriptMs": 2.829999999999999,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 36.481,
+        "rendererProcessSingleCorePct": 2.952168770758644,
+        "gpuProcessMs": 24.732999999999894,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "prior",
+        "round": 10,
+        "rendererTaskMs": 85.50599999999999,
+        "wallMs": 1236.7441250000047,
+        "rendererMainSingleCorePct": 6.913798761728475,
+        "scriptMs": 35.47,
+        "layoutMs": 12.687000000000001,
+        "layoutCount": 36,
+        "styleMs": 2.4539999999999997,
+        "styleCount": 37,
+        "rendererProcessMs": 139.31199999999998,
+        "rendererProcessSingleCorePct": 11.26441574970081,
+        "gpuProcessMs": 105.88200000000026,
+        "processIdChanges": 0,
+        "framesP95": 16.80000000000001,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 25.800048828125,
+        "sourceMs": 1204.39990234375,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 10,
+        "rendererTaskMs": 11.434999999999997,
+        "wallMs": 1231.4131250000064,
+        "rendererMainSingleCorePct": 0.9286079356998845,
+        "scriptMs": 2.2430000000000003,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 25.112000000000002,
+        "rendererProcessSingleCorePct": 2.039283120358155,
+        "gpuProcessMs": 12.901000000000273,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 24.5,
+        "sourceMs": 1202.800048828125,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "worker",
+        "round": 11,
+        "rendererTaskMs": 13.610000000000005,
+        "wallMs": 1237.5145000000048,
+        "rendererMainSingleCorePct": 1.0997850934271842,
+        "scriptMs": 2.543,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 30.417999999999992,
+        "rendererProcessSingleCorePct": 2.4579914013128636,
+        "gpuProcessMs": 17.227000000000103,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 31.60009765625,
+        "sourceMs": 1200.699951171875,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 11,
+        "rendererTaskMs": 115.91399999999999,
+        "wallMs": 1244.3629999999976,
+        "rendererMainSingleCorePct": 9.31512749896937,
+        "scriptMs": 49.131,
+        "layoutMs": 19.422,
+        "layoutCount": 36,
+        "styleMs": 3.2729999999999997,
+        "styleCount": 37,
+        "rendererProcessMs": 185.256,
+        "rendererProcessSingleCorePct": 14.887617198518466,
+        "gpuProcessMs": 136.53000000000003,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 75,
+        "settleMs": 31.100341796875,
+        "sourceMs": 1204.199951171875,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 11,
+        "rendererTaskMs": 8.138,
+        "wallMs": 1227.9007500000007,
+        "rendererMainSingleCorePct": 0.6627571487353514,
+        "scriptMs": 1.1989999999999987,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 17.299000000000003,
+        "rendererProcessSingleCorePct": 1.4088272199524263,
+        "gpuProcessMs": 13.14800000000016,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "direct",
+        "round": 11,
+        "rendererTaskMs": 41.349999999999994,
+        "wallMs": 1228.2983329999988,
+        "rendererMainSingleCorePct": 3.366445991911969,
+        "scriptMs": 16.122999999999998,
+        "layoutMs": 4.760999999999999,
+        "layoutCount": 36,
+        "styleMs": 1.079,
+        "styleCount": 36,
+        "rendererProcessMs": 78.92900000000003,
+        "rendererProcessSingleCorePct": 6.4258818789750904,
+        "gpuProcessMs": 54.63700000000004,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 19.999755859375,
+        "sourceMs": 1204.800048828125,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "idle",
+        "round": 12,
+        "rendererTaskMs": 7.877999999999999,
+        "wallMs": 1231.1287500000035,
+        "rendererMainSingleCorePct": 0.6399005790417921,
+        "scriptMs": 1.1859999999999995,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 15.650999999999991,
+        "rendererProcessSingleCorePct": 1.271272399413948,
+        "gpuProcessMs": 12.036999999999853,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "quoteValues": 0
+      },
+      {
+        "variant": "worker",
+        "round": 12,
+        "rendererTaskMs": 15.162999999999997,
+        "wallMs": 1233.9074160000018,
+        "rendererMainSingleCorePct": 1.2288604317781306,
+        "scriptMs": 2.7589999999999995,
+        "layoutMs": 0,
+        "layoutCount": 0,
+        "styleMs": 0,
+        "styleCount": 0,
+        "rendererProcessMs": 32.14299999999999,
+        "rendererProcessSingleCorePct": 2.604976644374098,
+        "gpuProcessMs": 14.54399999999989,
+        "processIdChanges": 0,
+        "framesP95": 16.80000000000001,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 27.5,
+        "sourceMs": 1200.5,
+        "quoteValues": 0,
+        "delivered": 36
+      },
+      {
+        "variant": "direct",
+        "round": 12,
+        "rendererTaskMs": 103.045,
+        "wallMs": 1229.0526669999963,
+        "rendererMainSingleCorePct": 8.38409962133871,
+        "scriptMs": 41.410000000000004,
+        "layoutMs": 13.966,
+        "layoutCount": 36,
+        "styleMs": 2.81,
+        "styleCount": 36,
+        "rendererProcessMs": 173.67600000000002,
+        "rendererProcessSingleCorePct": 14.130883457087892,
+        "gpuProcessMs": 119.08799999999964,
+        "processIdChanges": 0,
+        "framesP95": 16.799999999999955,
+        "framesP50": 16.69999999999999,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 74,
+        "settleMs": 20.39990234375,
+        "sourceMs": 1204.300048828125,
+        "quoteValues": 37,
+        "delivered": 36
+      },
+      {
+        "variant": "prior",
+        "round": 12,
+        "rendererTaskMs": 105.325,
+        "wallMs": 1239.306666999997,
+        "rendererMainSingleCorePct": 8.498703573907283,
+        "scriptMs": 44.037,
+        "layoutMs": 15.210999999999999,
+        "layoutCount": 36,
+        "styleMs": 2.9380000000000006,
+        "styleCount": 37,
+        "rendererProcessMs": 174.87900000000002,
+        "rendererProcessSingleCorePct": 14.111035198683428,
+        "gpuProcessMs": 136.60300000000004,
+        "processIdChanges": 0,
+        "framesP95": 16.700000000000045,
+        "framesP50": 16.699999999999932,
+        "framesOver25": 0,
+        "framesOver50": 0,
+        "frames": 75,
+        "settleMs": 28.800048828125,
+        "sourceMs": 1204.7001953125,
+        "quoteValues": 37,
+        "delivered": 36
+      }
+    ],
+    "arms": {
+      "prior": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 98.20450000000001,
+          "min": 64.90899999999999,
+          "max": 115.91399999999999
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 7.909801236744078,
+          "min": 5.298933051923536,
+          "max": 9.31512749896937
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 41.582499999999996,
+          "min": 27.048999999999996,
+          "max": 49.131
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 14.9505,
+          "min": 10.236999999999998,
+          "max": 19.422
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 2.6805000000000003,
+          "min": 1.888,
+          "max": 3.2729999999999997
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 37,
+          "min": 37,
+          "max": 37
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 159.401,
+          "min": 110.445,
+          "max": 185.256
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 12.83874230566306,
+          "min": 9.016325331151226,
+          "max": 14.887617198518466
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": 119.81549999999996,
+          "min": 82.04699999999976,
+          "max": 145.451
+        },
+        "wallMs": {
+          "n": 12,
+          "median": 1237.0520000000033,
+          "min": 1224.9447079999954,
+          "max": 1244.3629999999976
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 16.699999999999946,
+          "min": 16.699999999999932,
+          "max": 16.69999999999999
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 16.700000000000045,
+          "min": 16.700000000000045,
+          "max": 16.80000000000001
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "frames": {
+          "n": 12,
+          "median": 74,
+          "min": 74,
+          "max": 75
+        },
+        "settleMs": {
+          "n": 12,
+          "median": 26.5499267578125,
+          "min": 16.60009765625,
+          "max": 31.400146484375
+        },
+        "sourceMs": {
+          "n": 12,
+          "median": 1204.2000732421875,
+          "min": 1200.199951171875,
+          "max": 1205
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 37,
+          "min": 37,
+          "max": 37
+        },
+        "delivered": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        }
+      },
+      "direct": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 95.88650000000001,
+          "min": 41.349999999999994,
+          "max": 128.428
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 7.784878202967288,
+          "min": 3.366445991911969,
+          "max": 10.400407695204219
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 38.6045,
+          "min": 16.122999999999998,
+          "max": 52.574
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 13.176499999999999,
+          "min": 4.760999999999999,
+          "max": 18.115
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 2.656,
+          "min": 1.079,
+          "max": 3.521000000000001
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 161.32999999999998,
+          "min": 78.92900000000003,
+          "max": 212.661
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 13.141874959106396,
+          "min": 6.4258818789750904,
+          "max": 17.22179821277155
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": 109.40050000000002,
+          "min": 54.63700000000004,
+          "max": 138.22400000000002
+        },
+        "wallMs": {
+          "n": 12,
+          "median": 1230.6246875000002,
+          "min": 1224.3357499999984,
+          "max": 1245.0803749999977
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 16.699999999999932,
+          "min": 16.699999999999932,
+          "max": 16.69999999999999
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 16.75,
+          "min": 16.700000000000045,
+          "max": 16.799999999999955
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "frames": {
+          "n": 12,
+          "median": 74,
+          "min": 74,
+          "max": 75
+        },
+        "settleMs": {
+          "n": 12,
+          "median": 20.449951171875,
+          "min": 16.300048828125,
+          "max": 32.400146484375
+        },
+        "sourceMs": {
+          "n": 12,
+          "median": 1204.5499267578125,
+          "min": 1201.39990234375,
+          "max": 1204.900146484375
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 37,
+          "min": 37,
+          "max": 37
+        },
+        "delivered": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        }
+      },
+      "worker": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 17.404500000000002,
+          "min": 9.619,
+          "max": 22.187
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 1.4059221978947156,
+          "min": 0.7747360917158314,
+          "max": 1.7857314722399655
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 3.1845,
+          "min": 1.6290000000000002,
+          "max": 4.21
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 37.30700000000001,
+          "min": 21.058,
+          "max": 47.707
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 3.0135006165498988,
+          "min": 1.696059114185672,
+          "max": 3.8397210684703666
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": 19.334500000000034,
+          "min": 9.386999999999812,
+          "max": 24.561999999999973
+        },
+        "wallMs": {
+          "n": 12,
+          "median": 1236.3293330000024,
+          "min": 1230.0454170000012,
+          "max": 1242.460042000006
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 16.699999999999932,
+          "min": 16.699999999999932,
+          "max": 16.69999999999999
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 16.75,
+          "min": 16.700000000000045,
+          "max": 16.80000000000001
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "frames": {
+          "n": 12,
+          "median": 74,
+          "min": 74,
+          "max": 75
+        },
+        "settleMs": {
+          "n": 12,
+          "median": 26.4998779296875,
+          "min": 19.800048828125,
+          "max": 31.60009765625
+        },
+        "sourceMs": {
+          "n": 12,
+          "median": 1202.8499755859375,
+          "min": 1199.800048828125,
+          "max": 1204.800048828125
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "delivered": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36
+        }
+      },
+      "idle": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 14.349499999999999,
+          "min": 7.877999999999999,
+          "max": 20.116
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 1.1667263718581813,
+          "min": 0.6399005790417921,
+          "max": 1.6290787914469216
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 2.0559999999999996,
+          "min": 1.1859999999999995,
+          "max": 2.9090000000000003
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 28.859000000000012,
+          "min": 15.650999999999991,
+          "max": 38.753999999999984
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 2.3466051117200077,
+          "min": 1.271272399413948,
+          "max": 3.138462889428016
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": 20.11900000000008,
+          "min": 12.036999999999853,
+          "max": 25.8149999999997
+        },
+        "wallMs": {
+          "n": 12,
+          "median": 1233.780562500002,
+          "min": 1224.9337919999998,
+          "max": 1235.7355840000018
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 16.69999999999996,
+          "min": 16.699999999999932,
+          "max": 16.69999999999999
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 16.75,
+          "min": 16.700000000000045,
+          "max": 16.799999999999955
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        },
+        "frames": {
+          "n": 12,
+          "median": 74,
+          "min": 74,
+          "max": 74
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    "contrasts": {
+      "direct−prior": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 5.077000000000005,
+          "min": -74.564,
+          "max": 38.91300000000001,
+          "lower": 5,
+          "negative": 5,
+          "bootstrap95": [
+            -16.072999999999993,
+            21.30300000000001
+          ],
+          "values": [
+            29.871999999999986,
+            0.957000000000022,
+            -16.537999999999997,
+            -23.122000000000014,
+            13.32799999999996,
+            21.340000000000018,
+            -15.60799999999999,
+            21.266000000000005,
+            9.196999999999989,
+            38.91300000000001,
+            -74.564,
+            -2.280000000000001
+          ]
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 0.4206932002248527,
+          "min": -5.9486815070574,
+          "max": 3.0790500935111096,
+          "lower": 5,
+          "negative": 5,
+          "bootstrap95": [
+            -1.281135370573526,
+            1.744397207362324
+          ],
+          "values": [
+            2.472518008814516,
+            0.07419020763304651,
+            -1.32473124726204,
+            -1.8330905437884022,
+            1.103651201709682,
+            1.7265613373395796,
+            -1.237539493885012,
+            1.7622330773850683,
+            0.7671961928166589,
+            3.0790500935111096,
+            -5.9486815070574,
+            -0.11460395256857403
+          ]
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 0.28300000000000125,
+          "min": -33.008,
+          "max": 13.521999999999998,
+          "lower": 6,
+          "negative": 6,
+          "bootstrap95": [
+            -8.832,
+            7.361500000000001
+          ],
+          "values": [
+            10.950000000000003,
+            -0.4619999999999962,
+            -9.082999999999998,
+            -11.327000000000005,
+            1.0279999999999987,
+            8.579000000000004,
+            -8.581000000000003,
+            6.143999999999998,
+            1.9120000000000061,
+            13.521999999999998,
+            -33.008,
+            -2.6269999999999953
+          ]
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": -1.0969999999999986,
+          "min": -14.661000000000001,
+          "max": 4.513999999999999,
+          "lower": 7,
+          "negative": 7,
+          "bootstrap95": [
+            -3.6175000000000015,
+            1.1420000000000003
+          ],
+          "values": [
+            2.5569999999999986,
+            -2.1999999999999975,
+            -3.572000000000001,
+            -5.384,
+            0.4220000000000006,
+            1.0440000000000005,
+            -3.663000000000002,
+            1.2400000000000002,
+            -0.9489999999999981,
+            4.513999999999999,
+            -14.661000000000001,
+            -1.2449999999999992
+          ]
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "styleMs": {
+          "n": 12,
+          "median": -0.07950000000000013,
+          "min": -2.194,
+          "max": 0.922000000000001,
+          "lower": 7,
+          "negative": 7,
+          "bootstrap95": [
+            -0.4445000000000001,
+            0.5015000000000003
+          ],
+          "values": [
+            0.922000000000001,
+            -0.07799999999999985,
+            -0.395,
+            -0.6790000000000003,
+            -0.0810000000000004,
+            0.5659999999999998,
+            -0.4940000000000002,
+            0.4370000000000007,
+            0.2190000000000003,
+            0.8580000000000001,
+            -2.194,
+            -0.12800000000000056
+          ]
+        },
+        "styleCount": {
+          "n": 12,
+          "median": -1,
+          "min": -1,
+          "max": -1,
+          "lower": 12,
+          "negative": 12,
+          "bootstrap95": [
+            -1,
+            -1
+          ],
+          "values": [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 13.968499999999977,
+          "min": -106.32699999999997,
+          "max": 67.92300000000009,
+          "lower": 5,
+          "negative": 5,
+          "bootstrap95": [
+            -25.044999999999987,
+            39.355999999999995
+          ],
+          "values": [
+            51.911,
+            5.470999999999947,
+            -30.899000000000015,
+            -28.304000000000002,
+            27.78700000000005,
+            42.625,
+            -21.785999999999973,
+            36.08699999999999,
+            22.466000000000008,
+            67.92300000000009,
+            -106.32699999999997,
+            -1.203000000000003
+          ]
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 1.1481686152385464,
+          "min": -8.461735319543376,
+          "max": 5.379891249355413,
+          "lower": 4,
+          "negative": 4,
+          "bootstrap95": [
+            -1.9739984512096607,
+            3.220518456711548
+          ],
+          "values": [
+            4.290994739749667,
+            0.438849288491177,
+            -2.478347717393488,
+            -2.2276981349322416,
+            2.294648278704404,
+            3.452137215249369,
+            -1.7202987674870798,
+            2.988899698173727,
+            1.8574879419859158,
+            5.379891249355413,
+            -8.461735319543376,
+            0.019848258404463692
+          ]
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": -3.4080000000000297,
+          "min": -81.89299999999999,
+          "max": 30.891999999999683,
+          "lower": 6,
+          "negative": 6,
+          "bootstrap95": [
+            -30.49499999999994,
+            17.522000000000226
+          ],
+          "values": [
+            17.80200000000002,
+            -13.526000000000039,
+            -31.83699999999989,
+            -29.15299999999999,
+            11.646000000000043,
+            17.24200000000043,
+            -46.52300000000008,
+            23.07099999999984,
+            6.7099999999999795,
+            30.891999999999683,
+            -81.89299999999999,
+            -17.5150000000004
+          ]
+        },
+        "wallMs": {
+          "n": 12,
+          "median": -3.8869375000022046,
+          "min": -16.064666999998735,
+          "max": 8.336249999993015,
+          "lower": 9,
+          "negative": 9,
+          "bootstrap95": [
+            -7.400187499999447,
+            -1.1173959999991894
+          ],
+          "values": [
+            -8.319333999999799,
+            0.5500839999995151,
+            -3.8034999999999854,
+            -6.481040999999095,
+            -2.959792000001471,
+            2.712667000007059,
+            -3.970375000004424,
+            -6.4782909999994445,
+            -2.784875999997894,
+            8.336249999993015,
+            -16.064666999998735,
+            -10.254000000000815
+          ]
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 0,
+          "min": -5.684341886080802e-14,
+          "max": 5.684341886080802e-14,
+          "lower": 5,
+          "negative": 5,
+          "bootstrap95": [
+            -4.263256414560601e-14,
+            2.842170943040401e-14
+          ],
+          "values": [
+            0,
+            0,
+            -5.684341886080802e-14,
+            5.684341886080802e-14,
+            -2.842170943040401e-14,
+            0,
+            -2.842170943040401e-14,
+            -5.684341886080802e-14,
+            0,
+            5.684341886080802e-14,
+            -5.684341886080802e-14,
+            5.684341886080802e-14
+          ]
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 0,
+          "min": -0.0999999999999659,
+          "max": 0.09999999999990905,
+          "lower": 4,
+          "negative": 4,
+          "bootstrap95": [
+            -0.049999999999968736,
+            0.09999999999990905
+          ],
+          "values": [
+            -2.842170943040401e-14,
+            -0.09999999999990905,
+            0.09999999999990905,
+            -0.09999999999990905,
+            0,
+            0,
+            0.09999999999990905,
+            0,
+            0,
+            -0.0999999999999659,
+            0.09999999999990905,
+            0.09999999999990905
+          ]
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "frames": {
+          "n": 12,
+          "median": 0,
+          "min": -1,
+          "max": 1,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            -1,
+            -1
+          ]
+        },
+        "settleMs": {
+          "n": 12,
+          "median": -5.3497314453125,
+          "min": -11.1005859375,
+          "max": 6.60009765625,
+          "lower": 9,
+          "negative": 9,
+          "bootstrap95": [
+            -8.3001708984375,
+            0.60009765625
+          ],
+          "values": [
+            -7.60009765625,
+            -5.19970703125,
+            1.400146484375,
+            -5.499755859375,
+            -1.900146484375,
+            2.7998046875,
+            -9.499755859375,
+            -8.2001953125,
+            -0.199951171875,
+            6.60009765625,
+            -11.1005859375,
+            -8.400146484375
+          ]
+        },
+        "sourceMs": {
+          "n": 12,
+          "median": 0.25,
+          "min": -1.500244140625,
+          "max": 3.800048828125,
+          "lower": 5,
+          "negative": 5,
+          "bootstrap95": [
+            -0.4500732421875,
+            0.9000244140625
+          ],
+          "values": [
+            1.699951171875,
+            -0.39990234375,
+            0.5,
+            -1.500244140625,
+            -1.10009765625,
+            -0.5,
+            3.800048828125,
+            1.199951171875,
+            0,
+            0.5,
+            0.60009765625,
+            -0.400146484375
+          ]
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "delivered": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "worker−idle": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 4.083000000000002,
+          "min": -7.470000000000001,
+          "max": 9.293000000000001,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            0.793000000000001,
+            6.9140000000000015
+          ],
+          "values": [
+            9.293000000000001,
+            6.543000000000005,
+            5.095000000000002,
+            -0.3739999999999988,
+            3.0710000000000015,
+            1.9600000000000009,
+            2.0710000000000015,
+            7.857999999999999,
+            -1.596,
+            -7.470000000000001,
+            5.472000000000005,
+            7.2849999999999975
+          ]
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 0.32957278975269433,
+          "min": -0.6012500893321088,
+          "max": 0.7454119680118972,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            0.05972328415424577,
+            0.5579879885057935
+          ],
+          "values": [
+            0.7454119680118972,
+            0.5270161242752482,
+            0.4090612704567087,
+            -0.029093390674525654,
+            0.25008430904867995,
+            0.1485399589830172,
+            0.15665268079304395,
+            0.6292400773509742,
+            -0.13311062031853282,
+            -0.6012500893321088,
+            0.4370279446918328,
+            0.5889598527363386
+          ]
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 1.3225000000000007,
+          "min": -0.5869999999999989,
+          "max": 2.212999999999999,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0.823999999999999,
+            1.5845000000000007
+          ],
+          "values": [
+            2.212999999999999,
+            1.934000000000002,
+            1.5429999999999993,
+            0.7699999999999996,
+            1.0100000000000007,
+            0.8779999999999983,
+            1.3009999999999997,
+            1.5960000000000012,
+            -0.009999999999999565,
+            -0.5869999999999989,
+            1.3440000000000014,
+            1.573
+          ]
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 11.036000000000003,
+          "min": -11.369,
+          "max": 22.404999999999998,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            4.266000000000002,
+            15.602999999999986
+          ],
+          "values": [
+            22.404999999999998,
+            15.480999999999984,
+            13.709000000000021,
+            1.3230000000000004,
+            8.416999999999991,
+            7.209000000000003,
+            8.953000000000017,
+            15.724999999999987,
+            -1.9790000000000028,
+            -11.369,
+            13.11899999999999,
+            16.491999999999997
+          ]
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 0.8752111802013939,
+          "min": -0.9128856504004887,
+          "max": 1.7983756021788866,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0.33590752793190926,
+            1.2536167815353567
+          ],
+          "values": [
+            1.7983756021788866,
+            1.248539667739617,
+            1.103229613488511,
+            0.109767858000128,
+            0.6845445853970022,
+            0.5620471978636905,
+            0.7012581790423504,
+            1.2586938953310964,
+            -0.16877055189864798,
+            -0.9128856504004887,
+            1.0491641813604373,
+            1.3337042449601497
+          ]
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": -0.7099999999998765,
+          "min": -11.83199999999962,
+          "max": 5.206999999999965,
+          "lower": 7,
+          "negative": 7,
+          "bootstrap95": [
+            -4.714000000000107,
+            2.734000000000014
+          ],
+          "values": [
+            2.4660000000000224,
+            -0.16700000000002646,
+            5.206999999999965,
+            -5.7709999999997486,
+            -3.012000000000235,
+            2.9609999999999914,
+            -1.2529999999997266,
+            -3.8759999999999906,
+            -5.552000000000223,
+            -11.83199999999962,
+            4.078999999999944,
+            2.507000000000037
+          ]
+        },
+        "wallMs": {
+          "n": 12,
+          "median": 5.302083000000948,
+          "min": -4.322458999995433,
+          "max": 9.613750000004075,
+          "lower": 3,
+          "negative": 3,
+          "bootstrap95": [
+            0.8115409999991243,
+            7.052958500004024
+          ],
+          "values": [
+            5.492541000000529,
+            5.111625000001368,
+            3.357833000001847,
+            -1.1555840000000899,
+            -1.2511670000021695,
+            9.105749999995169,
+            7.65175000000454,
+            6.454167000003508,
+            6.243374999998196,
+            -4.322458999995433,
+            9.613750000004075,
+            2.7786659999983385
+          ]
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesP50": {
+          "n": 12,
+          "median": -1.4210854715202004e-14,
+          "min": -5.684341886080802e-14,
+          "max": 5.684341886080802e-14,
+          "lower": 6,
+          "negative": 6,
+          "bootstrap95": [
+            -5.684341886080802e-14,
+            0
+          ],
+          "values": [
+            -2.842170943040401e-14,
+            -5.684341886080802e-14,
+            -2.842170943040401e-14,
+            5.684341886080802e-14,
+            -5.684341886080802e-14,
+            -5.684341886080802e-14,
+            0,
+            0,
+            0,
+            0,
+            5.684341886080802e-14,
+            -5.684341886080802e-14
+          ]
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 0,
+          "min": -0.09999999999990905,
+          "max": 0.0999999999999659,
+          "lower": 4,
+          "negative": 4,
+          "bootstrap95": [
+            -0.09999999999990905,
+            0.09999999999990905
+          ],
+          "values": [
+            0,
+            0.09999999999990905,
+            0,
+            -0.09999999999990905,
+            4.263256414560601e-14,
+            0.09999999999990905,
+            0,
+            0.09999999999990905,
+            -0.09999999999990905,
+            -0.09999999999990905,
+            -0.09999999999990905,
+            0.0999999999999659
+          ]
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "frames": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 1,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "prior−worker": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 78.457,
+          "min": 47.380999999999986,
+          "max": 102.30399999999999,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            65.2155,
+            87.6405
+          ],
+          "values": [
+            78.828,
+            78.08599999999998,
+            63.657000000000004,
+            82.02900000000001,
+            59.18000000000001,
+            47.380999999999986,
+            85.119,
+            66.774,
+            100.20400000000001,
+            74.07099999999998,
+            102.30399999999999,
+            90.162
+          ]
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 6.344298648452339,
+          "min": 3.887786269361503,
+          "max": 8.215342405542184,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            5.279091496136336,
+            7.078142779739043
+          ],
+          "values": [
+            6.337521058119929,
+            6.35107623878475,
+            5.168125913722404,
+            6.608756105626508,
+            4.829342127273836,
+            3.887786269361503,
+            6.886442417348934,
+            5.390057078550267,
+            8.125926305413836,
+            5.985190826028591,
+            8.215342405542184,
+            7.269843142129153
+          ]
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 37.765,
+          "min": 23.772999999999996,
+          "max": 46.588,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            32.19500000000001,
+            40.8895
+          ],
+          "values": [
+            37.952,
+            37.577999999999996,
+            31.715000000000003,
+            38.65000000000001,
+            30.959,
+            23.772999999999996,
+            40.501,
+            32.675000000000004,
+            44.881,
+            33.227,
+            46.588,
+            41.278
+          ]
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 14.9505,
+          "min": 10.236999999999998,
+          "max": 19.422,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            12.372,
+            16.381
+          ],
+          "values": [
+            15.558,
+            16.711999999999996,
+            12.057,
+            14.690000000000001,
+            10.598999999999998,
+            10.236999999999998,
+            16.05,
+            13.512,
+            17.569000000000003,
+            12.687000000000001,
+            19.422,
+            15.210999999999999
+          ]
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            36,
+            36
+          ],
+          "values": [
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36
+          ]
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 2.6805000000000003,
+          "min": 1.888,
+          "max": 3.2729999999999997,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            2.34,
+            2.9930000000000003
+          ],
+          "values": [
+            2.5989999999999998,
+            2.836,
+            2.181,
+            2.7610000000000006,
+            2.226,
+            1.888,
+            3.0480000000000005,
+            2.6,
+            3.136,
+            2.4539999999999997,
+            3.2729999999999997,
+            2.9380000000000006
+          ]
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 37,
+          "min": 37,
+          "max": 37,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            37,
+            37
+          ],
+          "values": [
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37
+          ]
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 116.74800000000002,
+          "min": 72.39599999999999,
+          "max": 156.76099999999997,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            101.607,
+            136.02500000000003
+          ],
+          "values": [
+            116.59299999999999,
+            116.90300000000005,
+            100.591,
+            123.74099999999999,
+            90.81699999999998,
+            72.39599999999999,
+            129.314,
+            102.623,
+            156.76099999999997,
+            114.19999999999999,
+            154.83800000000002,
+            142.73600000000005
+          ]
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 9.439859804384795,
+          "min": 5.953070885138972,
+          "max": 12.715374618231031,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            8.22626102377722,
+            10.986342349749092
+          ],
+          "values": [
+            9.371096076503816,
+            9.508623532265776,
+            8.168606001736453,
+            9.964860694801715,
+            7.4153343421748,
+            5.953070885138972,
+            10.466626145188854,
+            8.283916045817987,
+            12.715374618231031,
+            9.225132629342655,
+            12.429625797205603,
+            11.50605855430933
+          ]
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": 98.72549999999984,
+          "min": 61.24599999999968,
+          "max": 122.05900000000014,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            86.21149999999999,
+            120.09599999999998
+          ],
+          "values": [
+            97.96999999999997,
+            102.11400000000005,
+            85.73600000000002,
+            99.48099999999971,
+            77.69700000000013,
+            61.24599999999968,
+            120.88900000000002,
+            86.68699999999995,
+            121.1850000000001,
+            92.981,
+            119.30299999999993,
+            122.05900000000014
+          ]
+        },
+        "wallMs": {
+          "n": 12,
+          "median": -0.28902150000249094,
+          "min": -17.165625000001455,
+          "max": 6.848499999992782,
+          "lower": 7,
+          "negative": 7,
+          "bootstrap95": [
+            -5.77350000000115,
+            5.365125499996793
+          ],
+          "values": [
+            2.688416999999845,
+            -0.4357090000012249,
+            -2.583749000001262,
+            6.545332999998209,
+            -6.446832999998151,
+            -17.165625000001455,
+            -5.100167000004149,
+            -0.14233400000375696,
+            -7.709623999995529,
+            5.330999999998312,
+            6.848499999992782,
+            5.3992509999952745
+          ]
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 0,
+          "min": -5.684341886080802e-14,
+          "max": 5.684341886080802e-14,
+          "lower": 1,
+          "negative": 1,
+          "bootstrap95": [
+            0,
+            4.263256414560601e-14
+          ],
+          "values": [
+            0,
+            0,
+            5.684341886080802e-14,
+            -5.684341886080802e-14,
+            5.684341886080802e-14,
+            0,
+            2.842170943040401e-14,
+            0,
+            5.684341886080802e-14,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 0,
+          "min": -0.0999999999999659,
+          "max": 0.0999999999999659,
+          "lower": 4,
+          "negative": 4,
+          "bootstrap95": [
+            -0.09999999999990905,
+            0.049999999999954525
+          ],
+          "values": [
+            0.09999999999993747,
+            0,
+            0,
+            0.09999999999990905,
+            -0.09999999999995168,
+            0,
+            -0.09999999999990905,
+            -0.09999999999990905,
+            0,
+            0.0999999999999659,
+            0,
+            -0.0999999999999659
+          ]
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "frames": {
+          "n": 12,
+          "median": 0,
+          "min": -1,
+          "max": 1,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "settleMs": {
+          "n": 12,
+          "median": 0.0499267578125,
+          "min": -14.7998046875,
+          "max": 8.60009765625,
+          "lower": 6,
+          "negative": 6,
+          "bootstrap95": [
+            -2.900146484375,
+            1.300048828125
+          ],
+          "values": [
+            8.60009765625,
+            -1.60009765625,
+            -4.2001953125,
+            -0.500244140625,
+            0.89990234375,
+            -14.7998046875,
+            0.599609375,
+            3.500244140625,
+            -6.599853515625,
+            1.300048828125,
+            -0.499755859375,
+            1.300048828125
+          ]
+        },
+        "sourceMs": {
+          "n": 12,
+          "median": 1.64990234375,
+          "min": -4.60009765625,
+          "max": 4.800048828125,
+          "lower": 5,
+          "negative": 5,
+          "bootstrap95": [
+            -1.5,
+            3.0001220703125
+          ],
+          "values": [
+            -4.60009765625,
+            4.800048828125,
+            -0.400146484375,
+            2.500244140625,
+            -1.89990234375,
+            2.2001953125,
+            -3.2998046875,
+            -1.10009765625,
+            1.699951171875,
+            1.599853515625,
+            3.5,
+            4.2001953125
+          ]
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 37,
+          "min": 37,
+          "max": 37,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            37,
+            37
+          ],
+          "values": [
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37
+          ]
+        },
+        "delivered": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "direct−worker": {
+        "rendererTaskMs": {
+          "n": 12,
+          "median": 75.7755,
+          "min": 27.739999999999988,
+          "max": 112.984,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            63.814,
+            98.37
+          ],
+          "values": [
+            108.69999999999999,
+            79.043,
+            47.11900000000001,
+            58.907,
+            72.50799999999997,
+            68.721,
+            69.51100000000001,
+            88.04,
+            109.401,
+            112.984,
+            27.739999999999988,
+            87.882
+          ]
+        },
+        "rendererMainSingleCorePct": {
+          "n": 12,
+          "median": 6.1791298877006575,
+          "min": 2.266660898484785,
+          "max": 9.0642409195397,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            5.195006584269595,
+            7.982639128247512
+          ],
+          "values": [
+            8.810039066934445,
+            6.425266446417797,
+            3.843394666460364,
+            4.775665561838107,
+            5.9329933289835175,
+            5.614347606701083,
+            5.648902923463922,
+            7.152290155935336,
+            8.893122498230495,
+            9.0642409195397,
+            2.266660898484785,
+            7.155239189560579
+          ]
+        },
+        "scriptMs": {
+          "n": 12,
+          "median": 34.734,
+          "min": 13.579999999999998,
+          "max": 48.902,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            29.621499999999997,
+            42.784
+          ],
+          "values": [
+            48.902,
+            37.116,
+            22.632000000000005,
+            27.323000000000004,
+            31.987,
+            32.352000000000004,
+            31.919999999999995,
+            38.819,
+            46.793000000000006,
+            46.748999999999995,
+            13.579999999999998,
+            38.651
+          ]
+        },
+        "layoutMs": {
+          "n": 12,
+          "median": 13.176499999999999,
+          "min": 4.760999999999999,
+          "max": 18.115,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            10.163499999999999,
+            15.686000000000003
+          ],
+          "values": [
+            18.115,
+            14.511999999999999,
+            8.485,
+            9.306000000000001,
+            11.020999999999999,
+            11.280999999999999,
+            12.386999999999999,
+            14.752,
+            16.620000000000005,
+            17.201,
+            4.760999999999999,
+            13.966
+          ]
+        },
+        "layoutCount": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            36,
+            36
+          ],
+          "values": [
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36
+          ]
+        },
+        "styleMs": {
+          "n": 12,
+          "median": 2.656,
+          "min": 1.079,
+          "max": 3.521000000000001,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            2.1135,
+            3.1745
+          ],
+          "values": [
+            3.521000000000001,
+            2.758,
+            1.786,
+            2.0820000000000003,
+            2.1449999999999996,
+            2.4539999999999997,
+            2.5540000000000003,
+            3.037000000000001,
+            3.3550000000000004,
+            3.312,
+            1.079,
+            2.81
+          ]
+        },
+        "styleCount": {
+          "n": 12,
+          "median": 36,
+          "min": 36,
+          "max": 36,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            36,
+            36
+          ],
+          "values": [
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36,
+            36
+          ]
+        },
+        "rendererProcessMs": {
+          "n": 12,
+          "median": 120.48900000000002,
+          "min": 48.51100000000004,
+          "max": 182.12300000000008,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            101.4825,
+            155.01850000000002
+          ],
+          "values": [
+            168.504,
+            122.374,
+            69.69199999999998,
+            95.43699999999998,
+            118.60400000000004,
+            115.02099999999999,
+            107.52800000000002,
+            138.70999999999998,
+            179.22699999999998,
+            182.12300000000008,
+            48.51100000000004,
+            141.53300000000002
+          ]
+        },
+        "rendererProcessSingleCorePct": {
+          "n": 12,
+          "median": 9.82872772081808,
+          "min": 3.967890477662227,
+          "max": 14.605023878698068,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            8.241744968785625,
+            12.593998814483639
+          ],
+          "values": [
+            13.662090816253484,
+            9.947472820756953,
+            5.690258284342964,
+            7.737162559869473,
+            9.709982620879204,
+            9.405208100388341,
+            8.746327377701775,
+            11.272815743991714,
+            14.572862560216947,
+            14.605023878698068,
+            3.967890477662227,
+            11.525906812713794
+          ]
+        },
+        "gpuProcessMs": {
+          "n": 12,
+          "median": 88.96550000000009,
+          "min": 37.40999999999994,
+          "max": 127.89500000000008,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            72.34699999999984,
+            112.7649999999999
+          ],
+          "values": [
+            115.77199999999999,
+            88.58800000000001,
+            53.899000000000136,
+            70.32799999999972,
+            89.34300000000017,
+            78.48800000000011,
+            74.36599999999994,
+            109.75799999999981,
+            127.89500000000008,
+            123.87299999999968,
+            37.40999999999994,
+            104.54399999999976
+          ]
+        },
+        "wallMs": {
+          "n": 12,
+          "median": -6.5039370000022245,
+          "min": -14.452957999994396,
+          "max": 13.667249999991327,
+          "lower": 9,
+          "negative": 9,
+          "bootstrap95": [
+            -9.311396000002787,
+            -2.3952285000032134
+          ],
+          "values": [
+            -5.630916999999954,
+            0.11437499999829015,
+            -6.387249000001248,
+            0.06429199999911361,
+            -9.406624999999622,
+            -14.452957999994396,
+            -9.070542000008572,
+            -6.620625000003201,
+            -10.494499999993423,
+            13.667249999991327,
+            -9.216167000005953,
+            -4.85474900000554
+          ]
+        },
+        "processIdChanges": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesP50": {
+          "n": 12,
+          "median": 0,
+          "min": -5.684341886080802e-14,
+          "max": 5.684341886080802e-14,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0,
+            4.263256414560601e-14
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            2.842170943040401e-14,
+            0,
+            0,
+            -5.684341886080802e-14,
+            5.684341886080802e-14,
+            5.684341886080802e-14,
+            -5.684341886080802e-14,
+            5.684341886080802e-14
+          ]
+        },
+        "framesP95": {
+          "n": 12,
+          "median": 0,
+          "min": -0.09999999999995168,
+          "max": 0.09999999999990905,
+          "lower": 4,
+          "negative": 4,
+          "bootstrap95": [
+            -0.04999999999998295,
+            0.049999999999954525
+          ],
+          "values": [
+            0.09999999999990905,
+            -0.09999999999990905,
+            0.09999999999990905,
+            0,
+            -0.09999999999995168,
+            0,
+            0,
+            -0.09999999999990905,
+            0,
+            0,
+            0.09999999999990905,
+            -5.684341886080802e-14
+          ]
+        },
+        "framesOver25": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "framesOver50": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "frames": {
+          "n": 12,
+          "median": 0,
+          "min": -1,
+          "max": 1,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            -1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "settleMs": {
+          "n": 12,
+          "median": -6.39990234375,
+          "min": -12,
+          "max": 7.900146484375,
+          "lower": 10,
+          "negative": 10,
+          "bootstrap95": [
+            -8.0001220703125,
+            -1.900146484375
+          ],
+          "values": [
+            1,
+            -6.7998046875,
+            -2.800048828125,
+            -6,
+            -1.000244140625,
+            -12,
+            -8.900146484375,
+            -4.699951171875,
+            -6.7998046875,
+            7.900146484375,
+            -11.600341796875,
+            -7.10009765625
+          ]
+        },
+        "sourceMs": {
+          "n": 12,
+          "median": 1.3499755859375,
+          "min": -3,
+          "max": 4.400146484375,
+          "lower": 2,
+          "negative": 2,
+          "bootstrap95": [
+            0.099853515625,
+            2.949951171875
+          ],
+          "values": [
+            -2.900146484375,
+            4.400146484375,
+            0.099853515625,
+            1,
+            -3,
+            1.7001953125,
+            0.500244140625,
+            0.099853515625,
+            1.699951171875,
+            2.099853515625,
+            4.10009765625,
+            3.800048828125
+          ]
+        },
+        "quoteValues": {
+          "n": 12,
+          "median": 37,
+          "min": 37,
+          "max": 37,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            37,
+            37
+          ],
+          "values": [
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37,
+            37
+          ]
+        },
+        "delivered": {
+          "n": 12,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "lower": 0,
+          "negative": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

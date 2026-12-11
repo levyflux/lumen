@@ -1,0 +1,210 @@
+{
+  "description": "Authored synthetic wallet events over recorded candles. Names, tx ids, labels, quantities and USD amounts are demonstration inputs, not real on-chain wallet activity or performance rankings.",
+  "trades": [
+    {
+      "time": 1796271192000,
+      "price": 1660.958928650629,
+      "size": 2.8,
+      "side": "buy",
+      "wallet": "Sample wallet A",
+      "tx": "SAMPLE_TX_000",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A",
+        "smart",
+        "watched"
+      ],
+      "usd": 4650.69
+    },
+    {
+      "time": 1796271552000,
+      "price": 1657.8730211967493,
+      "size": 70,
+      "side": "sell",
+      "wallet": "Sample wallet B",
+      "tx": "SAMPLE_TX_001",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B"
+      ],
+      "usd": 116051.11
+    },
+    {
+      "time": 1796271792000,
+      "price": 1654.6011067704953,
+      "size": 8.2,
+      "side": "buy",
+      "wallet": "Sample wallet C",
+      "tx": "SAMPLE_TX_002",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A"
+      ],
+      "usd": 13567.73
+    },
+    {
+      "time": 1796272032000,
+      "price": 1658.2866607291385,
+      "size": 14,
+      "side": "buy",
+      "wallet": "Sample wallet D",
+      "tx": "SAMPLE_TX_003",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B",
+        "watched"
+      ],
+      "usd": 23216.01
+    },
+    {
+      "time": 1796272272000,
+      "price": 1657.5215639326996,
+      "size": 90,
+      "side": "sell",
+      "wallet": "Sample wallet E",
+      "tx": "SAMPLE_TX_004",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A",
+        "smart"
+      ],
+      "usd": 149176.94
+    },
+    {
+      "time": 1796272512000,
+      "price": 1653.7786496176475,
+      "size": 4.1,
+      "side": "buy",
+      "wallet": "Sample wallet F",
+      "tx": "SAMPLE_TX_005",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B"
+      ],
+      "usd": 6780.49
+    },
+    {
+      "time": 1796272752000,
+      "price": 1653.3092582757592,
+      "size": 30,
+      "side": "buy",
+      "wallet": "Sample wallet G",
+      "tx": "SAMPLE_TX_006",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A",
+        "watched"
+      ],
+      "usd": 49599.28
+    },
+    {
+      "time": 1796273052000,
+      "price": 1651.7121423298527,
+      "size": 2.8,
+      "side": "sell",
+      "wallet": "Sample wallet A",
+      "tx": "SAMPLE_TX_007",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B"
+      ],
+      "usd": 4624.79
+    },
+    {
+      "time": 1796273292000,
+      "price": 1649.4571629967866,
+      "size": 70,
+      "side": "buy",
+      "wallet": "Sample wallet B",
+      "tx": "SAMPLE_TX_008",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A",
+        "smart"
+      ],
+      "usd": 115462.0
+    },
+    {
+      "time": 1796273592000,
+      "price": 1647.3723103222123,
+      "size": 8.2,
+      "side": "buy",
+      "wallet": "Sample wallet C",
+      "tx": "SAMPLE_TX_009",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B",
+        "watched"
+      ],
+      "usd": 13508.45
+    },
+    {
+      "time": 1796273892000,
+      "price": 1644.7596390475833,
+      "size": 14,
+      "side": "sell",
+      "wallet": "Sample wallet D",
+      "tx": "SAMPLE_TX_010",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A"
+      ],
+      "usd": 23026.63
+    },
+    {
+      "time": 1796274132000,
+      "price": 1644.6730297356326,
+      "size": 90,
+      "side": "buy",
+      "wallet": "Sample wallet E",
+      "tx": "SAMPLE_TX_011",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B"
+      ],
+      "usd": 148020.57
+    },
+    {
+      "time": 1796274372000,
+      "price": 1642.971828247871,
+      "size": 4.1,
+      "side": "buy",
+      "wallet": "Sample wallet F",
+      "tx": "SAMPLE_TX_012",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-A",
+        "smart",
+        "watched"
+      ],
+      "usd": 6736.18
+    },
+    {
+      "time": 1796274612000,
+      "price": 1645.1184436363708,
+      "size": 30,
+      "side": "sell",
+      "wallet": "Sample wallet G",
+      "tx": "SAMPLE_TX_013",
+      "chain": "sample:ethereum",
+      "logIndex": 0,
+      "labels": [
+        "strategy-B"
+      ],
+      "usd": 49353.55
+    }
+  ]
+}

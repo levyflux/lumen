@@ -1,0 +1,255 @@
+{
+  "pairs": [
+    {
+      "count": 10000,
+      "round": 1,
+      "status": "ok",
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "prior": {
+        "firstMs": 22.900000002980235,
+        "lastUpdateMs": 18.89990234375,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 7.77245745298721,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 29.199999997019766,
+        "lastUpdateMs": 19.800048828125,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.859619070874917,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 10000,
+      "round": 2,
+      "status": "ok",
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "prior": {
+        "firstMs": 22.60000000298023,
+        "lastUpdateMs": 22.60009765625,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 10.613407334636479,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 19.5,
+        "lastUpdateMs": 19.2998046875,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 10.810963068608695,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 10000,
+      "round": 3,
+      "status": "ok",
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "prior": {
+        "firstMs": 17.70000000596046,
+        "lastUpdateMs": 23.599853515625,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 5.754047943892002,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 23.89999999701977,
+        "lastUpdateMs": 21,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.989238105998348,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 10000,
+      "round": 4,
+      "status": "ok",
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "prior": {
+        "firstMs": 30,
+        "lastUpdateMs": 21.7001953125,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 10.618280908000985,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 25.499999994039534,
+        "lastUpdateMs": 20.400146484375,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 10.843940101570855,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 10000,
+      "round": 5,
+      "status": "ok",
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "prior": {
+        "firstMs": 33.1,
+        "lastUpdateMs": 20,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 8.979602647281451,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 19.89999999701977,
+        "lastUpdateMs": 24.199951171875,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.823449943399032,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 100000,
+      "round": 1,
+      "status": "ok",
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "prior": {
+        "firstMs": 31.4,
+        "lastUpdateMs": 20.2001953125,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 4.613485699639426,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 20.199999994039537,
+        "lastUpdateMs": 18.60009765625,
+        "p95rAFMs": 16.80000000000001,
+        "gapsOver25ms": 0,
+        "mainCorePct": 8.746018756618476,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 100000,
+      "round": 2,
+      "status": "ok",
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "prior": {
+        "firstMs": 20.399999988079074,
+        "lastUpdateMs": 19.2998046875,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.517083572047373,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 26.600000005960467,
+        "lastUpdateMs": 18.60009765625,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.046947311038808,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 100000,
+      "round": 3,
+      "status": "ok",
+      "order": [
+        "prior",
+        "direct"
+      ],
+      "prior": {
+        "firstMs": 21.099999991059306,
+        "lastUpdateMs": 20,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 4.158232846926009,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 21.1,
+        "lastUpdateMs": 19.599853515625,
+        "p95rAFMs": 16.799999999999983,
+        "gapsOver25ms": 0,
+        "mainCorePct": 6.375145722503746,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 100000,
+      "round": 4,
+      "status": "ok",
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "prior": {
+        "firstMs": 26.1,
+        "lastUpdateMs": 20.60009765625,
+        "p95rAFMs": 16.80000000000001,
+        "gapsOver25ms": 0,
+        "mainCorePct": 4.747663393155387,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 31.699999997019773,
+        "lastUpdateMs": 22.10009765625,
+        "p95rAFMs": 16.799999999999955,
+        "gapsOver25ms": 0,
+        "mainCorePct": 4.656024662590953,
+        "quotes": 37
+      }
+    },
+    {
+      "count": 100000,
+      "round": 5,
+      "status": "ok",
+      "order": [
+        "direct",
+        "prior"
+      ],
+      "prior": {
+        "firstMs": 30.300000005960463,
+        "lastUpdateMs": 20.000244140625,
+        "p95rAFMs": 16.700000000000045,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.536547134758221,
+        "quotes": 37
+      },
+      "direct": {
+        "firstMs": 22.900000008940694,
+        "lastUpdateMs": 23.900146484375,
+        "p95rAFMs": 16.800000000000068,
+        "gapsOver25ms": 0,
+        "mainCorePct": 9.316844433116039,
+        "quotes": 37
+      }
+    }
+  ],
+  "passed": 10
+}

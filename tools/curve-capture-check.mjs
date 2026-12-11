@@ -1,0 +1,9 @@
+import assert from 'node:assert/strict';
+// Analytic extrema, independent of the renderer's 64-segment tessellation.
+export function bezierBounds(points){
+ const degree=points.length-1;assert.ok(degree===2||degree===3);
+ const evaluate=(key,t)=>degree===2?(1-t)**2*points[0][key]+2*(1-t)*t*points[1][key]+t*t*points[2][key]:(1-t)**3*points[0][key]+3*(1-t)**2*t*points[1][key]+3*(1-t)*t*t*points[2][key]+t**3*points[3][key];
+ const times=[0,1];for(const key of ['x','y']){const p=points.map(p=>p[key]);if(degree===2){const denominator=p[0]-2*p[1]+p[2];if(denominator)times.push((p[0]-p[1])/denominator);}else{const a=3*(-p[0]+3*p[1]-3*p[2]+p[3]),b=2*(3*p[0]-6*p[1]+3*p[2]),c=3*(p[1]-p[0]),d=b*b-4*a*c;if(Math.abs(a)<1e-12){if(b)times.push(-c/b);}else if(d>=0)times.push((-b+Math.sqrt(d))/(2*a),(-b-Math.sqrt(d))/(2*a));}}
+ const inside=times.filter(t=>t>=0&&t<=1),xs=inside.map(t=>evaluate('x',t)),ys=inside.map(t=>evaluate('y',t));return {left:Math.min(...xs),right:Math.max(...xs),top:Math.min(...ys),bottom:Math.max(...ys)};
+}
+export function assertCurveDiagnostic(d,points,view){assert.ok(d,'curve diagnostic exists');assert.equal(d.handles.length,points.length,'all curve controls are visible');for(let i=0;i<points.length;i++){assert.ok(Math.abs(d.handles[i].x-points[i].x)<=1.5&&Math.abs(d.handles[i].y-points[i].y)<=1.5,'curve anchor maps to its original plot click');}const curve=bezierBounds(points),expected={left:Math.max(0,curve.left-4),right:Math.min(view.plotWidth,curve.right+4),top:Math.max(view.top,curve.top-4),bottom:Math.min(view.bottom,curve.bottom+4)},boxes=d.boxes;assert.equal(boxes.length,1);for(const key of ['left','right','top','bottom'])assert.ok(Math.abs(boxes[0][key]-expected[key])<=2,'rendered '+d.kind+' '+key+' matches analytic Bézier bounds, not an unrelated polyline');return {kind:d.kind,expected,actual:boxes[0],controls:points};}

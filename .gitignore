@@ -1,0 +1,35 @@
+/target/
+/node_modules/
+.DS_Store
+
+/benchmarks/node_modules/
+/benchmarks/local-*.json
+/benchmarks/raw.json
+/benchmarks/local-trace/
+/benchmarks/six-studies/raw.json
+/benchmarks/six-studies/summary.json
+/benchmarks/six-studies/summary.md
+/benchmarks/local-direct-*/
+/benchmarks/local-phases-*/
+/benchmarks/local-feed-*/
+
+/.lumen-live/
+
+.env*
+*.log
+*.tgz
+*.bak*
+*.pem
+*.key
+/tmp/
+/tmp-*/
+
+# Local builds, archived runs and generated reviewer evidence.
+/dist/
+/rc7-work/
+/tools-local/
+# Captures, traces and machine-specific reports stay local.
+/tools/*
+!/tools/*.mjs
+/benchmarks/direct/reference-*/direct.mjs
+/benchmarks/direct/reference-*/index.html

@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lumen · Two embeds</title><link rel="stylesheet" href="../../dist/design-tokens.css"><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Lumen · two independent embeds</h1><p>Plain HTML · no framework · <a href="../plugins/">Plugin example</a> · <a href="../../docs/api.md">API</a></p></header>
+<main>
+<section class="card"><header><h2>CSV / USD</h2><span class="status" id="csv-status">Loading local fixture…</span></header><lumen-chart id="csv" symbol="CSV / USD · synthetic fixture" interval="1m" theme="dark" height="610" datafeed="sample-csv"></lumen-chart></section>
+<section class="card"><header><h2>ETH perpetual</h2><select id="venue" aria-label="Public exchange"><option value="hyperliquid">Hyperliquid</option><option value="binance">Binance (regional restrictions)</option></select><span class="status" id="online-status">Connecting to Hyperliquid…</span></header><lumen-chart id="online" symbol="ETH PERP" interval="1m" theme="dark" height="610" datafeed="hyperliquid-eth"></lumen-chart></section>
+</main>
+<details><summary>Show the 15-line embed recipe</summary><pre id="recipe"></pre></details>
+<footer>CSV candles are labeled synthetic fixture data. Hyperliquid (default) and Binance (alternative) are public read-only market data; when unavailable, the second chart explicitly switches to that CSV fixture. Neither chart submits orders or invents wallet identities.</footer>
+<script type="module">
+import Lumen from '../../lib/lumen.mjs';
+import {createCsvFeed} from '../plugins/csv-feed.mjs';
+import {createHyperliquidFeed} from '../plugins/hyperliquid.mjs';
+import {createBinanceFeed} from '../plugins/binance-rest-ws.mjs';
+const csv=document.querySelector('#csv'),online=document.querySelector('#online'),mobile=matchMedia('(max-width:800px)');
+const resize=()=>{for(const chart of [csv,online])chart.setAttribute('height',mobile.matches?'420':'610');};resize();mobile.addEventListener('change',resize);
+const text=await (await fetch('../plugins/sample.csv')).text();
+const feed=createCsvFeed(text),history={from:0,to:Date.now(),limit:240};csv.history=history;
+Lumen.registerDatafeed('sample-csv',feed);
+let fallbackPromise,generation=0,venue='hyperliquid';
+function fallback(expected=generation){if(expected!==generation)return Promise.resolve();return fallbackPromise??=(async()=>{await online.chart.setDatafeed(feed,history);if(expected!==generation)return;document.querySelector('#online-status').textContent=(venue==='hyperliquid'?'Hyperliquid':'Binance')+' 不可用（网络/地区/CORS）· 已切换本地示例';online.dataset.feed='csv-fallback';})();}
+const feeds={hyperliquid:createHyperliquidFeed({onError:()=>{if(online.chart)fallback().catch(()=>{});}}),binance:createBinanceFeed({onError:()=>{if(online.chart)fallback().catch(()=>{});}})};
+Lumen.registerDatafeed('hyperliquid-eth',feeds.hyperliquid);
+Lumen.registerDatafeed('binance-eth',feeds.binance);
+document.querySelector('#venue').onchange=async event=>{venue=event.target.value;const own=++generation;fallbackPromise=null;online.dataset.feed='loading';try{await online.chart.setDatafeed(feeds[venue]);if(own!==generation||fallbackPromise)return;online.dataset.feed=venue;document.querySelector('#online-status').textContent=venue+' public candles · live';}catch{await fallback(own);}};
+await import('../../lib/lumen-element.mjs');
+window.demoReady=(async()=>{
+ await csv.ready;document.querySelector('#csv-status').textContent='CSV · 240 synthetic candles';csv.indicators.add('SMA',{period:20});
+ await online.ready.catch(()=>fallback());if(fallbackPromise)await fallbackPromise;
+ if(!fallbackPromise){document.querySelector('#online-status').textContent='Hyperliquid public candles · live';online.dataset.feed='hyperliquid';}
+ document.body.dataset.ready='true';return true;
+})();window.demoReady.catch(error=>{document.querySelector('#online-status').textContent=error.message;});
+document.querySelector('#recipe').textContent=`import Lumen from './lib/lumen.mjs';
+import {createCsvFeed} from './examples/plugins/csv-feed.mjs';
+const csv = await (await fetch('./sample.csv')).text();
+Lumen.registerDatafeed('csv', createCsvFeed(csv));
+const el = document.createElement('lumen-chart');
+el.id = 'price';
+el.setAttribute('symbol', 'CSV / USD');
+el.setAttribute('interval', '1m');
+el.setAttribute('height', '480');
+el.setAttribute('theme', 'dark');
+el.setAttribute('datafeed', 'csv');
+el.history = {from:0, to:Date.now(), limit:240};
+await import('./lib/lumen-element.mjs');
+document.body.append(el);
+await el.ready;`;
+</script></body></html>

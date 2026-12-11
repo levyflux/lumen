@@ -1,0 +1,12 @@
+{
+  "stage": "../../work/phase12/bench/round12a",
+  "mode": "all",
+  "main": {
+    "success": 30,
+    "total": 30
+  },
+  "trace": {
+    "success": 18,
+    "total": 18
+  }
+}

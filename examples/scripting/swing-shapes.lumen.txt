@@ -1,0 +1,8 @@
+//@version=lumen1
+indicator("Script Swing shapes", overlay=true)
+left = input.int(3, title="Left / Right", minval=1, maxval=30)
+ph = ta.pivothigh(high, left, left)
+pl = ta.pivotlow(low, left, left)
+plotshape(not na(ph), title="Swing high confirmed", style=shape.triangledown, location=location.abovebar, color=color.red, text="H")
+plotshape(not na(pl), title="Swing low confirmed", style=shape.triangleup, location=location.belowbar, color=color.green, text="L")
+alertcondition(not na(ph), "Swing high", "Swing high confirmed on the current bar")

@@ -1,0 +1,6 @@
+//@version=lumen1
+strategy("Breakout with stop/limit", initial_capital=10000, default_qty_value=1)
+resistance = ta.highest(high, 12)[1]
+plot(resistance, title="Previous resistance", color=color.orange)
+if strategy.position_size == 0 and close > resistance { strategy.entry("L", strategy.long) }
+if strategy.position_size > 0 { strategy.exit("Protection", "L", stop=close * 0.98, limit=close * 1.04) }

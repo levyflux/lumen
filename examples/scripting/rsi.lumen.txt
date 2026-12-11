@@ -1,0 +1,8 @@
+//@version=lumen1
+indicator("RSI with bands", overlay=false)
+length = input.int(14, title="Length", minval=2, maxval=200)
+r = ta.rsi(close, length)
+p = plot(r, title="RSI", color=color.blue, linewidth=2)
+a = hline(70, title="Upper", color=color.red)
+b = hline(30, title="Lower", color=color.green)
+fill(a, b, color=color.new(color.blue, 92))

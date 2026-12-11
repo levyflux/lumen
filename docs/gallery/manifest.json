@@ -1,0 +1,861 @@
+{
+  "viewport": {
+    "width": 960,
+    "height": 600
+  },
+  "deviceScaleFactor": 1,
+  "outputSize": [
+    480,
+    300
+  ],
+  "tiles": [
+    {
+      "id": "style-candles",
+      "titleEn": "Candles",
+      "titleZh": "蜡烛",
+      "anchor": "style-candles",
+      "scene": "style",
+      "value": "candles",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-style-candles.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 14694,
+          "evidence": {
+            "symbolStyle": "candles",
+            "priceBitmapSha256": "8ab5d4762ce7505980c0ae2d482867e1f741564ca76dadfc2c2d68871441b6d3"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-style-candles.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 14895,
+          "evidence": {
+            "symbolStyle": "candles",
+            "priceBitmapSha256": "8ab5d4762ce7505980c0ae2d482867e1f741564ca76dadfc2c2d68871441b6d3"
+          }
+        }
+      }
+    },
+    {
+      "id": "style-hollow",
+      "titleEn": "Hollow candles",
+      "titleZh": "空心",
+      "anchor": "style-hollow",
+      "scene": "style",
+      "value": "hollow",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-style-hollow.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15153,
+          "evidence": {
+            "symbolStyle": "hollow",
+            "priceBitmapSha256": "4fd317699bc6a6d0a4295bf714d9480a561bae504d87b1169a95ccd0f9df537c"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-style-hollow.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 14855,
+          "evidence": {
+            "symbolStyle": "hollow",
+            "priceBitmapSha256": "4fd317699bc6a6d0a4295bf714d9480a561bae504d87b1169a95ccd0f9df537c"
+          }
+        }
+      }
+    },
+    {
+      "id": "style-bars",
+      "titleEn": "Bars",
+      "titleZh": "OHLC",
+      "anchor": "style-bars",
+      "scene": "style",
+      "value": "bars",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-style-bars.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 14554,
+          "evidence": {
+            "symbolStyle": "bars",
+            "priceBitmapSha256": "6b42edcbcd86d2177a91530d4fe46cac47a623ec835627c87e111baf08dcbe78"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-style-bars.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 14473,
+          "evidence": {
+            "symbolStyle": "bars",
+            "priceBitmapSha256": "6b42edcbcd86d2177a91530d4fe46cac47a623ec835627c87e111baf08dcbe78"
+          }
+        }
+      }
+    },
+    {
+      "id": "style-line",
+      "titleEn": "Line",
+      "titleZh": "线",
+      "anchor": "style-line",
+      "scene": "style",
+      "value": "line",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-style-line.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 14256,
+          "evidence": {
+            "symbolStyle": "line",
+            "priceBitmapSha256": "56fd671ddf25fed4af18c47089216c76bf5b9fb15f2297ef9fd5ad9968b88fb6"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-style-line.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 13975,
+          "evidence": {
+            "symbolStyle": "line",
+            "priceBitmapSha256": "56fd671ddf25fed4af18c47089216c76bf5b9fb15f2297ef9fd5ad9968b88fb6"
+          }
+        }
+      }
+    },
+    {
+      "id": "style-area",
+      "titleEn": "Area",
+      "titleZh": "面积",
+      "anchor": "style-area",
+      "scene": "style",
+      "value": "area",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-style-area.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 13992,
+          "evidence": {
+            "symbolStyle": "area",
+            "priceBitmapSha256": "0172aaad251efac2c533ba6ce13b2ed31aeb5b68d75bc75851d25ca9b54d831c"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-style-area.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 13925,
+          "evidence": {
+            "symbolStyle": "area",
+            "priceBitmapSha256": "0172aaad251efac2c533ba6ce13b2ed31aeb5b68d75bc75851d25ca9b54d831c"
+          }
+        }
+      }
+    },
+    {
+      "id": "style-heikin-ashi",
+      "titleEn": "Heikin Ashi",
+      "titleZh": "Heikin Ashi",
+      "anchor": "style-heikin-ashi",
+      "scene": "style",
+      "value": "heikin-ashi",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-style-heikin-ashi.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15597,
+          "evidence": {
+            "symbolStyle": "heikin-ashi",
+            "priceBitmapSha256": "95d4d561529dbdec3ffad0c1549b46d46e62122498c0fba11b56fb0c6833cf97"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-style-heikin-ashi.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15518,
+          "evidence": {
+            "symbolStyle": "heikin-ashi",
+            "priceBitmapSha256": "95d4d561529dbdec3ffad0c1549b46d46e62122498c0fba11b56fb0c6833cf97"
+          }
+        }
+      }
+    },
+    {
+      "id": "indicator-sma",
+      "titleEn": "SMA",
+      "titleZh": "简单移动平均 SMA",
+      "anchor": "indicator-sma",
+      "scene": "indicator",
+      "value": "SMA",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-indicator-sma.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 18656,
+          "evidence": {
+            "indicator": "SMA",
+            "periods": [
+              7,
+              30
+            ],
+            "separate": false,
+            "changedStudyPixels": 1929
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-indicator-sma.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 18540,
+          "evidence": {
+            "indicator": "SMA",
+            "periods": [
+              7,
+              30
+            ],
+            "separate": false,
+            "changedStudyPixels": 1929
+          }
+        }
+      }
+    },
+    {
+      "id": "indicator-ema",
+      "titleEn": "EMA",
+      "titleZh": "指数移动平均 EMA",
+      "anchor": "indicator-ema",
+      "scene": "indicator",
+      "value": "EMA",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-indicator-ema.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 18099,
+          "evidence": {
+            "indicator": "EMA",
+            "periods": [
+              5,
+              18
+            ],
+            "separate": false,
+            "changedStudyPixels": 2218
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-indicator-ema.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 18102,
+          "evidence": {
+            "indicator": "EMA",
+            "periods": [
+              5,
+              18
+            ],
+            "separate": false,
+            "changedStudyPixels": 2218
+          }
+        }
+      }
+    },
+    {
+      "id": "indicator-boll",
+      "titleEn": "BOLL",
+      "titleZh": "布林带 Bollinger Bands",
+      "anchor": "indicator-boll",
+      "scene": "indicator",
+      "value": "BOLL",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-indicator-boll.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 20150,
+          "evidence": {
+            "indicator": "BOLL",
+            "periods": [],
+            "separate": false,
+            "changedStudyPixels": 2889
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-indicator-boll.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 19548,
+          "evidence": {
+            "indicator": "BOLL",
+            "periods": [],
+            "separate": false,
+            "changedStudyPixels": 2889
+          }
+        }
+      }
+    },
+    {
+      "id": "indicator-rsi",
+      "titleEn": "RSI",
+      "titleZh": "相对强弱 RSI",
+      "anchor": "indicator-rsi",
+      "scene": "indicator",
+      "value": "RSI",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-indicator-rsi.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15169,
+          "evidence": {
+            "indicator": "RSI",
+            "periods": [],
+            "separate": true,
+            "changedStudyPixels": 989
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-indicator-rsi.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15158,
+          "evidence": {
+            "indicator": "RSI",
+            "periods": [],
+            "separate": true,
+            "changedStudyPixels": 989
+          }
+        }
+      }
+    },
+    {
+      "id": "indicator-macd",
+      "titleEn": "MACD",
+      "titleZh": "MACD",
+      "anchor": "indicator-macd",
+      "scene": "indicator",
+      "value": "MACD",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-indicator-macd.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16510,
+          "evidence": {
+            "indicator": "MACD",
+            "periods": [],
+            "separate": true,
+            "changedStudyPixels": 2177
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-indicator-macd.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16169,
+          "evidence": {
+            "indicator": "MACD",
+            "periods": [],
+            "separate": true,
+            "changedStudyPixels": 2177
+          }
+        }
+      }
+    },
+    {
+      "id": "indicator-vol",
+      "titleEn": "VOL",
+      "titleZh": "成交量 Volume + MA",
+      "anchor": "indicator-vol",
+      "scene": "indicator",
+      "value": "VOL",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-indicator-vol.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16036,
+          "evidence": {
+            "indicator": "VOL",
+            "periods": [],
+            "separate": true,
+            "changedStudyPixels": 3573
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-indicator-vol.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16126,
+          "evidence": {
+            "indicator": "VOL",
+            "periods": [],
+            "separate": true,
+            "changedStudyPixels": 3573
+          }
+        }
+      }
+    },
+    {
+      "id": "layout-4",
+      "titleEn": "Four-pane workspace",
+      "titleZh": "四窗格工作区",
+      "anchor": "layouts",
+      "scene": "layout",
+      "value": "4",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-layout-4.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 27871,
+          "evidence": {
+            "preset": "4"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-layout-4.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 27760,
+          "evidence": {
+            "preset": "4"
+          }
+        }
+      }
+    },
+    {
+      "id": "layout-3-left",
+      "titleEn": "One plus two panes",
+      "titleZh": "一大两小窗格",
+      "anchor": "layouts",
+      "scene": "layout",
+      "value": "3-left",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-layout-3-left.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 24803,
+          "evidence": {
+            "preset": "3-left"
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-layout-3-left.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 25027,
+          "evidence": {
+            "preset": "3-left"
+          }
+        }
+      }
+    },
+    {
+      "id": "theme-light",
+      "titleEn": "light mode",
+      "titleZh": "浅色模式",
+      "anchor": "themes",
+      "scene": "scheme",
+      "value": "light",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-theme-light.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 22652,
+          "evidence": {
+            "scheme": "light",
+            "brightness": [
+              0.9999999999999999
+            ]
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-theme-light.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 22632,
+          "evidence": {
+            "scheme": "light",
+            "brightness": [
+              0.9999999999999999
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "theme-dark",
+      "titleEn": "dark mode",
+      "titleZh": "深色模式",
+      "anchor": "themes",
+      "scene": "scheme",
+      "value": "dark",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-theme-dark.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 24908,
+          "evidence": {
+            "scheme": "dark",
+            "brightness": [
+              0.0899756862745098
+            ]
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-theme-dark.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 24843,
+          "evidence": {
+            "scheme": "dark",
+            "brightness": [
+              0.0899756862745098
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "drawing-trend",
+      "titleEn": "Trend line",
+      "titleZh": "趋势线",
+      "anchor": "drawings",
+      "scene": "drawing",
+      "value": "趋势线",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-drawing-trend.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15631
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-drawing-trend.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15640
+        }
+      }
+    },
+    {
+      "id": "drawing-fibonacci",
+      "titleEn": "Fibonacci retracement",
+      "titleZh": "斐波那契",
+      "anchor": "drawings",
+      "scene": "drawing",
+      "value": "斐波那契",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-drawing-fibonacci.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16706
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-drawing-fibonacci.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16642
+        }
+      }
+    },
+    {
+      "id": "drawing-rectangle",
+      "titleEn": "Rectangle",
+      "titleZh": "矩形",
+      "anchor": "drawings",
+      "scene": "drawing",
+      "value": "矩形",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-drawing-rectangle.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15151
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-drawing-rectangle.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15138
+        }
+      }
+    },
+    {
+      "id": "perpetual",
+      "titleEn": "BTC perpetual (archived snapshot)",
+      "titleZh": "BTC 永续（归档快照）",
+      "anchor": "gallery-scenes",
+      "scene": "perpetual",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-perpetual.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 17241,
+          "evidence": {
+            "archive": "cex",
+            "bars": 72
+          },
+          "caption": "Archived BTCUSDT perpetual snapshot"
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-perpetual.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16955,
+          "evidence": {
+            "archive": "cex",
+            "bars": 72
+          },
+          "caption": "BTCUSDT 永续归档快照"
+        }
+      }
+    },
+    {
+      "id": "pine",
+      "titleEn": "Pine moving-average script",
+      "titleZh": "Pine 均线脚本",
+      "anchor": "gallery-scenes",
+      "scene": "pine",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-pine.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 17341,
+          "evidence": {
+            "script": "EMA 12",
+            "computed": true
+          }
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-pine.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15745,
+          "evidence": {
+            "script": "EMA 12",
+            "computed": true
+          }
+        }
+      }
+    },
+    {
+      "id": "wallet",
+      "titleEn": "Wallet markers (synthetic trades)",
+      "titleZh": "钱包标记（合成交易样本）",
+      "anchor": "gallery-scenes",
+      "scene": "wallet",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-wallet.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 25528,
+          "evidence": {
+            "syntheticTrades": 14
+          },
+          "caption": "Synthetic wallet trades on recorded ETH/USDC bars"
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-wallet.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 25071,
+          "evidence": {
+            "syntheticTrades": 14
+          },
+          "caption": "录制 ETH/USDC K 线 · 合成钱包交易样本"
+        }
+      }
+    },
+    {
+      "id": "crypto",
+      "titleEn": "Crypto workspace (recorded bars)",
+      "titleZh": "加密工作区（录制行情）",
+      "anchor": "gallery-scenes",
+      "scene": "crypto",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-crypto.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 11860,
+          "evidence": {
+            "interval": "5m",
+            "source": "local aggregation"
+          },
+          "caption": "ETH/USDC · 5m bars from recorded 1m history"
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-crypto.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 11914,
+          "evidence": {
+            "interval": "5m",
+            "source": "local aggregation"
+          },
+          "caption": "ETH/USDC · 从录制的 1 分钟行情聚合到 5 分钟"
+        }
+      }
+    },
+    {
+      "id": "dex",
+      "titleEn": "DEX pool (archived snapshot)",
+      "titleZh": "DEX 池（归档快照）",
+      "anchor": "gallery-scenes",
+      "scene": "dex",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-dex.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 19567,
+          "evidence": {
+            "archive": "dex",
+            "bars": 67
+          },
+          "caption": "WETH/USDC · Archived Ethereum DEX snapshot"
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-dex.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 19451,
+          "evidence": {
+            "archive": "dex",
+            "bars": 67
+          },
+          "caption": "WETH/USDC · 以太坊 DEX 归档快照"
+        }
+      }
+    },
+    {
+      "id": "providers-forex",
+      "titleEn": "forex provider settings",
+      "titleZh": "外汇行情源设置",
+      "anchor": "providers",
+      "scene": "provider",
+      "value": "forex",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-providers-forex.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 18643,
+          "caption": "Offline provider fixture · simulated quotes"
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-providers-forex.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 16888,
+          "caption": "离线行情源演示 · 模拟报价"
+        }
+      }
+    },
+    {
+      "id": "providers-stock",
+      "titleEn": "stock provider settings",
+      "titleZh": "股票行情源设置",
+      "anchor": "providers",
+      "scene": "provider",
+      "value": "stock",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-providers-stock.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 20961,
+          "caption": "Offline provider fixture · simulated quotes"
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-providers-stock.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 19029,
+          "caption": "离线行情源演示 · 模拟报价"
+        }
+      }
+    },
+    {
+      "id": "mobile",
+      "titleEn": "Mobile chart",
+      "titleZh": "移动视图",
+      "anchor": "gallery-scenes",
+      "scene": "mobile",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-mobile.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15827
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-mobile.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 15532
+        }
+      }
+    },
+    {
+      "id": "alerts",
+      "titleEn": "Local alerts",
+      "titleZh": "本地提醒",
+      "anchor": "gallery-scenes",
+      "scene": "alerts",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-alerts.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 20861
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-alerts.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 19955
+        }
+      }
+    },
+    {
+      "id": "paper",
+      "titleEn": "Paper trading ticket",
+      "titleZh": "模拟交易面板",
+      "anchor": "gallery-scenes",
+      "scene": "paper",
+      "variants": {
+        "en": {
+          "file": "docs/gallery/gallery-paper.en.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 31147
+        },
+        "zh": {
+          "file": "docs/gallery/gallery-paper.zh.png",
+          "width": 480,
+          "height": 300,
+          "bytes": 30295
+        }
+      }
+    }
+  ]
+}

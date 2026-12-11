@@ -1,0 +1,321 @@
+<h1 align="center">Lumen</h1>
+
+<p align="center"><strong>Put candles, indicators and wallet trades on the same timeline, in your browser.</strong></p>
+
+<div align="center">
+
+[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.6.2-rc.52](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
+
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+</div>
+
+<p align="center"><img src="docs/demo/hero.en.gif" width="800" alt="Pan across ETH/USDC candles, switch price styles, draw a trend line and open a four-pane layout"></p>
+
+<p align="center"><a href="#quick-start"><strong>Quick start</strong></a> · <a href="#docs"><strong>Docs</strong></a> · <a href="#gallery"><strong>Gallery</strong></a></p>
+
+Recorded ETH/USDC bars and synthetic wallet fills in the local demo. [Desktop video](docs/demo/hero.en.mp4) · [Mobile video](docs/demo/mobile.en.mp4)
+
+## Why Lumen
+
+- **Bring your own history.** Pass OHLCV bars to a chart, then append new bars or replace the latest one as trades arrive. The renderer runs in the browser.
+- **Read trades in context.** Click a wallet marker to inspect individual fills. Open a wallet-flow pane alongside volume, RSI or a moving average.
+- **Test an idea on the same data.** Draw levels, replay bars, run a local backtest or place a paper order. Share a chart state with a tool through typed JSON commands.
+
+<a id="gallery"></a>
+
+## Chart gallery
+
+Six ways to read price, followed by three overlays on the same recorded market. [Full catalog of styles, indicators and tools](docs/chart-types.md)
+
+<table>
+<tr>
+<td><a href="docs/chart-types.md#style-candles"><img src="docs/gallery/gallery-style-candles.en.png" width="240" alt=""><br>Candles</a></td>
+<td><a href="docs/chart-types.md#style-hollow"><img src="docs/gallery/gallery-style-hollow.en.png" width="240" alt=""><br>Hollow candles</a></td>
+<td><a href="docs/chart-types.md#style-bars"><img src="docs/gallery/gallery-style-bars.en.png" width="240" alt=""><br>Bars</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#style-line"><img src="docs/gallery/gallery-style-line.en.png" width="240" alt=""><br>Line</a></td>
+<td><a href="docs/chart-types.md#style-area"><img src="docs/gallery/gallery-style-area.en.png" width="240" alt=""><br>Area</a></td>
+<td><a href="docs/chart-types.md#style-heikin-ashi"><img src="docs/gallery/gallery-style-heikin-ashi.en.png" width="240" alt=""><br>Heikin Ashi</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#indicator-sma"><img src="docs/gallery/gallery-indicator-sma.en.png" width="240" alt=""><br>SMA</a></td>
+<td><a href="docs/chart-types.md#indicator-ema"><img src="docs/gallery/gallery-indicator-ema.en.png" width="240" alt=""><br>EMA</a></td>
+<td><a href="docs/chart-types.md#indicator-boll"><img src="docs/gallery/gallery-indicator-boll.en.png" width="240" alt=""><br>BOLL</a></td>
+</tr>
+</table>
+
+<details>
+<summary>20 more scenes · RSI, MACD, layouts, drawing tools, Pine and paper trading</summary>
+
+Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. The forex and stock tiles show provider settings with offline fixtures.
+
+<table>
+<tr>
+<td><a href="docs/chart-types.md#indicator-rsi"><img src="docs/gallery/gallery-indicator-rsi.en.png" width="240" alt=""><br>RSI</a></td>
+<td><a href="docs/chart-types.md#indicator-macd"><img src="docs/gallery/gallery-indicator-macd.en.png" width="240" alt=""><br>MACD</a></td>
+<td><a href="docs/chart-types.md#indicator-vol"><img src="docs/gallery/gallery-indicator-vol.en.png" width="240" alt=""><br>VOL</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#layouts"><img src="docs/gallery/gallery-layout-4.en.png" width="240" alt=""><br>Four-pane workspace</a></td>
+<td><a href="docs/chart-types.md#layouts"><img src="docs/gallery/gallery-layout-3-left.en.png" width="240" alt=""><br>One plus two panes</a></td>
+<td><a href="docs/chart-types.md#themes"><img src="docs/gallery/gallery-theme-light.en.png" width="240" alt=""><br>light mode</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#themes"><img src="docs/gallery/gallery-theme-dark.en.png" width="240" alt=""><br>dark mode</a></td>
+<td><a href="docs/chart-types.md#drawings"><img src="docs/gallery/gallery-drawing-trend.en.png" width="240" alt=""><br>Trend line</a></td>
+<td><a href="docs/chart-types.md#drawings"><img src="docs/gallery/gallery-drawing-fibonacci.en.png" width="240" alt=""><br>Fibonacci retracement</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#drawings"><img src="docs/gallery/gallery-drawing-rectangle.en.png" width="240" alt=""><br>Rectangle</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-perpetual.en.png" width="240" alt=""><br>BTC perpetual (archived snapshot)</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-pine.en.png" width="240" alt=""><br>Pine moving-average script</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-wallet.en.png" width="240" alt=""><br>Wallet markers (synthetic trades)</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-crypto.en.png" width="240" alt=""><br>Crypto workspace (recorded bars)</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-dex.en.png" width="240" alt=""><br>DEX pool (archived snapshot)</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#providers"><img src="docs/gallery/gallery-providers-forex.en.png" width="240" alt=""><br>forex provider settings</a></td>
+<td><a href="docs/chart-types.md#providers"><img src="docs/gallery/gallery-providers-stock.en.png" width="240" alt=""><br>stock provider settings</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-mobile.en.png" width="240" alt=""><br>Mobile chart</a></td>
+</tr>
+<tr>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-alerts.en.png" width="240" alt=""><br>Local alerts</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-paper.en.png" width="240" alt=""><br>Paper trading ticket</a></td>
+</tr>
+</table>
+
+</details>
+
+<a id="quick-start"></a>
+
+## 30-second quick start
+
+**Open the workspace.** From a built checkout, run `npm start` and open [the standalone chart](http://127.0.0.1:4173/dist/index.html) or [the recorded demo](http://127.0.0.1:4173/examples/demo/). On a fresh clone, follow [Build & run](#build) first.
+
+**Embed two candles.** Save this HTML beside `package.json` and open it through the same preview. The import map resolves the public `lumen-ohlcv/chart` entry in a plain browser. A bundler that resolves the installed package can use the same import without the map. The bars are synthetic and times are UTC milliseconds.
+
+```html
+<div id="chart"></div>
+<script type="importmap">
+  {"imports":{"lumen-ohlcv/chart":"./lib/lumen.mjs"}}
+</script>
+<script type="module">
+  import { Chart } from 'lumen-ohlcv/chart';
+
+  const chart = new Chart(document.querySelector('#chart'), {
+    height: 360, intervalMs: 60_000, initialPanes: []
+  });
+  chart.setData([
+    {time: 1704067200000, open: 100, high: 104, low: 99,  close: 103, volume: 25},
+    {time: 1704067260000, open: 103, high: 105, low: 101, close: 102, volume: 19}
+  ], 'Sample / USD');
+  await chart.ready;
+</script>
+```
+
+<a id="build"></a>
+
+## Build & run
+
+Install Node.js 22 (22.4 or newer), npm, Python 3 and stable Rust with Cargo and rustup. The build compiles the Rust engine and writes the standalone page, modules and workers to the ignored `dist/` directory.
+
+```sh
+git clone https://github.com/levyflux/lumen.git
+cd lumen
+rustup target add wasm32-unknown-unknown
+npm ci && npm run build && npm test && npm start
+```
+
+### Build prompt for Cursor, Codex or Claude Code
+
+> Clone https://github.com/levyflux/lumen locally. Check Node, Python, Cargo and the Rust target. If wasm32-unknown-unknown is missing, install it with rustup. Run the locked install, build and tests above. Start the preview and give me the workspace URL and test result. Embed a chart in my page using the existing `lumen-ohlcv/chart` entry and my OHLCV data. Use the current dependencies and keep `dist/` out of commits. If a step fails, report the command and its error.
+
+## AI tool integration & controlling charts with AI
+
+The chart accepts JSON commands and returns `{ok:true,data}` or `{ok:false,error:{code,message,path}}`. No model account is required. Choose the entry point that owns the chart.
+
+| Caller | How it reaches the chart |
+|---|---|
+| Page JavaScript | Call `chart.exec(command)` on a direct mount, a `Chart` or a connected `<lumen-chart>`. The legacy iframe SDK exposes a separate data API. |
+| Another window | Opt in at mount with `agentBridge: {id: 'agent-chart', origin: [location.origin], readOnly: true}`. Send the chart window a message with `type: 'lumen:agent'`, `chart: 'agent-chart'`, a request `id` and a `command`. Set the exact target origin. Match the reply by source, origin, chart and request ID. |
+| Local CLI | Start `npm run example:agent` and leave [the example page](http://127.0.0.1:4180/) open. A loopback HTTP/SSE relay forwards CLI commands to that page. |
+| Playwright | On the [agent example](http://127.0.0.1:4173/examples/agent/), wait for `window.demoReady`, then use `page.evaluate(() => window.chart.exec({cmd:'getState'}))`. The example exposes that instance explicitly. [Browser fixture](tools/agent-browser.mjs) |
+
+<details>
+<summary>Read the example chart through postMessage</summary>
+
+Run this same-origin request in the example page console. That page enables its bridge when mounting the chart.
+
+```js
+const id = crypto.randomUUID();
+function receive(event) {
+  const reply = event.data;
+  if (event.origin !== location.origin || event.source !== window ||
+      reply?.type !== 'lumen:agent:result' || reply.chart !== 'agent-chart' || reply.id !== id) return;
+  window.removeEventListener('message', receive);
+  console.log(reply.result);
+}
+window.addEventListener('message', receive);
+window.postMessage({type:'lumen:agent', chart:'agent-chart', id, command:{cmd:'getState'}}, location.origin);
+```
+
+</details>
+
+For inspection only, start the relay with `LUMEN_AGENT_READ_ONLY=1 npm run example:agent`. From a second terminal:
+
+```sh
+node examples/agent/cli.mjs '{"cmd":"listCommands"}'
+node examples/agent/cli.mjs '{"cmd":"getState"}'
+```
+
+### Three recipes on the recorded chart
+
+Open the agent example in its normal writable mode. Run this helper once in the page console, then paste any recipe below. Use the embed above to supply your own candles through `setData`.
+
+```js
+await window.demoReady;
+async function run(command) {
+  const result = await window.chart.exec(command);
+  if (!result.ok) throw Error([result.error.code, result.error.path, result.error.message].join(' '));
+  return result.data;
+}
+```
+
+**1. Add an EMA, inspect it, then remove that instance.**
+
+```js
+const ema = await run({cmd:'addIndicator', id:'EMA', params:{period:20}});
+console.table((await run({cmd:'getState'})).indicators);
+await run({cmd:'removeIndicator', key:ema.key});
+```
+
+**2. Mark the last price and set a local alert 1% above it.**
+
+```js
+const state = await run({cmd:'getState'});
+if (state.lastPrice === null || state.range.to === null) throw Error('No bars');
+await run({cmd:'drawLine', kind:'horizontal', points:[[state.range.to, state.lastPrice]]});
+await run({cmd:'setAlert', price:state.lastPrice * 1.01, condition:'up'});
+```
+
+**3. Capture the chart canvas and inspect a simulated EMA crossover.**
+
+```js
+const png = await run({cmd:'screenshot', type:'image/png'});
+const result = await run({cmd:'backtest', strategy:'EMA_CROSS', params:{fast:3, slow:8}});
+const link = document.createElement('a');
+link.href = png;
+link.download = 'chart.png';
+link.click();
+console.table(result.stats);
+```
+
+<details>
+<summary>Command reference · parameters and results for all 46 commands</summary>
+
+A `?` marks optional fields. Times are UTC milliseconds. Results below describe the successful `data` payload. Layout commands need a layout host. The typed timeframe intervals are 1m, 5m, 15m, 1h, 4h and 1d. The runtime schema also accepts 1s. Availability depends on the feed or host.
+
+| Command | Parameters | Result |
+|---|---|---|
+| `listCommands` | — | JSON Schema map, including read-only flags |
+| `getState` | — | Symbol, interval, last price, range, indicators, drawings and alerts |
+| `setTimeframe` | `interval` | State after a supported feed or host timeframe change |
+| `setRange` | `bars, end? / from, to` | Visible range |
+| `scrollToTime` | `time` | Visible range nearest the timestamp |
+| `addIndicator` | `id, params?` | {key} |
+| `updateIndicator` | `key, params` | Indicator instances |
+| `removeIndicator` | `key` | {removed} |
+| `drawLine` | `kind, points, color?, style?` | {index, row} · horizontal: one anchor; trendline, ray, rectangle: two |
+| `removeDrawing` | `index` | {removed} |
+| `placePosition` | `side, time, endTime, entry, tp, sl, account?, risk?` | {index, row} for the risk/reward drawing |
+| `setAlert` | `price, condition?` | Price alert |
+| `removeAlert` | `id` | {removed} |
+| `alerts.create` | `price, options, condition?` | Advanced price alert |
+| `alerts.configure` | `id, options` | Alert options |
+| `alerts.export` | `includeSecrets?` | JSON string; secrets omitted by default |
+| `alerts.import` | `json, mode?` | Price alerts |
+| `setAppearance` | `appearance` | Accepted appearance patch |
+| `setTheme` | `theme` | {theme} |
+| `screenshot` | `type?, quality?` | Canvas image data URL |
+| `replayStart` | `time` | Replay state |
+| `replayStep` | — | Replay state after one bar |
+| `replayPlay` | `speed?` | Replay state |
+| `replayPause` | — | Paused replay state |
+| `replayStop` | — | Replay state after stopping |
+| `backtest` | `strategy?, params?, fees?, slippage?, initialCapital?, size?, periodsPerYear?` | Trades, equity, statistics and assumptions |
+| `sweep` | `grid + backtest options` | Grid cells and statistics |
+| `script.analyze` | `source` | Analysis and diagnostics |
+| `script.add` | `source, inputs?` | {key} |
+| `script.list` | — | Saved scripts and status |
+| `script.remove` | `key` | {removed} |
+| `script.backtest` | `key` | Backtest result for a saved strategy |
+| `script.alerts.list` | — | Script alert settings and status |
+| `script.alerts.set` | `key, condition, enabled, mode?` | Updated condition settings |
+| `paper.state` | — | Simulated account state |
+| `paper.place` | `order` | Simulated order |
+| `paper.modify` | `id, price` | Modified simulated order |
+| `paper.cancel` | `id` | Canceled simulated order |
+| `paper.close` | `quantity?` | Simulated closing trade, or null when already flat |
+| `paper.undo` | — | Account state after undo |
+| `paper.reset` | `initialBalance?` | Reset account state |
+| `watchlist.export` | `format?` | Watchlist text (JSON, CSV or TXT) |
+| `watchlist.import` | `source, format?, mode?` | Entries, duplicates and unknown symbols |
+| `layout.export` | — | Layout JSON string |
+| `layout.import` | `source, mode?` | Imported layout state |
+| `layout.set` | `preset` | Updated layout state |
+
+[AgentCommand / AgentResult](types/lumen.d.ts) · [JSON Schema & dispatcher](src/agent-commands.mjs)
+
+</details>
+
+Bridge origins must match the sender exactly (HTTP or HTTPS). Read-only mode applies to local exec as well as bridged commands. Check `x-lumen-readOnly` in each schema. Read access includes chart data and snapshots; leave `includeSecrets` off for alert exports. The relay trusts local processes. Commands are validated data; scripts use the bounded Lumen Script parser and paper orders stay in the simulator. [Bridge protocol and limits](docs/agents.md) · [Working relay and CLI](examples/agent/README.md)
+
+### System prompt for a chart agent
+
+> Operate the designated Lumen chart through its JSON command interface. Call listCommands to discover schemas and read-only flags, then getState to identify the symbol, time range and indicator keys. Use only commands returned by this chart. In read-only sessions use read-only commands exclusively. Apply requested changes one at a time, check ok after every call, and re-read state before describing the result. Report validation errors with their paths. Keep credentials private and describe backtests and paper fills as simulations.
+
+## Performance comparison
+
+Apple M4 Max, headless Chromium with software rendering. The rc.48 desktop benchmark displayed 160 bars with volume and two moving averages. Each cell is the median of three runs in one session.
+
+| Desktop measurement | Lumen rc.48 default | Lightweight Charts 5.3.0 | TradingView |
+|---|---:|---:|---|
+| Cold first paint, 10k / 100k / 1M bars (ms) | 11 / 12 / 16 | 59 / 238 / 2,528 | Not benchmarked |
+| JS heap growth, 1M bars (MB) | 384 | 1,218 | Not benchmarked |
+| Gzip bytes received by first mount | 39,971 (first chart) | 62,467 (whole library) | Not benchmarked |
+| Pan/zoom step p95, 10k / 100k / 1M (ms) | 1.88 / 1.27 / 1.33 | 0.99 / 2.01 / 10.89 | Not benchmarked |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/perf/perf-comparison.dark.svg">
+  <img src="docs/perf/perf-comparison.light.svg" alt="First paint, heap growth, gzip bytes and pan/zoom p95 from the desktop comparison above">
+</picture>
+
+Lightweight Charts had lower pan/zoom p95 at 10k; Lumen had lower p95 at 100k and 1M. CPU frequency affects tails across sessions. The header badge measures the **current rc.52 build graph** (39,635 B gzip). [Method and extras-off results](docs/performance.md#rc48-desktop-comparison)
+
+<a id="docs"></a>
+
+## Documentation
+
+| To… | Start here |
+| --- | --- |
+| Embed candles from your own bars or datafeed | [First chart](docs/getting-started.md) · [Datafeed contract](docs/datafeed.md) |
+| Add indicators, drawings and canvas overlays | [Indicator catalog](docs/indicators.md) · [Drawings](docs/drawings.md) · [Plugins](docs/plugins.md) |
+| Inspect wallet events and net flow | [Wallet flow and sample provenance](docs/wallet-flow.md) |
+| Build a synchronized multi-pane workspace | [Layouts](docs/layouts.md) · [Workspace settings](docs/settings.md) |
+| Replay bars, backtest or paper trade | [Replay](docs/replay.md) · [Backtesting](docs/backtest.md) · [Paper trading](docs/paper-trading.md) |
+| Import scripts, files or provider feeds | [Pine compatibility](docs/pine-compat.md) · [Market providers](docs/market-providers.md) |
+
+## Limits and language
+
+The Pine-compatible subset passes 51 of 56 original fixtures. Two run with approximations and three are unsupported. Alerts require an open page and incoming data. Paper trades do not place broker orders. Live market coverage depends on the host feed and provider permissions. [Pine scope](docs/pine-compat.md) · [Alert delivery](docs/alerts.md)
+
+Chart settings let you switch between English and Chinese without reloading. Symbols, user annotations and provider diagnostics retain their original text. [Workspace language](docs/i18n.md)
+
+[Example directory and network requirements](docs/getting-started.md#example-directory) · [API](docs/api.md) · [Mobile controls](docs/mobile.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+
+[ci-badge]: https://github.com/levyflux/lumen/actions/workflows/check.yml/badge.svg
+[ci-run]: https://github.com/levyflux/lumen/actions/workflows/check.yml

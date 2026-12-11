@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 792" role="img" aria-labelledby="title description">
+<title id="title">Desktop OHLCV benchmark, Lumen rc.48 and Lightweight Charts 5.3.0</title>
+<desc id="description">Four linear bar charts. Each group is ordered Lightweight Charts, Lumen default, Lumen extras off. Lower is better. Exact values are available in rc48-summary.json.</desc>
+<rect width="960" height="792" fill="#101923"/><g font-family="system-ui, sans-serif" fill="#edf4fb">
+<text x="32" y="43" font-size="30" font-weight="650" fill="#edf4fb" >Desktop chart performance</text>
+<text x="32" y="73" font-size="16" font-weight="400" fill="#b4c4d3" >Recorded rc.48 benchmark   /   Candles, volume and two moving averages   /   Lower is better</text>
+<rect x="32" y="99" width="14" height="14" rx="2" fill="#afbbca"/>
+<text x="55" y="112" font-size="14" font-weight="400" fill="#edf4fb" >Lightweight Charts 5.3.0</text>
+<rect x="334" y="99" width="14" height="14" rx="2" fill="#54d4ac"/>
+<text x="357" y="112" font-size="14" font-weight="400" fill="#edf4fb" >Lumen rc.48 default</text>
+<rect x="636" y="99" width="14" height="14" rx="2" fill="#e5a764"/>
+<text x="659" y="112" font-size="14" font-weight="400" fill="#edf4fb" >Lumen rc.48 extras off</text>
+<text x="32" y="163" font-size="20" font-weight="650" fill="#edf4fb" >Cold first draw · ms</text>
+<text x="32" y="187" font-size="13" font-weight="400" fill="#b4c4d3" >Cold mount to chart paint</text>
+<text x="32" y="230" font-size="13" font-weight="550" fill="#b4c4d3" >10k</text>
+<rect x="81" y="208" width="6.369" height="9" fill="#afbbca"/>
+<text x="93.36866446956172" y="217" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="10000" data-metric="coldPaintMs">59</text>
+<rect x="81" y="224" width="1.203" height="9" fill="#54d4ac"/>
+<text x="88.20327107683363" y="233" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="10000" data-metric="coldPaintMs">11</text>
+<rect x="81" y="240" width="1.760" height="9" fill="#e5a764"/>
+<text x="88.75991945113938" y="249" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="10000" data-metric="coldPaintMs">16</text>
+<text x="32" y="295" font-size="13" font-weight="550" fill="#b4c4d3" >100k</text>
+<rect x="81" y="273" width="25.809" height="9" fill="#afbbca"/>
+<text x="112.80853849884197" y="282" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="100000" data-metric="coldPaintMs">238</text>
+<rect x="81" y="289" width="1.340" height="9" fill="#54d4ac"/>
+<text x="88.34040061016621" y="298" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="100000" data-metric="coldPaintMs">12</text>
+<rect x="81" y="305" width="1.285" height="9" fill="#e5a764"/>
+<text x="88.28511518346426" y="314" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="100000" data-metric="coldPaintMs">12</text>
+<text x="32" y="360" font-size="13" font-weight="550" fill="#b4c4d3" >1M</text>
+<rect x="81" y="338" width="274.000" height="9" fill="#afbbca"/>
+<text x="361" y="347" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="1000000" data-metric="coldPaintMs">2528</text>
+<rect x="81" y="354" width="1.707" height="9" fill="#54d4ac"/>
+<text x="88.70680207835944" y="363" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="1000000" data-metric="coldPaintMs">16</text>
+<rect x="81" y="370" width="1.664" height="9" fill="#e5a764"/>
+<text x="88.6639829681704" y="379" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="1000000" data-metric="coldPaintMs">15</text>
+<text x="511" y="163" font-size="20" font-weight="650" fill="#edf4fb" >JavaScript heap delta · MB</text>
+<text x="511" y="187" font-size="13" font-weight="400" fill="#b4c4d3" >1 million bars · decimal MB</text>
+<text x="511" y="230" font-size="13" font-weight="550" fill="#b4c4d3" >1M</text>
+<rect x="560" y="208" width="274.000" height="9" fill="#afbbca"/>
+<text x="840" y="217" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="1000000" data-metric="heapMB">1218</text>
+<rect x="560" y="224" width="86.269" height="9" fill="#54d4ac"/>
+<text x="652.2685973084472" y="233" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="1000000" data-metric="heapMB">384</text>
+<rect x="560" y="240" width="11.116" height="9" fill="#e5a764"/>
+<text x="577.1161828380353" y="249" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="1000000" data-metric="heapMB">49</text>
+<text x="32" y="429" font-size="20" font-weight="650" fill="#edf4fb" >Pan and zoom · p95 ms</text>
+<text x="32" y="453" font-size="13" font-weight="400" fill="#b4c4d3" >10k: Lightweight Charts lower; 100k/1M: Lumen lower</text>
+<text x="32" y="496" font-size="13" font-weight="550" fill="#b4c4d3" >10k</text>
+<rect x="81" y="474" width="25.023" height="9" fill="#afbbca"/>
+<text x="112.02340389647955" y="483" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="10000" data-metric="panZoomP95Ms">0.99</text>
+<rect x="81" y="490" width="47.155" height="9" fill="#54d4ac"/>
+<text x="134.15465818259787" y="499" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="10000" data-metric="panZoomP95Ms">1.88</text>
+<rect x="81" y="506" width="53.316" height="9" fill="#e5a764"/>
+<text x="140.31620030504448" y="515" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="10000" data-metric="panZoomP95Ms">2.12</text>
+<text x="32" y="561" font-size="13" font-weight="550" fill="#b4c4d3" >100k</text>
+<rect x="81" y="539" width="50.676" height="9" fill="#afbbca"/>
+<text x="137.67553896713702" y="548" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="100000" data-metric="panZoomP95Ms">2.01</text>
+<rect x="81" y="555" width="32.065" height="9" fill="#54d4ac"/>
+<text x="119.06516696456407" y="564" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="100000" data-metric="panZoomP95Ms">1.27</text>
+<rect x="81" y="571" width="40.616" height="9" fill="#e5a764"/>
+<text x="127.61587765544573" y="580" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="100000" data-metric="panZoomP95Ms">1.61</text>
+<text x="32" y="626" font-size="13" font-weight="550" fill="#b4c4d3" >1M</text>
+<rect x="81" y="604" width="274.000" height="9" fill="#afbbca"/>
+<text x="361" y="613" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="1000000" data-metric="panZoomP95Ms">10.89</text>
+<rect x="81" y="620" width="33.448" height="9" fill="#54d4ac"/>
+<text x="120.44837045113434" y="629" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="1000000" data-metric="panZoomP95Ms">1.33</text>
+<rect x="81" y="636" width="34.580" height="9" fill="#e5a764"/>
+<text x="121.58008266723843" y="645" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="1000000" data-metric="panZoomP95Ms">1.38</text>
+<text x="511" y="429" font-size="20" font-weight="650" fill="#edf4fb" >First-mount JavaScript · gzip bytes</text>
+<text x="511" y="453" font-size="13" font-weight="400" fill="#b4c4d3" >10k bars · responses received by mount cutoff</text>
+<text x="511" y="496" font-size="13" font-weight="550" fill="#b4c4d3" >10k</text>
+<rect x="560" y="474" width="274.000" height="9" fill="#afbbca"/>
+<text x="840" y="483" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lwc" data-count="10000" data-metric="firstMountGzipBytes">62467</text>
+<rect x="560" y="490" width="175.325" height="9" fill="#54d4ac"/>
+<text x="741.3254358301183" y="499" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-def@rc48" data-count="10000" data-metric="firstMountGzipBytes">39971</text>
+<rect x="560" y="506" width="175.325" height="9" fill="#e5a764"/>
+<text x="741.3254358301183" y="515" font-size="12" font-weight="500" fill="#edf4fb" data-engine="lumen-min@rc48" data-count="10000" data-metric="firstMountGzipBytes">39971</text>
+<path d="M32 662H928" stroke="#4a5969"/>
+<text x="32" y="689" font-size="15" font-weight="400" fill="#edf4fb" >Lumen: modules needed for the first chart mount. Lightweight Charts: the full library in one response.</text>
+<text x="32" y="716" font-size="14" font-weight="400" fill="#b4c4d3" >Apple M4 Max, headless Chromium, software rendering · 2026-12-10 UTC · median of 3 runs per cell</text>
+<text x="32" y="742" font-size="14" font-weight="400" fill="#b4c4d3" >Source: lumen-bench-lwc/results/raw-rc48.jsonl · TradingView not benchmarked.</text>
+<text x="32" y="767" font-size="14" font-weight="400" fill="#b4c4d3" >Pan/zoom includes API and draw. CPU frequency and scheduling affect p95 across browser sessions.</text>
+</g></svg>

@@ -1,0 +1,7 @@
+// Passive public-bar snapshots only; no transport or tick generation. Historical
+// reruns remain deterministic unless the host explicitly supplies committed ticks.
+export function realtimeBindings(saved,fail,charge){
+ const records=new Map();let cells=0;
+ if(saved!==undefined){if(!saved||saved.version!==1||!Array.isArray(saved.records)||saved.records.length>5000)fail('REALTIME_STATE','Invalid intrabar state');for(const r of saved.records){if(!r||!Number.isFinite(r.time)||!r.values||Array.isArray(r.values)||typeof r.values!=='object')fail('REALTIME_STATE','Invalid intrabar record');const values=Object.create(null);for(const [key,v]of Object.entries(r.values)){if(!/^root(?:\/\d+)*:[A-Za-z_][A-Za-z0-9_]*$/.test(key)||['__proto__','constructor','prototype'].includes(key))fail('REALTIME_STATE','Invalid intrabar binding');values[key]=v;if(++cells>200000)fail('LIMIT_REALTIME','Intrabar snapshot budget exceeded');}records.set(r.time,{time:r.time,values});}}
+ return {read:(time,key)=>records.get(time)?.values[key],has:(time,key)=>Object.hasOwn(records.get(time)?.values||{},key),put(time,values){const old=records.get(time);cells-=old?Object.keys(old.values).length:0;cells+=Object.keys(values).length;if(cells>200000)fail('LIMIT_REALTIME','Intrabar snapshot budget exceeded');records.set(time,{time,values});},snapshot(times){const valid=new Set(times);return {version:1,records:[...records.values()].filter(r=>valid.has(r.time)).sort((a,b)=>a.time-b.time).map(r=>({time:r.time,values:{...r.values}}))};}};
+}

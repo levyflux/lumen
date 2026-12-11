@@ -1,0 +1,454 @@
+[
+  {
+    "file": "01-ma-cross.pine",
+    "outcome": "pass",
+    "reports": [
+      [
+        2,
+        "info",
+        "shorttitle"
+      ],
+      [
+        3,
+        "info",
+        "group"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "02-rsi-bands.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "03-macd.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "04-bollinger.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "05-atr-trail.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "06-vwap-std.pine",
+    "outcome": "partial",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "07-donchian.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "08-pivot-confirmation.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "09-mtf-ema.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "10-strategy.pine",
+    "outcome": "partial",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "11-volume-oscillator.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "12-function-tuples.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "13-switch.pine",
+    "outcome": "pass",
+    "reports": [
+      [
+        4,
+        "info",
+        "switch"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "14-varip-counter.pine",
+    "outcome": "pass",
+    "reports": [
+      [
+        3,
+        "info",
+        "varip"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "15-shapes-alert.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "16-shading.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "17-legacy-v4.pine",
+    "outcome": "pass",
+    "reports": [
+      [
+        2,
+        "info",
+        "study"
+      ],
+      [
+        4,
+        "info",
+        "Legacy"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "18-isolated-objects.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "19-library-udt.pine",
+    "outcome": "fail",
+    "reports": [
+      [
+        2,
+        "error",
+        "Invalid local library identifier"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "20-large-valid.pine",
+    "outcome": "pass",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source"
+  },
+  {
+    "file": "21-arrays-reference.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "22-arrays-sort.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "23-for-in.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "24-pivot-labels.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "25-zigzag-lines.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "26-supply-boxes.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "27-session-lines.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "28-table.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "29-object-fifo.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "30-var-objects.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "31-switch-bool.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "32-varip.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "33-string-array.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "34-color-math.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "35-rolling-stats.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "36-keltner-bbw.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "37-array-objects.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "38-generic-array.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "39-isolated-matrix.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "40-needed-map.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "41-udt-reference.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "42-nested-udt-array.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "43-user-methods.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "44-map-order-zones.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "45-matrix-stats.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "46-local-library.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "47-local-import.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass",
+    "libraries": [
+      {
+        "namespace": "tester",
+        "name": "LocalStats",
+        "version": 1,
+        "file": "46-local-library.pine"
+      }
+    ]
+  },
+  {
+    "file": "48-object-overlap.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "49-pivot-udt-zones.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "50-matrix-map-copy.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "51-library-toolkit-v1.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "52-library-pinned-v1.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass",
+    "libraries": [
+      {
+        "namespace": "local",
+        "name": "Toolkit",
+        "version": 1,
+        "file": "51-library-toolkit-v1.pine"
+      },
+      {
+        "namespace": "local",
+        "name": "Toolkit",
+        "version": 2,
+        "file": "53-library-toolkit-v2.pine"
+      }
+    ]
+  },
+  {
+    "file": "53-library-toolkit-v2.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass"
+  },
+  {
+    "file": "54-library-pinned-v2.pine",
+    "reports": [],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "pass",
+    "libraries": [
+      {
+        "namespace": "local",
+        "name": "Toolkit",
+        "version": 1,
+        "file": "51-library-toolkit-v1.pine"
+      },
+      {
+        "namespace": "local",
+        "name": "Toolkit",
+        "version": 2,
+        "file": "53-library-toolkit-v2.pine"
+      }
+    ]
+  },
+  {
+    "file": "55-library-missing-version.pine",
+    "reports": [
+      [
+        3,
+        "error",
+        "available versions: 1, 2"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "fail",
+    "libraries": [
+      {
+        "namespace": "local",
+        "name": "Toolkit",
+        "version": 1,
+        "file": "51-library-toolkit-v1.pine"
+      },
+      {
+        "namespace": "local",
+        "name": "Toolkit",
+        "version": 2,
+        "file": "53-library-toolkit-v2.pine"
+      }
+    ]
+  },
+  {
+    "file": "56-library-cycle.pine",
+    "reports": [
+      [
+        3,
+        "error",
+        "Local library cycle"
+      ]
+    ],
+    "author": "Original Lumen test fixture; no third-party source",
+    "outcome": "fail",
+    "libraries": [
+      {
+        "namespace": "local",
+        "name": "CycleA",
+        "version": 1,
+        "source": "//@version=6\nlibrary(\"CycleA\")\nimport local/CycleB/1 as b\nexport a(float x)=>b.b(x)"
+      },
+      {
+        "namespace": "local",
+        "name": "CycleB",
+        "version": 1,
+        "source": "//@version=6\nlibrary(\"CycleB\")\nimport local/CycleA/1 as a\nexport b(float x)=>a.a(x)"
+      }
+    ]
+  }
+]

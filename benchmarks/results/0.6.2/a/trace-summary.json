@@ -1,0 +1,1102 @@
+{
+  "environment": {
+    "time": "2026-12-03T04:01:42.269Z",
+    "platform": "darwin",
+    "kernel": "27.2.0",
+    "cpu": "Apple M4 Max",
+    "ramBytes": 38654705664,
+    "node": "22.23.2",
+    "chrome": "158.0.8127.89",
+    "browserPid": 29555,
+    "macOS": "27.2.1"
+  },
+  "protocol": {
+    "dataset": {
+      "seed": "0x4d724971",
+      "startUnixMs": 1760000040000,
+      "intervalMs": 60000,
+      "counts": [
+        10000,
+        100000
+      ]
+    },
+    "surface": {
+      "width": 1000,
+      "height": 480,
+      "plotWidth": 928,
+      "initialCandles": 116
+    },
+    "interaction": {
+      "dragCssPx": 132,
+      "dragSteps": 12,
+      "wheelInDeltaY": -100,
+      "wheelOutDeltaY": 100,
+      "wheelEventsPerDirection": 4
+    },
+    "feed": {
+      "sourceRateHz": 30,
+      "plannedEvents": 36,
+      "appendEvery": 3
+    }
+  },
+  "traceCategories": [
+    "toplevel",
+    "devtools.timeline",
+    "disabled-by-default-devtools.timeline",
+    "disabled-by-default-devtools.timeline.frame",
+    "cc"
+  ],
+  "groups": [
+    {
+      "count": 10000,
+      "engine": "lumen",
+      "valid": 3,
+      "total": 3,
+      "rss": {
+        "activeMountMiB": {
+          "n": 3,
+          "min": 144.671875,
+          "median": 144.796875,
+          "p95": 144.828125,
+          "max": 144.828125
+        },
+        "activeIncreaseMiB": {
+          "n": 3,
+          "min": 38.359375,
+          "median": 38.4375,
+          "p95": 38.671875,
+          "max": 38.671875
+        },
+        "allRendererMountMiB": {
+          "n": 3,
+          "min": 316.40625,
+          "median": 316.484375,
+          "p95": 316.703125,
+          "max": 316.703125
+        },
+        "allRendererIncreaseMiB": {
+          "n": 3,
+          "min": 38.40625,
+          "median": 38.5,
+          "p95": 38.734375,
+          "max": 38.734375
+        },
+        "activePostTraceMiB": {
+          "n": 3,
+          "min": 186.390625,
+          "median": 186.921875,
+          "p95": 186.984375,
+          "max": 186.984375
+        }
+      },
+      "interaction": {
+        "frameTasks": 102,
+        "committedFrameTasks": 63,
+        "compositorDrawMarkers": 63,
+        "compositorDrawCpuCoverage": 63,
+        "mainFrameTaskCpuMs": {
+          "n": 102,
+          "min": 0.084,
+          "median": 0.693,
+          "p95": 2.245,
+          "max": 2.745
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 63,
+          "min": 0.57,
+          "median": 1.168,
+          "p95": 2.264,
+          "max": 2.745
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 99,
+          "min": 0.167,
+          "median": 1.064,
+          "p95": 2.509,
+          "max": 2.957
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 60,
+          "min": 0.854,
+          "median": 1.68,
+          "p95": 3.728,
+          "max": 4.519
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 60,
+          "min": 14.977,
+          "median": 17.333,
+          "p95": 35.19,
+          "max": 66.562
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 60,
+          "min": 0.854,
+          "median": 1.68,
+          "p95": 3.728,
+          "max": 4.519
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 63,
+          "min": 0.036,
+          "median": 0.082,
+          "p95": 0.151,
+          "max": 0.191
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 1.1315,
+          "median": 2.0890000000000004,
+          "p95": 2.2565,
+          "max": 2.2565
+        },
+        "belowStrict16_7Ms": 60
+      },
+      "feed": {
+        "frameTasks": 225,
+        "committedFrameTasks": 108,
+        "compositorDrawMarkers": 108,
+        "compositorDrawCpuCoverage": 108,
+        "mainFrameTaskCpuMs": {
+          "n": 225,
+          "min": 0.059,
+          "median": 0.701,
+          "p95": 3.378,
+          "max": 4.111
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 108,
+          "min": 0.644,
+          "median": 3.0275,
+          "p95": 3.535,
+          "max": 4.111
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 222,
+          "min": 0.077,
+          "median": 0.9924999999999999,
+          "p95": 3.88,
+          "max": 6.454
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 105,
+          "min": 0.764,
+          "median": 4.069,
+          "p95": 6.574,
+          "max": 7.405
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 105,
+          "min": 15.732,
+          "median": 33.348,
+          "p95": 35.406,
+          "max": 49.476
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 105,
+          "min": 0.764,
+          "median": 4.069,
+          "p95": 6.574,
+          "max": 7.405
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 108,
+          "min": 0.037,
+          "median": 0.1515,
+          "p95": 0.206,
+          "max": 0.421
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 3.912,
+          "median": 4.108,
+          "p95": 4.372,
+          "max": 4.372
+        },
+        "belowStrict16_7Ms": 105
+      }
+    },
+    {
+      "count": 10000,
+      "engine": "direct",
+      "valid": 3,
+      "total": 3,
+      "rss": {
+        "activeMountMiB": {
+          "n": 3,
+          "min": 139.4375,
+          "median": 139.75,
+          "p95": 139.859375,
+          "max": 139.859375
+        },
+        "activeIncreaseMiB": {
+          "n": 3,
+          "min": 33.265625,
+          "median": 33.28125,
+          "p95": 33.453125,
+          "max": 33.453125
+        },
+        "allRendererMountMiB": {
+          "n": 3,
+          "min": 311.359375,
+          "median": 311.75,
+          "p95": 311.953125,
+          "max": 311.953125
+        },
+        "allRendererIncreaseMiB": {
+          "n": 3,
+          "min": 33.3125,
+          "median": 33.328125,
+          "p95": 33.5,
+          "max": 33.5
+        },
+        "activePostTraceMiB": {
+          "n": 3,
+          "min": 177.3125,
+          "median": 177.453125,
+          "p95": 177.46875,
+          "max": 177.46875
+        }
+      },
+      "interaction": {
+        "frameTasks": 102,
+        "committedFrameTasks": 63,
+        "compositorDrawMarkers": 63,
+        "compositorDrawCpuCoverage": 63,
+        "mainFrameTaskCpuMs": {
+          "n": 102,
+          "min": 0.089,
+          "median": 0.6295,
+          "p95": 2.421,
+          "max": 3.207
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 63,
+          "min": 0.457,
+          "median": 0.924,
+          "p95": 2.847,
+          "max": 3.207
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 99,
+          "min": 0.143,
+          "median": 0.926,
+          "p95": 3.428,
+          "max": 3.953
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 60,
+          "min": 0.671,
+          "median": 1.248,
+          "p95": 4.544,
+          "max": 6.101
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 60,
+          "min": 15.255,
+          "median": 17.171,
+          "p95": 35.056,
+          "max": 66.759
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 60,
+          "min": 0.671,
+          "median": 1.248,
+          "p95": 4.544,
+          "max": 6.101
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 63,
+          "min": 0.026,
+          "median": 0.076,
+          "p95": 0.153,
+          "max": 0.19
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 0.916,
+          "median": 1.551,
+          "p95": 2.026,
+          "max": 2.026
+        },
+        "belowStrict16_7Ms": 60
+      },
+      "feed": {
+        "frameTasks": 225,
+        "committedFrameTasks": 108,
+        "compositorDrawMarkers": 108,
+        "compositorDrawCpuCoverage": 108,
+        "mainFrameTaskCpuMs": {
+          "n": 225,
+          "min": 0.073,
+          "median": 0.639,
+          "p95": 3.253,
+          "max": 4.194
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 108,
+          "min": 0.585,
+          "median": 1.5474999999999999,
+          "p95": 3.527,
+          "max": 4.194
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 222,
+          "min": 0.097,
+          "median": 0.8089999999999999,
+          "p95": 3.631,
+          "max": 6.229
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 105,
+          "min": 0.804,
+          "median": 2.55,
+          "p95": 5.112,
+          "max": 7.07
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 105,
+          "min": 31.074,
+          "median": 33.322,
+          "p95": 34.741,
+          "max": 35.776
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 105,
+          "min": 0.804,
+          "median": 2.55,
+          "p95": 5.112,
+          "max": 7.07
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 108,
+          "min": 0.027,
+          "median": 0.082,
+          "p95": 0.177,
+          "max": 0.233
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 1.143,
+          "median": 1.99,
+          "p95": 3.924,
+          "max": 3.924
+        },
+        "belowStrict16_7Ms": 105
+      }
+    },
+    {
+      "count": 10000,
+      "engine": "lwc",
+      "valid": 3,
+      "total": 3,
+      "rss": {
+        "activeMountMiB": {
+          "n": 3,
+          "min": 154.84375,
+          "median": 154.953125,
+          "p95": 155.125,
+          "max": 155.125
+        },
+        "activeIncreaseMiB": {
+          "n": 3,
+          "min": 48.421875,
+          "median": 48.53125,
+          "p95": 48.859375,
+          "max": 48.859375
+        },
+        "allRendererMountMiB": {
+          "n": 3,
+          "min": 326.25,
+          "median": 327.25,
+          "p95": 327.328125,
+          "max": 327.328125
+        },
+        "allRendererIncreaseMiB": {
+          "n": 3,
+          "min": 48.5,
+          "median": 48.578125,
+          "p95": 48.921875,
+          "max": 48.921875
+        },
+        "activePostTraceMiB": {
+          "n": 3,
+          "min": 239.625,
+          "median": 239.765625,
+          "p95": 240.484375,
+          "max": 240.484375
+        }
+      },
+      "interaction": {
+        "frameTasks": 102,
+        "committedFrameTasks": 63,
+        "compositorDrawMarkers": 63,
+        "compositorDrawCpuCoverage": 63,
+        "mainFrameTaskCpuMs": {
+          "n": 102,
+          "min": 0.048,
+          "median": 1.571,
+          "p95": 4.48,
+          "max": 6.837
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 63,
+          "min": 0.988,
+          "median": 1.922,
+          "p95": 4.601,
+          "max": 6.837
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 99,
+          "min": 0.096,
+          "median": 1.947,
+          "p95": 4.774,
+          "max": 8.579
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 60,
+          "min": 1.186,
+          "median": 2.269,
+          "p95": 7.174,
+          "max": 9.218
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 60,
+          "min": 14.359,
+          "median": 17.319000000000003,
+          "p95": 38.842,
+          "max": 66.838
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 60,
+          "min": 1.186,
+          "median": 2.269,
+          "p95": 7.174,
+          "max": 9.218
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 63,
+          "min": 0.025,
+          "median": 0.083,
+          "p95": 0.145,
+          "max": 0.167
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 2.0549999999999997,
+          "median": 2.293,
+          "p95": 3.36,
+          "max": 3.36
+        },
+        "belowStrict16_7Ms": 60
+      },
+      "feed": {
+        "frameTasks": 227,
+        "committedFrameTasks": 108,
+        "compositorDrawMarkers": 108,
+        "compositorDrawCpuCoverage": 108,
+        "mainFrameTaskCpuMs": {
+          "n": 227,
+          "min": 0.027,
+          "median": 0.196,
+          "p95": 0.956,
+          "max": 1.179
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 108,
+          "min": 0.418,
+          "median": 0.7084999999999999,
+          "p95": 1.06,
+          "max": 1.179
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 224,
+          "min": 0.041,
+          "median": 1.3980000000000001,
+          "p95": 11.404,
+          "max": 13.383
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 105,
+          "min": 3.945,
+          "median": 7.019,
+          "p95": 12.526,
+          "max": 13.383
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 105,
+          "min": 17.316,
+          "median": 33.337,
+          "p95": 47.212,
+          "max": 50.013
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 105,
+          "min": 3.945,
+          "median": 7.019,
+          "p95": 12.526,
+          "max": 13.383
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 108,
+          "min": 0.021,
+          "median": 0.036,
+          "p95": 0.058,
+          "max": 0.087
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 6.846,
+          "median": 7.075,
+          "p95": 7.243,
+          "max": 7.243
+        },
+        "belowStrict16_7Ms": 105
+      }
+    },
+    {
+      "count": 100000,
+      "engine": "lumen",
+      "valid": 3,
+      "total": 3,
+      "rss": {
+        "activeMountMiB": {
+          "n": 3,
+          "min": 177.234375,
+          "median": 177.296875,
+          "p95": 179.03125,
+          "max": 179.03125
+        },
+        "activeIncreaseMiB": {
+          "n": 3,
+          "min": 50.09375,
+          "median": 50.15625,
+          "p95": 50.46875,
+          "max": 50.46875
+        },
+        "allRendererMountMiB": {
+          "n": 3,
+          "min": 348.984375,
+          "median": 349.171875,
+          "p95": 350.53125,
+          "max": 350.53125
+        },
+        "allRendererIncreaseMiB": {
+          "n": 3,
+          "min": 50.15625,
+          "median": 50.21875,
+          "p95": 50.515625,
+          "max": 50.515625
+        },
+        "activePostTraceMiB": {
+          "n": 3,
+          "min": 243.375,
+          "median": 243.390625,
+          "p95": 246.625,
+          "max": 246.625
+        }
+      },
+      "interaction": {
+        "frameTasks": 102,
+        "committedFrameTasks": 63,
+        "compositorDrawMarkers": 63,
+        "compositorDrawCpuCoverage": 63,
+        "mainFrameTaskCpuMs": {
+          "n": 102,
+          "min": 0.09,
+          "median": 0.6725000000000001,
+          "p95": 2.721,
+          "max": 3.329
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 63,
+          "min": 0.493,
+          "median": 1.157,
+          "p95": 2.781,
+          "max": 3.329
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 99,
+          "min": 0.154,
+          "median": 1.103,
+          "p95": 3.084,
+          "max": 4.049
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 60,
+          "min": 0.781,
+          "median": 1.6375,
+          "p95": 4.427,
+          "max": 5.167
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 60,
+          "min": 14.47,
+          "median": 17.362000000000002,
+          "p95": 34.404,
+          "max": 66.642
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 60,
+          "min": 0.781,
+          "median": 1.6375,
+          "p95": 4.427,
+          "max": 5.167
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 63,
+          "min": 0.044,
+          "median": 0.081,
+          "p95": 0.188,
+          "max": 0.27
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 1.327,
+          "median": 1.5895000000000001,
+          "p95": 2.376,
+          "max": 2.376
+        },
+        "belowStrict16_7Ms": 60
+      },
+      "feed": {
+        "frameTasks": 225,
+        "committedFrameTasks": 108,
+        "compositorDrawMarkers": 108,
+        "compositorDrawCpuCoverage": 108,
+        "mainFrameTaskCpuMs": {
+          "n": 225,
+          "min": 0.084,
+          "median": 0.684,
+          "p95": 3.374,
+          "max": 5.403
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 108,
+          "min": 0.638,
+          "median": 2.464,
+          "p95": 3.575,
+          "max": 5.403
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 222,
+          "min": 0.096,
+          "median": 0.97,
+          "p95": 3.882,
+          "max": 12.56
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 105,
+          "min": 1.098,
+          "median": 3.601,
+          "p95": 6.785,
+          "max": 13.532
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 105,
+          "min": 28.262,
+          "median": 33.379,
+          "p95": 34.862,
+          "max": 36.439
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 105,
+          "min": 1.098,
+          "median": 3.601,
+          "p95": 6.785,
+          "max": 13.532
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 108,
+          "min": 0.04,
+          "median": 0.1275,
+          "p95": 0.199,
+          "max": 2.903
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 2.945,
+          "median": 3.047,
+          "p95": 4.096,
+          "max": 4.096
+        },
+        "belowStrict16_7Ms": 105
+      }
+    },
+    {
+      "count": 100000,
+      "engine": "direct",
+      "valid": 3,
+      "total": 3,
+      "rss": {
+        "activeMountMiB": {
+          "n": 3,
+          "min": 161.765625,
+          "median": 161.953125,
+          "p95": 162.21875,
+          "max": 162.21875
+        },
+        "activeIncreaseMiB": {
+          "n": 3,
+          "min": 34.734375,
+          "median": 34.796875,
+          "p95": 34.828125,
+          "max": 34.828125
+        },
+        "allRendererMountMiB": {
+          "n": 3,
+          "min": 333.71875,
+          "median": 333.875,
+          "p95": 334.4375,
+          "max": 334.4375
+        },
+        "allRendererIncreaseMiB": {
+          "n": 3,
+          "min": 34.78125,
+          "median": 34.84375,
+          "p95": 34.890625,
+          "max": 34.890625
+        },
+        "activePostTraceMiB": {
+          "n": 3,
+          "min": 223.1875,
+          "median": 223.265625,
+          "p95": 223.84375,
+          "max": 223.84375
+        }
+      },
+      "interaction": {
+        "frameTasks": 103,
+        "committedFrameTasks": 64,
+        "compositorDrawMarkers": 64,
+        "compositorDrawCpuCoverage": 64,
+        "mainFrameTaskCpuMs": {
+          "n": 103,
+          "min": 0.099,
+          "median": 0.794,
+          "p95": 2.952,
+          "max": 3.352
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 64,
+          "min": 0.459,
+          "median": 1.7810000000000001,
+          "p95": 3.037,
+          "max": 3.352
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 100,
+          "min": 0.465,
+          "median": 1.2785,
+          "p95": 3.655,
+          "max": 4.49
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 61,
+          "min": 0.758,
+          "median": 2.307,
+          "p95": 4.656,
+          "max": 4.831
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 61,
+          "min": 14.178,
+          "median": 18.119,
+          "p95": 35.617,
+          "max": 66.303
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 61,
+          "min": 0.758,
+          "median": 2.307,
+          "p95": 4.656,
+          "max": 4.831
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 64,
+          "min": 0.032,
+          "median": 0.112,
+          "p95": 0.15,
+          "max": 0.201
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 2.063,
+          "median": 2.307,
+          "p95": 2.4045,
+          "max": 2.4045
+        },
+        "belowStrict16_7Ms": 61
+      },
+      "feed": {
+        "frameTasks": 225,
+        "committedFrameTasks": 108,
+        "compositorDrawMarkers": 108,
+        "compositorDrawCpuCoverage": 108,
+        "mainFrameTaskCpuMs": {
+          "n": 225,
+          "min": 0.091,
+          "median": 0.661,
+          "p95": 3.484,
+          "max": 4.601
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 108,
+          "min": 0.816,
+          "median": 2.8975,
+          "p95": 3.662,
+          "max": 4.601
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 222,
+          "min": 0.125,
+          "median": 1.811,
+          "p95": 3.913,
+          "max": 13.967
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 105,
+          "min": 1.155,
+          "median": 3.845,
+          "p95": 5.709,
+          "max": 15.064
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 105,
+          "min": 31.014,
+          "median": 33.344,
+          "p95": 34.635,
+          "max": 36.661
+        },
+        "mainCadenceCpuExceedsWall": 1,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 105,
+          "min": 1.155,
+          "median": 3.845,
+          "p95": 5.709,
+          "max": 15.064
+        },
+        "maxCadenceClockExcessUs": 287,
+        "compositorDrawTaskCpuMs": {
+          "n": 108,
+          "min": 0.044,
+          "median": 0.145,
+          "p95": 0.184,
+          "max": 0.206
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 3.669,
+          "median": 3.848,
+          "p95": 3.933,
+          "max": 3.933
+        },
+        "belowStrict16_7Ms": 105
+      }
+    },
+    {
+      "count": 100000,
+      "engine": "lwc",
+      "valid": 3,
+      "total": 3,
+      "rss": {
+        "activeMountMiB": {
+          "n": 3,
+          "min": 309.671875,
+          "median": 310.453125,
+          "p95": 310.96875,
+          "max": 310.96875
+        },
+        "activeIncreaseMiB": {
+          "n": 3,
+          "min": 182.390625,
+          "median": 182.71875,
+          "p95": 183.390625,
+          "max": 183.390625
+        },
+        "allRendererMountMiB": {
+          "n": 3,
+          "min": 481.40625,
+          "median": 482,
+          "p95": 483.25,
+          "max": 483.25
+        },
+        "allRendererIncreaseMiB": {
+          "n": 3,
+          "min": 182.4375,
+          "median": 182.765625,
+          "p95": 183.4375,
+          "max": 183.4375
+        },
+        "activePostTraceMiB": {
+          "n": 3,
+          "min": 686.1875,
+          "median": 693.140625,
+          "p95": 705.59375,
+          "max": 705.59375
+        }
+      },
+      "interaction": {
+        "frameTasks": 102,
+        "committedFrameTasks": 63,
+        "compositorDrawMarkers": 63,
+        "compositorDrawCpuCoverage": 63,
+        "mainFrameTaskCpuMs": {
+          "n": 102,
+          "min": 0.036,
+          "median": 1.4420000000000002,
+          "p95": 5.442,
+          "max": 7.943
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 63,
+          "min": 1.003,
+          "median": 1.969,
+          "p95": 5.649,
+          "max": 7.943
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 99,
+          "min": 0.127,
+          "median": 1.749,
+          "p95": 5.831,
+          "max": 8.278
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 60,
+          "min": 1.228,
+          "median": 2.4145000000000003,
+          "p95": 6.435,
+          "max": 8.728
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 60,
+          "min": 15.199,
+          "median": 17.195999999999998,
+          "p95": 39.674,
+          "max": 70.875
+        },
+        "mainCadenceCpuExceedsWall": 0,
+        "committedCadenceCpuExceedsWall": 0,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 60,
+          "min": 1.228,
+          "median": 2.4145000000000003,
+          "p95": 6.435,
+          "max": 8.728
+        },
+        "maxCadenceClockExcessUs": 0,
+        "compositorDrawTaskCpuMs": {
+          "n": 63,
+          "min": 0.033,
+          "median": 0.072,
+          "p95": 0.141,
+          "max": 0.174
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 1.912,
+          "median": 2.2005,
+          "p95": 2.665,
+          "max": 2.665
+        },
+        "belowStrict16_7Ms": 60
+      },
+      "feed": {
+        "frameTasks": 56,
+        "committedFrameTasks": 42,
+        "compositorDrawMarkers": 42,
+        "compositorDrawCpuCoverage": 42,
+        "mainFrameTaskCpuMs": {
+          "n": 56,
+          "min": 0.043,
+          "median": 1.0565,
+          "p95": 1.778,
+          "max": 3.166
+        },
+        "committedFrameTaskCpuMs": {
+          "n": 42,
+          "min": 0.693,
+          "median": 1.084,
+          "p95": 1.778,
+          "max": 3.166
+        },
+        "betweenMainFramesCpuMs": {
+          "n": 53,
+          "min": 0.055,
+          "median": 152.161,
+          "p95": 169.247,
+          "max": 173.309
+        },
+        "betweenCommittedFramesCpuMs": {
+          "n": 39,
+          "min": 41.513,
+          "median": 154.627,
+          "p95": 172.104,
+          "max": 173.309
+        },
+        "betweenCommittedFramesWallMs": {
+          "n": 39,
+          "min": 41.992,
+          "median": 155.604,
+          "p95": 176.081,
+          "max": 177.614
+        },
+        "mainCadenceCpuExceedsWall": 3,
+        "committedCadenceCpuExceedsWall": 3,
+        "committedCadenceSensitivityCpuMs": {
+          "n": 36,
+          "min": 41.513,
+          "median": 154.30900000000003,
+          "p95": 172.104,
+          "max": 173.309
+        },
+        "maxCadenceClockExcessUs": 606,
+        "compositorDrawTaskCpuMs": {
+          "n": 42,
+          "min": 0.027,
+          "median": 0.033,
+          "p95": 0.046,
+          "max": 0.057
+        },
+        "perRunBetweenCommittedFramesMedianCpuMs": {
+          "n": 3,
+          "min": 152.904,
+          "median": 154.695,
+          "p95": 155.344,
+          "max": 155.344
+        },
+        "belowStrict16_7Ms": 0
+      }
+    }
+  ],
+  "invalid": []
+}

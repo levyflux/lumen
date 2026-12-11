@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lumen · CSV and plugins</title><link rel="stylesheet" href="../embed/style.css"></head>
+<body><header><h1>Lumen · CSV + session plugins</h1><p>Local synthetic fixture · <a href="../embed/">Two embeds</a> · <a href="../../docs/plugins.md">Plugin guide</a></p></header>
+<div class="controls"><label>Load your OHLCV CSV <input type="file" id="file" accept=".csv,text/csv"></label><button id="theme" type="button">Light / dark</button><span class="status" id="status">Loading local fixture…</span></div>
+<main><section class="card wide"><div id="plugin-chart"></div></section></main>
+<p>The shaded UTC session and “CSV row” annotation are plugins in real (time, price) coordinates. Toggle the session under ⋯ → UTC session. The fixture is synthetic; no wallet addresses or trades are fabricated.</p>
+<script type="module">
+import Lumen from '../../lib/lumen.mjs';
+import {createCsvFeed} from './csv-feed.mjs';
+import {sessionHighlight,eventMarkers} from './session-highlight.mjs';
+const text=await (await fetch('sample.csv')).text(),feed=createCsvFeed(text);
+const chart=new Lumen.Chart(document.querySelector('#plugin-chart'),{height:'100%',initialPanes:[],drawingScope:'csv-plugins',datafeed:feed,interval:'1m',history:{from:0,to:Date.now(),limit:240}});
+window.chart=chart;
+window.demoReady=(async()=>{
+ await chart.ready;chart.indicators.add('SMA',{period:20});chart.plugins.use(sessionHighlight());
+ const rows=await feed.history({interval:'1m',from:0,to:Date.now(),limit:240});const row=rows.at(-20);
+ chart.plugins.use(eventMarkers([{time:row.time,price:row.close,label:'CSV row',color:'study-3',size:8}]));
+ document.querySelector('#status').textContent='240 synthetic CSV candles · 2 plugins';document.body.dataset.ready='true';return true;
+})();window.demoReady.catch(error=>document.querySelector('#status').textContent=error.message);
+let light=false;document.querySelector('#theme').onclick=()=>chart.setTheme((light=!light)?'light':'dark');
+document.querySelector('#file').onchange=async event=>{const file=event.target.files[0];if(!file)return;try{chart.plugins.remove('event-markers');await chart.setDatafeed(createCsvFeed(file,{symbol:file.name}),{from:0,to:Date.now(),limit:1000});document.querySelector('#status').textContent=file.name;}catch(error){document.querySelector('#status').textContent=error.message;}};
+</script></body></html>

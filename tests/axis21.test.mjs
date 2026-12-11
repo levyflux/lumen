@@ -1,0 +1,27 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {runInNewContext} from 'node:vm';
+import {resolveAxisChips,barCountdown,paintAxisChip,majorPriceTick,timeLabelX} from '../src/axis-chips.mjs';
+import {priceAxisTicks,timeAxisTicks} from '../src/chart-series.mjs';import {boundaryWeight} from '../src/pixel-grid.mjs';import {renderDrawingLayer} from '../src/drawing-renderer.mjs';
+test('price/crosshair priority wins and remaining chips nudge without overlap, clipping or input mutation',()=>{
+ const items=[{kind:'indicator',y:120,priority:50},{kind:'drawing',y:120,priority:60},{kind:'alert',y:120,priority:70},{kind:'crosshair',y:120,priority:90},{kind:'price',y:120,priority:100,height:32}],copy=structuredClone(items),bounds={left:200,right:270,top:8,bottom:260};const out=resolveAxisChips(items,bounds);assert.equal(out.length,5);assert.equal(out[0].kind,'price');assert.equal(out[0].top,104);assert.equal(out[1].kind,'crosshair');for(let i=0;i<out.length;i++){assert.ok(out[i].top>=8&&out[i].bottom<=260);for(let j=0;j<i;j++)assert.ok(out[i].bottom+2<=out[j].top||out[i].top>=out[j].bottom+2);}assert.deepEqual(items,copy);assert.deepEqual(resolveAxisChips(items,bounds),out);
+});
+test('crowded axis hides lower-priority chips instead of covering a price or crosshair',()=>{
+ const out=resolveAxisChips([{kind:'lower',priority:1,y:1},{kind:'price',priority:100,y:0,height:32},{kind:'crosshair',priority:90,y:60}],{left:0,right:60,top:0,bottom:54});assert.deepEqual(out.map(c=>c.kind),['price','crosshair']);assert.equal(out[0].top,0);assert.equal(out[1].bottom,54);
+});
+test('UTC countdown uses actual bar close; expired, future and daily data never pretend to be live',()=>{
+ const at=Date.UTC(2026,11,4);assert.equal(barCountdown(at,60000,at),'01:00');assert.equal(barCountdown(at,60000,at+12500),'00:48');assert.equal(barCountdown(at,60000,at+60000),null);assert.equal(barCountdown(at,60000,at+90000),null);assert.equal(barCountdown(at,60000,at-1),null);assert.equal(barCountdown(at,14400000,at),'240:00');assert.equal(barCountdown(at,86400000,at),null);
+});
+test('price tick density uses nice steps near 36px; major round values are stronger',()=>{
+ const ticks=priceAxisTicks(100,200,360);assert.equal(ticks[1]-ticks[0],10);assert.equal(360/((200-100)/(ticks[1]-ticks[0])),36);assert.equal(majorPriceTick(150,10),true);assert.equal(majorPriceTick(160,10),false);
+});
+test('time labels stay within both edges and genuine hourly/daily boundaries are bold',()=>{
+ for(const width of [200,280,900])for(const textWidth of [30,65,120,width+50])for(const x of [-10,18,width-18,width+10]){const center=timeLabelX(x,width,textWidth),half=Math.min(textWidth,width-6)/2;assert.ok(center-half>=3);assert.ok(center+half<=width-3);}const at=Date.UTC(2026,11,4);assert.equal(boundaryWeight(at,86400000),600);assert.equal(boundaryWeight(at+3600000,3600000),600);assert.equal(boundaryWeight(at+3660000,60000),400);const marks=timeAxisTicks(at,at+7200000,900,t=>(t-at)/60000,i=>i*7.5);assert.ok(marks.some(m=>m.time%3600000===0));
+});
+test('two-line axis painter keeps both price and countdown inside its chip',()=>{
+ const text=[],ctx=new Proxy({fillText:(...v)=>text.push(v)},{get:(o,k)=>o[k]||(()=>{})});paintAxisChip(ctx,{left:200,right:270,top:90,bottom:122,color:'#089981',text:'1,644.65',countdown:'00:42'},{font:'11px Arial',ink:'#fff',formatPrice:String});assert.deepEqual(text.map(v=>v[0]),['1,644.65','00:42']);assert.ok(text.every(v=>v[1]<270&&v[2]>90&&v[2]<122));
+});
+test('deferred drawing and position chips are collected without painting over priority tags',()=>{
+ const labels=[],ctx=new Proxy({measureText:t=>({width:t.length*6}),fillText:t=>labels.push(t)},{get:(o,k)=>o[k]||(()=>{})});const row=['水平线',[0,100],[1,100]],view={x:t=>t,y:p=>200-p,width:200,axisRight:270,top:0,bottom:180,color:()=> '#fff',formatPrice:String,deferTags:true};const out=renderDrawingLayer(ctx,[row],view);assert.equal(out.chips.length,1);assert.equal(out.chips[0].value,100);assert.deepEqual(out.tags,[]);assert.deepEqual(labels,[]);
+});
+test('chart shortcuts select real tools, reset, undo/redo, and ignore editable fields',()=>{
+ const source=readFileSync(new URL('../src/app.js',import.meta.url),'utf8'),fn=source.slice(source.indexOf('  function onDrawingShortcut('),source.indexOf("  body.ownerDocument.addEventListener('keydown',onDrawingShortcut)")),tool={value:'平移',dispatchEvent(){}},body={classList:{contains:()=>true},matches:selector=>selector===':hover'},calls=[];const run=runInNewContext('('+fn.trim()+')',{body,document:{body},$:()=>tool,Event:class{},alerts:{createAt:()=>calls.push('alert')},alertHoverPrice:100,reset:()=>calls.push('reset'),stepDrawingHistory:forward=>calls.push(forward?'redo':'undo'),selectedDrawing:0,deleteSelection:()=>calls.push('delete')});const fire=(key,extra={})=>run({key,composedPath:()=>[body],preventDefault(){this.defaultPrevented=true;},...extra});fire('h',{altKey:true});assert.equal(tool.value,'水平线');fire('t',{altKey:true});assert.equal(tool.value,'趋势线');fire('f',{altKey:true});assert.equal(tool.value,'斐波那契');fire('r',{altKey:true});assert.equal(calls.at(-1),'reset');fire('r',{altKey:true,shiftKey:true});assert.equal(tool.value,'射线');fire('z',{metaKey:true});fire('z',{ctrlKey:true,shiftKey:true});assert.deepEqual(calls.slice(-2),['undo','redo']);fire('Delete');assert.equal(calls.at(-1),'delete');fire('h',{altKey:true,composedPath:()=>[{matches:()=>true}]});assert.equal(tool.value,'射线');fire('Escape');assert.equal(tool.value,'平移');
+});

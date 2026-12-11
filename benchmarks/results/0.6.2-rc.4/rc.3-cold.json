@@ -1,0 +1,7251 @@
+{
+  "chrome": "158.0.8127.89",
+  "tracing": false,
+  "empty": false,
+  "canvasDiagnostic": false,
+  "rounds": 18,
+  "assets": {
+    "html": {
+      "sha256": "6b6f54821ba10295e076f0e360affb026b67b59b3997f2cecf85a3e700b35588",
+      "rawBytes": 281,
+      "gzipBytes": 218
+    },
+    "browser": {
+      "sha256": "0b12e0c7c234ab4cfd006cc4c06509539a37a925d3343809f70465a59a0f9903",
+      "rawBytes": 6790,
+      "gzipBytes": 2658
+    },
+    "directAdapter": {
+      "sha256": "0cba2cac99bac4c2ce6207aa0a72c2822a60f5d41b11cfc93c3c158dcf1455c1",
+      "rawBytes": 2231,
+      "gzipBytes": 1029
+    },
+    "lwcAdapter": {
+      "sha256": "31f73637d0e745efb739d25bf96b784b29ada2dbae32898fbdb4f072743c164b",
+      "rawBytes": 2622,
+      "gzipBytes": 1106
+    },
+    "lwc": {
+      "sha256": "338a625ece52c5b85fb026e222dad5d0f365f745060afbfae96bda91636142e9",
+      "rawBytes": 198600,
+      "gzipBytes": 62467
+    },
+    "candidate": {
+      "sha256": "1e3ab54b9523ded78808834fef37d3df7ccbaded3aff97af0844bd4e171fe9f2",
+      "rawBytes": 125343,
+      "gzipBytes": 44423
+    },
+    "previous": {
+      "sha256": "13e8c8e5d3423ef935f63f4186d96e460afed1c39f77143f069f0ddf7be49e36",
+      "rawBytes": 124993,
+      "gzipBytes": 44289
+    }
+  },
+  "sequence": [
+    [
+      "candidate",
+      "previous",
+      "lwc"
+    ],
+    [
+      "lwc",
+      "candidate",
+      "previous"
+    ],
+    [
+      "candidate",
+      "lwc",
+      "previous"
+    ],
+    [
+      "lwc",
+      "previous",
+      "candidate"
+    ],
+    [
+      "previous",
+      "candidate",
+      "lwc"
+    ],
+    [
+      "previous",
+      "lwc",
+      "candidate"
+    ],
+    [
+      "candidate",
+      "lwc",
+      "previous"
+    ],
+    [
+      "previous",
+      "lwc",
+      "candidate"
+    ],
+    [
+      "candidate",
+      "previous",
+      "lwc"
+    ],
+    [
+      "lwc",
+      "candidate",
+      "previous"
+    ],
+    [
+      "lwc",
+      "previous",
+      "candidate"
+    ],
+    [
+      "previous",
+      "candidate",
+      "lwc"
+    ],
+    [
+      "lwc",
+      "candidate",
+      "previous"
+    ],
+    [
+      "lwc",
+      "previous",
+      "candidate"
+    ],
+    [
+      "previous",
+      "candidate",
+      "lwc"
+    ],
+    [
+      "candidate",
+      "lwc",
+      "previous"
+    ],
+    [
+      "candidate",
+      "previous",
+      "lwc"
+    ],
+    [
+      "previous",
+      "lwc",
+      "candidate"
+    ]
+  ],
+  "samples": [
+    {
+      "round": 1,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 16.799999997019768,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            28.700000002980232
+          ],
+          [
+            "import:start",
+            28.700000002980232
+          ],
+          [
+            "import:end",
+            32.20000000298023
+          ],
+          [
+            "construct:start",
+            32.20000000298023
+          ],
+          [
+            "construct:end",
+            35.79999999701977
+          ],
+          [
+            "adapter-controls:end",
+            35.79999999701977
+          ],
+          [
+            "set-data:start",
+            36.5
+          ],
+          [
+            "set-data:end",
+            37.5
+          ],
+          [
+            "adapter-Intl:start",
+            37.5
+          ],
+          [
+            "adapter-Intl:end",
+            41.5
+          ],
+          [
+            "adapter:return",
+            41.5
+          ],
+          [
+            "await-qualification",
+            41.5
+          ],
+          [
+            "predicate:callback",
+            49.5
+          ],
+          [
+            "qualifying:first:wall",
+            49.6000000089407
+          ],
+          [
+            "qualifying:first:raf",
+            28.8
+          ],
+          [
+            "qualifying:next:wall",
+            52.400000005960464
+          ],
+          [
+            "qualifying:next:raf",
+            45.5
+          ],
+          [
+            "verify:start",
+            52.400000005960464
+          ],
+          [
+            "verify:end",
+            60.20000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 3.7999999970197678,
+            "responseEnd": 4.5,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/favicon.ico",
+            "start": 15.200000002980232,
+            "responseEnd": 15.700000002980232,
+            "transferSize": 300,
+            "encodedBodySize": 0
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 28.900000005960464,
+            "responseEnd": 29.5,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 29.799999997019768,
+            "responseEnd": 30.600000008940697,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 34.1,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            20
+          ],
+          [
+            "import:start",
+            20
+          ],
+          [
+            "import:end",
+            23.599999994039536
+          ],
+          [
+            "construct:start",
+            23.599999994039536
+          ],
+          [
+            "construct:end",
+            27.599999994039536
+          ],
+          [
+            "adapter-controls:end",
+            27.599999994039536
+          ],
+          [
+            "set-data:start",
+            28.299999997019768
+          ],
+          [
+            "set-data:end",
+            29.400000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            29.400000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            33.900000005960464
+          ],
+          [
+            "adapter:return",
+            33.900000005960464
+          ],
+          [
+            "await-qualification",
+            33.900000005960464
+          ],
+          [
+            "predicate:callback",
+            43.5
+          ],
+          [
+            "qualifying:first:wall",
+            43.599999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            37.4
+          ],
+          [
+            "qualifying:next:wall",
+            54.5
+          ],
+          [
+            "qualifying:next:raf",
+            54.1
+          ],
+          [
+            "verify:start",
+            54.5
+          ],
+          [
+            "verify:end",
+            58.79999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/favicon.ico",
+            "start": 9.599999994039536,
+            "responseEnd": 10.099999994039536,
+            "transferSize": 300,
+            "encodedBodySize": 0
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 20.200000002980232,
+            "responseEnd": 20.900000005960464,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 21.200000002980232,
+            "responseEnd": 22,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 22.29999999403954,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            22.400000005960464
+          ],
+          [
+            "engine-script:start",
+            22.400000005960464
+          ],
+          [
+            "import:start",
+            26.200000002980232
+          ],
+          [
+            "import:end",
+            26.900000005960464
+          ],
+          [
+            "construct:start",
+            26.900000005960464
+          ],
+          [
+            "construct:end",
+            29.200000002980232
+          ],
+          [
+            "set-data:start",
+            29.700000002980232
+          ],
+          [
+            "set-data:end",
+            37
+          ],
+          [
+            "adapter:return",
+            37.1000000089407
+          ],
+          [
+            "await-qualification",
+            37.1000000089407
+          ],
+          [
+            "predicate:callback",
+            59.80000001192093
+          ],
+          [
+            "qualifying:first:wall",
+            59.900000005960464
+          ],
+          [
+            "qualifying:first:raf",
+            28.1
+          ],
+          [
+            "qualifying:next:wall",
+            62.1000000089407
+          ],
+          [
+            "qualifying:next:raf",
+            44.7
+          ],
+          [
+            "verify:start",
+            62.1000000089407
+          ],
+          [
+            "verify:end",
+            71.1000000089407
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.4000000059604645,
+            "responseEnd": 3,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/favicon.ico",
+            "start": 15.700000002980232,
+            "responseEnd": 16.200000002980232,
+            "transferSize": 300,
+            "encodedBodySize": 0
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 22.700000002980232,
+            "responseEnd": 23.5,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 26.200000002980232,
+            "responseEnd": 26.700000002980232,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 35.500000005960466,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            20.099999994039536
+          ],
+          [
+            "engine-script:start",
+            20.099999994039536
+          ],
+          [
+            "import:start",
+            24.099999994039536
+          ],
+          [
+            "import:end",
+            24.799999997019768
+          ],
+          [
+            "construct:start",
+            24.799999997019768
+          ],
+          [
+            "construct:end",
+            27.19999998807907
+          ],
+          [
+            "set-data:start",
+            27.599999994039536
+          ],
+          [
+            "set-data:end",
+            34.8999999910593
+          ],
+          [
+            "adapter:return",
+            34.8999999910593
+          ],
+          [
+            "await-qualification",
+            34.8999999910593
+          ],
+          [
+            "predicate:callback",
+            62.29999999701977
+          ],
+          [
+            "qualifying:first:wall",
+            62.3999999910593
+          ],
+          [
+            "qualifying:first:raf",
+            38.8
+          ],
+          [
+            "qualifying:next:wall",
+            64.5
+          ],
+          [
+            "qualifying:next:raf",
+            55.6
+          ],
+          [
+            "verify:start",
+            64.5
+          ],
+          [
+            "verify:end",
+            72
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 3.199999988079071,
+            "responseEnd": 3.699999988079071,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 20.399999991059303,
+            "responseEnd": 21.19999998807907,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 24.099999994039536,
+            "responseEnd": 24.599999994039536,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 29.099999994039536,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            20.400000005960464
+          ],
+          [
+            "import:start",
+            20.400000005960464
+          ],
+          [
+            "import:end",
+            23.400000005960464
+          ],
+          [
+            "construct:start",
+            23.400000005960464
+          ],
+          [
+            "construct:end",
+            26.799999997019768
+          ],
+          [
+            "adapter-controls:end",
+            26.900000005960464
+          ],
+          [
+            "set-data:start",
+            27.599999994039536
+          ],
+          [
+            "set-data:end",
+            28.400000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            28.400000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            32.599999994039536
+          ],
+          [
+            "adapter:return",
+            32.599999994039536
+          ],
+          [
+            "await-qualification",
+            32.599999994039536
+          ],
+          [
+            "predicate:callback",
+            42
+          ],
+          [
+            "qualifying:first:wall",
+            42.099999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            32.8
+          ],
+          [
+            "qualifying:next:wall",
+            50.5
+          ],
+          [
+            "qualifying:next:raf",
+            49.5
+          ],
+          [
+            "verify:start",
+            50.5
+          ],
+          [
+            "verify:end",
+            53.400000005960464
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5999999940395355,
+            "responseEnd": 3.2000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 20.5,
+            "responseEnd": 21.099999994039536,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 21.299999997019768,
+            "responseEnd": 21.900000005960464,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 23.800000002980234,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            25.299999997019768
+          ],
+          [
+            "import:start",
+            25.299999997019768
+          ],
+          [
+            "import:end",
+            28.299999997019768
+          ],
+          [
+            "construct:start",
+            28.400000005960464
+          ],
+          [
+            "construct:end",
+            31.900000005960464
+          ],
+          [
+            "adapter-controls:end",
+            31.900000005960464
+          ],
+          [
+            "set-data:start",
+            32.70000000298023
+          ],
+          [
+            "set-data:end",
+            33.70000000298023
+          ],
+          [
+            "adapter-Intl:start",
+            33.70000000298023
+          ],
+          [
+            "adapter-Intl:end",
+            37.79999999701977
+          ],
+          [
+            "adapter:return",
+            37.79999999701977
+          ],
+          [
+            "await-qualification",
+            37.79999999701977
+          ],
+          [
+            "predicate:callback",
+            47
+          ],
+          [
+            "qualifying:first:wall",
+            47
+          ],
+          [
+            "qualifying:first:raf",
+            32.466
+          ],
+          [
+            "qualifying:next:wall",
+            49.79999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            49.1
+          ],
+          [
+            "verify:start",
+            49.79999999701977
+          ],
+          [
+            "verify:end",
+            53.20000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5,
+            "responseEnd": 3.0999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 25.5,
+            "responseEnd": 26,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 26.200000002980232,
+            "responseEnd": 26.799999997019768,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 29.700000000000003,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            20
+          ],
+          [
+            "import:start",
+            20
+          ],
+          [
+            "import:end",
+            23.200000002980232
+          ],
+          [
+            "construct:start",
+            23.200000002980232
+          ],
+          [
+            "construct:end",
+            26.700000002980232
+          ],
+          [
+            "adapter-controls:end",
+            26.799999997019768
+          ],
+          [
+            "set-data:start",
+            27.599999994039536
+          ],
+          [
+            "set-data:end",
+            28.399999991059303
+          ],
+          [
+            "adapter-Intl:start",
+            28.399999991059303
+          ],
+          [
+            "adapter-Intl:end",
+            32.599999994039536
+          ],
+          [
+            "adapter:return",
+            32.599999994039536
+          ],
+          [
+            "await-qualification",
+            32.599999994039536
+          ],
+          [
+            "predicate:callback",
+            41.70000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            41.79999999701977
+          ],
+          [
+            "qualifying:first:raf",
+            33
+          ],
+          [
+            "qualifying:next:wall",
+            50.5
+          ],
+          [
+            "qualifying:next:raf",
+            49.7
+          ],
+          [
+            "verify:start",
+            50.5
+          ],
+          [
+            "verify:end",
+            53.8999999910593
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2999999970197678,
+            "responseEnd": 2.8999999910593033,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 20.200000002980232,
+            "responseEnd": 20.799999997019768,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 21.099999994039536,
+            "responseEnd": 21.599999994039536,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 39.10000000298023,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.799999997019768
+          ],
+          [
+            "engine-script:start",
+            19.799999997019768
+          ],
+          [
+            "import:start",
+            24
+          ],
+          [
+            "import:end",
+            24.700000002980232
+          ],
+          [
+            "construct:start",
+            24.799999997019768
+          ],
+          [
+            "construct:end",
+            27.200000002980232
+          ],
+          [
+            "set-data:start",
+            27.700000002980232
+          ],
+          [
+            "set-data:end",
+            35
+          ],
+          [
+            "adapter:return",
+            35
+          ],
+          [
+            "await-qualification",
+            35
+          ],
+          [
+            "predicate:callback",
+            58.29999999701977
+          ],
+          [
+            "qualifying:first:wall",
+            58.400000005960464
+          ],
+          [
+            "qualifying:first:raf",
+            25.6
+          ],
+          [
+            "qualifying:next:wall",
+            60.70000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            58.9
+          ],
+          [
+            "verify:start",
+            60.70000000298023
+          ],
+          [
+            "verify:end",
+            68.5
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.4000000059604645,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 20.099999994039536,
+            "responseEnd": 21,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 24.099999994039536,
+            "responseEnd": 24.5,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 21.900000005960464,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.099999994039536
+          ],
+          [
+            "import:start",
+            19.099999994039536
+          ],
+          [
+            "import:end",
+            22.099999994039536
+          ],
+          [
+            "construct:start",
+            22.19999998807907
+          ],
+          [
+            "construct:end",
+            25.69999998807907
+          ],
+          [
+            "adapter-controls:end",
+            25.899999991059303
+          ],
+          [
+            "set-data:start",
+            26.599999994039536
+          ],
+          [
+            "set-data:end",
+            27.5
+          ],
+          [
+            "adapter-Intl:start",
+            27.5
+          ],
+          [
+            "adapter-Intl:end",
+            31.599999994039536
+          ],
+          [
+            "adapter:return",
+            31.599999994039536
+          ],
+          [
+            "await-qualification",
+            31.599999994039536
+          ],
+          [
+            "predicate:callback",
+            39.79999999701977
+          ],
+          [
+            "qualifying:first:wall",
+            39.79999999701977
+          ],
+          [
+            "qualifying:first:raf",
+            24.3
+          ],
+          [
+            "qualifying:next:wall",
+            42.599999994039536
+          ],
+          [
+            "qualifying:next:raf",
+            41
+          ],
+          [
+            "verify:start",
+            42.599999994039536
+          ],
+          [
+            "verify:end",
+            46.099999994039536
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5999999940395355,
+            "responseEnd": 3.0999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19.299999997019768,
+            "responseEnd": 19.69999998807907,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.899999991059303,
+            "responseEnd": 20.5,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 28.399999994039533,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.900000005960464
+          ],
+          [
+            "engine-script:start",
+            18.900000005960464
+          ],
+          [
+            "import:start",
+            22.80000001192093
+          ],
+          [
+            "import:end",
+            23.5
+          ],
+          [
+            "construct:start",
+            23.5
+          ],
+          [
+            "construct:end",
+            25.80000001192093
+          ],
+          [
+            "set-data:start",
+            26.200000002980232
+          ],
+          [
+            "set-data:end",
+            33.6000000089407
+          ],
+          [
+            "adapter:return",
+            33.6000000089407
+          ],
+          [
+            "await-qualification",
+            33.6000000089407
+          ],
+          [
+            "predicate:callback",
+            55.80000001192093
+          ],
+          [
+            "qualifying:first:wall",
+            55.900000005960464
+          ],
+          [
+            "qualifying:first:raf",
+            30.6
+          ],
+          [
+            "qualifying:next:wall",
+            58
+          ],
+          [
+            "qualifying:next:raf",
+            47.3
+          ],
+          [
+            "verify:start",
+            58
+          ],
+          [
+            "verify:end",
+            65.80000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.4000000059604645,
+            "responseEnd": 3,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 19.200000002980232,
+            "responseEnd": 20,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.80000001192093,
+            "responseEnd": 23.200000002980232,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 31.70000000596046,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.599999994039536
+          ],
+          [
+            "import:start",
+            19.599999994039536
+          ],
+          [
+            "import:end",
+            22.700000002980232
+          ],
+          [
+            "construct:start",
+            22.700000002980232
+          ],
+          [
+            "construct:end",
+            26.299999997019768
+          ],
+          [
+            "adapter-controls:end",
+            26.399999991059303
+          ],
+          [
+            "set-data:start",
+            27.099999994039536
+          ],
+          [
+            "set-data:end",
+            28
+          ],
+          [
+            "adapter-Intl:start",
+            28
+          ],
+          [
+            "adapter-Intl:end",
+            32.20000000298023
+          ],
+          [
+            "adapter:return",
+            32.20000000298023
+          ],
+          [
+            "await-qualification",
+            32.20000000298023
+          ],
+          [
+            "predicate:callback",
+            41.5
+          ],
+          [
+            "qualifying:first:wall",
+            41.599999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            34.6
+          ],
+          [
+            "qualifying:next:wall",
+            52.3999999910593
+          ],
+          [
+            "qualifying:next:raf",
+            51.3
+          ],
+          [
+            "verify:start",
+            52.3999999910593
+          ],
+          [
+            "verify:end",
+            55.70000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2999999970197678,
+            "responseEnd": 2.7999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19.700000002980232,
+            "responseEnd": 20.399999991059303,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 20.599999994039536,
+            "responseEnd": 21.200000002980232,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 4,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 20.4,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            21
+          ],
+          [
+            "import:start",
+            21
+          ],
+          [
+            "import:end",
+            23.900000005960464
+          ],
+          [
+            "construct:start",
+            24
+          ],
+          [
+            "construct:end",
+            27.599999994039536
+          ],
+          [
+            "adapter-controls:end",
+            27.599999994039536
+          ],
+          [
+            "set-data:start",
+            28.400000005960464
+          ],
+          [
+            "set-data:end",
+            29.400000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            29.400000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            33.5
+          ],
+          [
+            "adapter:return",
+            33.5
+          ],
+          [
+            "await-qualification",
+            33.5
+          ],
+          [
+            "predicate:callback",
+            41.599999994039536
+          ],
+          [
+            "qualifying:first:wall",
+            41.599999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            24.7
+          ],
+          [
+            "qualifying:next:wall",
+            44.29999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            41.4
+          ],
+          [
+            "verify:start",
+            44.29999999701977
+          ],
+          [
+            "verify:end",
+            48.400000005960464
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.0999999940395355,
+            "responseEnd": 2.5999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 21.200000002980232,
+            "responseEnd": 21.599999994039536,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 21.900000005960464,
+            "responseEnd": 22.400000005960464,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 18.39999999701977,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            22.700000002980232
+          ],
+          [
+            "import:start",
+            22.700000002980232
+          ],
+          [
+            "import:end",
+            25.700000002980232
+          ],
+          [
+            "construct:start",
+            25.700000002980232
+          ],
+          [
+            "construct:end",
+            29.400000005960464
+          ],
+          [
+            "adapter-controls:end",
+            29.400000005960464
+          ],
+          [
+            "set-data:start",
+            30.200000002980232
+          ],
+          [
+            "set-data:end",
+            31.100000008940697
+          ],
+          [
+            "adapter-Intl:start",
+            31.100000008940697
+          ],
+          [
+            "adapter-Intl:end",
+            35.30000001192093
+          ],
+          [
+            "adapter:return",
+            35.30000001192093
+          ],
+          [
+            "await-qualification",
+            35.30000001192093
+          ],
+          [
+            "predicate:callback",
+            43.400000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            43.5
+          ],
+          [
+            "qualifying:first:raf",
+            24.4
+          ],
+          [
+            "qualifying:next:wall",
+            46.20000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            41.1
+          ],
+          [
+            "verify:start",
+            46.20000000298023
+          ],
+          [
+            "verify:end",
+            50.6000000089407
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 5.700000002980232,
+            "responseEnd": 6.4000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 22.80000001192093,
+            "responseEnd": 23.400000005960464,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 23.5,
+            "responseEnd": 24.200000002980232,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 25.1,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            21.5
+          ],
+          [
+            "import:start",
+            21.600000008940697
+          ],
+          [
+            "import:end",
+            24.600000008940697
+          ],
+          [
+            "construct:start",
+            24.600000008940697
+          ],
+          [
+            "construct:end",
+            28.100000008940697
+          ],
+          [
+            "adapter-controls:end",
+            28.100000008940697
+          ],
+          [
+            "set-data:start",
+            28.80000001192093
+          ],
+          [
+            "set-data:end",
+            29.700000002980232
+          ],
+          [
+            "adapter-Intl:start",
+            29.700000002980232
+          ],
+          [
+            "adapter-Intl:end",
+            33.900000005960464
+          ],
+          [
+            "adapter:return",
+            33.900000005960464
+          ],
+          [
+            "await-qualification",
+            33.900000005960464
+          ],
+          [
+            "predicate:callback",
+            43
+          ],
+          [
+            "qualifying:first:wall",
+            43.30000001192093
+          ],
+          [
+            "qualifying:first:raf",
+            29.966
+          ],
+          [
+            "qualifying:next:wall",
+            47.5
+          ],
+          [
+            "qualifying:next:raf",
+            46.6
+          ],
+          [
+            "verify:start",
+            47.5
+          ],
+          [
+            "verify:end",
+            50.400000005960464
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.800000011920929,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 21.700000002980232,
+            "responseEnd": 22.30000001192093,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 22.5,
+            "responseEnd": 23.100000008940697,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 5,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 35.3000000089407,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.899999991059303
+          ],
+          [
+            "engine-script:start",
+            18.899999991059303
+          ],
+          [
+            "import:start",
+            23.099999994039536
+          ],
+          [
+            "import:end",
+            24
+          ],
+          [
+            "construct:start",
+            24.099999994039536
+          ],
+          [
+            "construct:end",
+            26.5
+          ],
+          [
+            "set-data:start",
+            26.899999991059303
+          ],
+          [
+            "set-data:end",
+            34.5
+          ],
+          [
+            "adapter:return",
+            34.5
+          ],
+          [
+            "await-qualification",
+            34.5
+          ],
+          [
+            "predicate:callback",
+            61.8999999910593
+          ],
+          [
+            "qualifying:first:wall",
+            62
+          ],
+          [
+            "qualifying:first:raf",
+            37.6
+          ],
+          [
+            "qualifying:next:wall",
+            64
+          ],
+          [
+            "qualifying:next:raf",
+            54.2
+          ],
+          [
+            "verify:start",
+            64
+          ],
+          [
+            "verify:end",
+            72
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 19.099999994039536,
+            "responseEnd": 20,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 23.099999994039536,
+            "responseEnd": 23.700000002980232,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 6,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 19.899999988079074,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.30000001192093
+          ],
+          [
+            "import:start",
+            18.30000001192093
+          ],
+          [
+            "import:end",
+            21.30000001192093
+          ],
+          [
+            "construct:start",
+            21.400000005960464
+          ],
+          [
+            "construct:end",
+            25.200000002980232
+          ],
+          [
+            "adapter-controls:end",
+            25.30000001192093
+          ],
+          [
+            "set-data:start",
+            26.100000008940697
+          ],
+          [
+            "set-data:end",
+            26.900000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            26.900000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            31.30000001192093
+          ],
+          [
+            "adapter:return",
+            31.30000001192093
+          ],
+          [
+            "await-qualification",
+            31.30000001192093
+          ],
+          [
+            "predicate:callback",
+            40.20000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            40.30000001192093
+          ],
+          [
+            "qualifying:first:raf",
+            21.6
+          ],
+          [
+            "qualifying:next:wall",
+            43.30000001192093
+          ],
+          [
+            "qualifying:next:raf",
+            38.2
+          ],
+          [
+            "verify:start",
+            43.30000001192093
+          ],
+          [
+            "verify:end",
+            47.30000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.300000011920929,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.400000005960464,
+            "responseEnd": 19,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.200000002980232,
+            "responseEnd": 19.80000001192093,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 6,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 37.499999991059305,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            21.100000008940697
+          ],
+          [
+            "engine-script:start",
+            21.100000008940697
+          ],
+          [
+            "import:start",
+            25.100000008940697
+          ],
+          [
+            "import:end",
+            26
+          ],
+          [
+            "construct:start",
+            26.100000008940697
+          ],
+          [
+            "construct:end",
+            28.900000005960464
+          ],
+          [
+            "set-data:start",
+            29.30000001192093
+          ],
+          [
+            "set-data:end",
+            37.30000001192093
+          ],
+          [
+            "adapter:return",
+            37.30000001192093
+          ],
+          [
+            "await-qualification",
+            37.30000001192093
+          ],
+          [
+            "predicate:callback",
+            61.20000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            61.20000000298023
+          ],
+          [
+            "qualifying:first:raf",
+            25.3
+          ],
+          [
+            "qualifying:next:wall",
+            63.5
+          ],
+          [
+            "qualifying:next:raf",
+            58.6
+          ],
+          [
+            "verify:start",
+            63.5
+          ],
+          [
+            "verify:end",
+            71.90000000596046
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.300000011920929,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 21.400000005960464,
+            "responseEnd": 22.30000001192093,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 25.200000002980232,
+            "responseEnd": 25.700000002980232,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 6,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 18.999999991059305,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            29.100000008940697
+          ],
+          [
+            "import:start",
+            29.200000002980232
+          ],
+          [
+            "import:end",
+            32.400000005960464
+          ],
+          [
+            "construct:start",
+            32.400000005960464
+          ],
+          [
+            "construct:end",
+            36.5
+          ],
+          [
+            "adapter-controls:end",
+            36.6000000089407
+          ],
+          [
+            "set-data:start",
+            37.400000005960464
+          ],
+          [
+            "set-data:end",
+            38.29999999701977
+          ],
+          [
+            "adapter-Intl:start",
+            38.29999999701977
+          ],
+          [
+            "adapter-Intl:end",
+            42.6000000089407
+          ],
+          [
+            "adapter:return",
+            42.6000000089407
+          ],
+          [
+            "await-qualification",
+            42.6000000089407
+          ],
+          [
+            "predicate:callback",
+            51.70000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            51.79999999701977
+          ],
+          [
+            "qualifying:first:raf",
+            31.566
+          ],
+          [
+            "qualifying:next:wall",
+            54.900000005960464
+          ],
+          [
+            "qualifying:next:raf",
+            48.1
+          ],
+          [
+            "verify:start",
+            54.900000005960464
+          ],
+          [
+            "verify:end",
+            59.20000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 4.299999997019768,
+            "responseEnd": 4.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 29.299999997019768,
+            "responseEnd": 30,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 30.200000002980232,
+            "responseEnd": 30.799999997019768,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 7,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 24.99999999701977,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.700000002980232
+          ],
+          [
+            "import:start",
+            18.700000002980232
+          ],
+          [
+            "import:end",
+            21.700000002980232
+          ],
+          [
+            "construct:start",
+            21.700000002980232
+          ],
+          [
+            "construct:end",
+            25.5
+          ],
+          [
+            "adapter-controls:end",
+            25.600000008940697
+          ],
+          [
+            "set-data:start",
+            26.400000005960464
+          ],
+          [
+            "set-data:end",
+            27.400000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            27.400000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            31.799999997019768
+          ],
+          [
+            "adapter:return",
+            31.799999997019768
+          ],
+          [
+            "await-qualification",
+            31.799999997019768
+          ],
+          [
+            "predicate:callback",
+            41.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            41.900000005960464
+          ],
+          [
+            "qualifying:first:raf",
+            27.066
+          ],
+          [
+            "qualifying:next:wall",
+            44.6000000089407
+          ],
+          [
+            "qualifying:next:raf",
+            43.7
+          ],
+          [
+            "verify:start",
+            44.6000000089407
+          ],
+          [
+            "verify:end",
+            47.79999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 3,
+            "responseEnd": 3.6000000089406967,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.900000005960464,
+            "responseEnd": 19.400000005960464,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.600000008940697,
+            "responseEnd": 20.200000002980232,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 7,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 36.1,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18
+          ],
+          [
+            "engine-script:start",
+            18
+          ],
+          [
+            "import:start",
+            21.900000005960464
+          ],
+          [
+            "import:end",
+            22.700000002980232
+          ],
+          [
+            "construct:start",
+            22.799999997019768
+          ],
+          [
+            "construct:end",
+            25.400000005960464
+          ],
+          [
+            "set-data:start",
+            25.900000005960464
+          ],
+          [
+            "set-data:end",
+            33.1000000089407
+          ],
+          [
+            "adapter:return",
+            33.20000000298023
+          ],
+          [
+            "await-qualification",
+            33.20000000298023
+          ],
+          [
+            "predicate:callback",
+            60.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            61
+          ],
+          [
+            "qualifying:first:raf",
+            37.4
+          ],
+          [
+            "qualifying:next:wall",
+            63.1000000089407
+          ],
+          [
+            "qualifying:next:raf",
+            54.1
+          ],
+          [
+            "verify:start",
+            63.1000000089407
+          ],
+          [
+            "verify:end",
+            70.5
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2,
+            "responseEnd": 2.7000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.299999997019768,
+            "responseEnd": 19.100000008940697,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 21.900000005960464,
+            "responseEnd": 22.5,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 7,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 25.599999994039536,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.400000005960464
+          ],
+          [
+            "import:start",
+            17.400000005960464
+          ],
+          [
+            "import:end",
+            20.600000008940697
+          ],
+          [
+            "construct:start",
+            20.600000008940697
+          ],
+          [
+            "construct:end",
+            24.200000002980232
+          ],
+          [
+            "adapter-controls:end",
+            24.30000001192093
+          ],
+          [
+            "set-data:start",
+            25.200000002980232
+          ],
+          [
+            "set-data:end",
+            26.200000002980232
+          ],
+          [
+            "adapter-Intl:start",
+            26.200000002980232
+          ],
+          [
+            "adapter-Intl:end",
+            30.400000005960464
+          ],
+          [
+            "adapter:return",
+            30.400000005960464
+          ],
+          [
+            "await-qualification",
+            30.400000005960464
+          ],
+          [
+            "predicate:callback",
+            39.6000000089407
+          ],
+          [
+            "qualifying:first:wall",
+            39.70000000298023
+          ],
+          [
+            "qualifying:first:raf",
+            26.4
+          ],
+          [
+            "qualifying:next:wall",
+            43.80000001192093
+          ],
+          [
+            "qualifying:next:raf",
+            43
+          ],
+          [
+            "verify:start",
+            43.80000001192093
+          ],
+          [
+            "verify:end",
+            46.80000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.800000011920929,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 17.600000008940697,
+            "responseEnd": 18.100000008940697,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.400000005960464,
+            "responseEnd": 19,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 8,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 31.399999994039533,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.400000005960464
+          ],
+          [
+            "import:start",
+            19.400000005960464
+          ],
+          [
+            "import:end",
+            23
+          ],
+          [
+            "construct:start",
+            23.100000008940697
+          ],
+          [
+            "construct:end",
+            26.700000002980232
+          ],
+          [
+            "adapter-controls:end",
+            26.80000001192093
+          ],
+          [
+            "set-data:start",
+            27.700000002980232
+          ],
+          [
+            "set-data:end",
+            28.600000008940697
+          ],
+          [
+            "adapter-Intl:start",
+            28.600000008940697
+          ],
+          [
+            "adapter-Intl:end",
+            33.1000000089407
+          ],
+          [
+            "adapter:return",
+            33.1000000089407
+          ],
+          [
+            "await-qualification",
+            33.1000000089407
+          ],
+          [
+            "predicate:callback",
+            43.70000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            43.80000001192093
+          ],
+          [
+            "qualifying:first:raf",
+            34.1
+          ],
+          [
+            "qualifying:next:wall",
+            51.70000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            50.8
+          ],
+          [
+            "verify:start",
+            51.70000000298023
+          ],
+          [
+            "verify:end",
+            54.80000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.300000011920929,
+            "responseEnd": 3,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19.700000002980232,
+            "responseEnd": 20.200000002980232,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 20.600000008940697,
+            "responseEnd": 21.30000001192093,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 8,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 31.200000000000003,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.5
+          ],
+          [
+            "engine-script:start",
+            18.5
+          ],
+          [
+            "import:start",
+            22.5
+          ],
+          [
+            "import:end",
+            23.400000005960464
+          ],
+          [
+            "construct:start",
+            23.5
+          ],
+          [
+            "construct:end",
+            25.900000005960464
+          ],
+          [
+            "set-data:start",
+            26.299999997019768
+          ],
+          [
+            "set-data:end",
+            34
+          ],
+          [
+            "adapter:return",
+            34.1000000089407
+          ],
+          [
+            "await-qualification",
+            34.1000000089407
+          ],
+          [
+            "predicate:callback",
+            57.5
+          ],
+          [
+            "qualifying:first:wall",
+            57.6000000089407
+          ],
+          [
+            "qualifying:first:raf",
+            33.1
+          ],
+          [
+            "qualifying:next:wall",
+            59.79999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            49.7
+          ],
+          [
+            "verify:start",
+            59.79999999701977
+          ],
+          [
+            "verify:end",
+            67.70000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.6000000089406967,
+            "responseEnd": 3.2999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.700000002980232,
+            "responseEnd": 19.600000008940697,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.600000008940697,
+            "responseEnd": 23.200000002980232,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 8,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 24.10000000298023,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            22.799999997019768
+          ],
+          [
+            "import:start",
+            22.799999997019768
+          ],
+          [
+            "import:end",
+            26
+          ],
+          [
+            "construct:start",
+            26.099999994039536
+          ],
+          [
+            "construct:end",
+            29.700000002980232
+          ],
+          [
+            "adapter-controls:end",
+            29.799999997019768
+          ],
+          [
+            "set-data:start",
+            30.599999994039536
+          ],
+          [
+            "set-data:end",
+            31.5
+          ],
+          [
+            "adapter-Intl:start",
+            31.5
+          ],
+          [
+            "adapter-Intl:end",
+            35.70000000298023
+          ],
+          [
+            "adapter:return",
+            35.79999999701977
+          ],
+          [
+            "await-qualification",
+            35.79999999701977
+          ],
+          [
+            "predicate:callback",
+            45.400000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            45.5
+          ],
+          [
+            "qualifying:first:raf",
+            30.266
+          ],
+          [
+            "qualifying:next:wall",
+            47.20000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            46.9
+          ],
+          [
+            "verify:start",
+            47.20000000298023
+          ],
+          [
+            "verify:end",
+            51
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 3.4000000059604645,
+            "responseEnd": 4.0999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 22.900000005960464,
+            "responseEnd": 23.5,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 23.799999997019768,
+            "responseEnd": 24.299999997019768,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 9,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 20.89999999701977,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.700000002980232
+          ],
+          [
+            "import:start",
+            17.700000002980232
+          ],
+          [
+            "import:end",
+            20.700000002980232
+          ],
+          [
+            "construct:start",
+            20.700000002980232
+          ],
+          [
+            "construct:end",
+            24.400000005960464
+          ],
+          [
+            "adapter-controls:end",
+            24.5
+          ],
+          [
+            "set-data:start",
+            25.200000002980232
+          ],
+          [
+            "set-data:end",
+            26.100000008940697
+          ],
+          [
+            "adapter-Intl:start",
+            26.100000008940697
+          ],
+          [
+            "adapter-Intl:end",
+            30.299999997019768
+          ],
+          [
+            "adapter:return",
+            30.299999997019768
+          ],
+          [
+            "await-qualification",
+            30.299999997019768
+          ],
+          [
+            "predicate:callback",
+            38.5
+          ],
+          [
+            "qualifying:first:wall",
+            38.6000000089407
+          ],
+          [
+            "qualifying:first:raf",
+            21.9
+          ],
+          [
+            "qualifying:next:wall",
+            41.29999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            38.6
+          ],
+          [
+            "verify:start",
+            41.29999999701977
+          ],
+          [
+            "verify:end",
+            45.5
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.1000000089406967,
+            "responseEnd": 2.6000000089406967,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 17.799999997019768,
+            "responseEnd": 18.299999997019768,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.600000008940697,
+            "responseEnd": 19.200000002980232,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 9,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 19.4,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18
+          ],
+          [
+            "import:start",
+            18
+          ],
+          [
+            "import:end",
+            21.200000002980232
+          ],
+          [
+            "construct:start",
+            21.200000002980232
+          ],
+          [
+            "construct:end",
+            25.900000005960464
+          ],
+          [
+            "adapter-controls:end",
+            26
+          ],
+          [
+            "set-data:start",
+            26.900000005960464
+          ],
+          [
+            "set-data:end",
+            28
+          ],
+          [
+            "adapter-Intl:start",
+            28
+          ],
+          [
+            "adapter-Intl:end",
+            32.5
+          ],
+          [
+            "adapter:return",
+            32.6000000089407
+          ],
+          [
+            "await-qualification",
+            32.6000000089407
+          ],
+          [
+            "predicate:callback",
+            42.70000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            42.80000001192093
+          ],
+          [
+            "qualifying:first:raf",
+            20.8
+          ],
+          [
+            "qualifying:next:wall",
+            46.5
+          ],
+          [
+            "qualifying:next:raf",
+            37.4
+          ],
+          [
+            "verify:start",
+            46.5
+          ],
+          [
+            "verify:end",
+            50.5
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.300000011920929,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.100000008940697,
+            "responseEnd": 18.700000002980232,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19,
+            "responseEnd": 19.600000008940697,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 9,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 23.6,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.5
+          ],
+          [
+            "engine-script:start",
+            18.5
+          ],
+          [
+            "import:start",
+            22.299999997019768
+          ],
+          [
+            "import:end",
+            23.099999994039536
+          ],
+          [
+            "construct:start",
+            23.200000002980232
+          ],
+          [
+            "construct:end",
+            25.700000002980232
+          ],
+          [
+            "set-data:start",
+            26.200000002980232
+          ],
+          [
+            "set-data:end",
+            33.70000000298023
+          ],
+          [
+            "adapter:return",
+            33.70000000298023
+          ],
+          [
+            "await-qualification",
+            33.70000000298023
+          ],
+          [
+            "predicate:callback",
+            57.5
+          ],
+          [
+            "qualifying:first:wall",
+            57.599999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            25.4
+          ],
+          [
+            "qualifying:next:wall",
+            59.5
+          ],
+          [
+            "qualifying:next:raf",
+            42.1
+          ],
+          [
+            "verify:start",
+            59.5
+          ],
+          [
+            "verify:end",
+            68.20000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 3,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.700000002980232,
+            "responseEnd": 19.599999994039536,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.399999991059303,
+            "responseEnd": 22.799999997019768,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 10,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 23.299999988079072,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.30000001192093
+          ],
+          [
+            "engine-script:start",
+            18.30000001192093
+          ],
+          [
+            "import:start",
+            22.400000005960464
+          ],
+          [
+            "import:end",
+            23.100000008940697
+          ],
+          [
+            "construct:start",
+            23.200000002980232
+          ],
+          [
+            "construct:end",
+            25.600000008940697
+          ],
+          [
+            "set-data:start",
+            26
+          ],
+          [
+            "set-data:end",
+            33.6000000089407
+          ],
+          [
+            "adapter:return",
+            33.6000000089407
+          ],
+          [
+            "await-qualification",
+            33.6000000089407
+          ],
+          [
+            "predicate:callback",
+            56.6000000089407
+          ],
+          [
+            "qualifying:first:wall",
+            56.70000000298023
+          ],
+          [
+            "qualifying:first:raf",
+            25
+          ],
+          [
+            "qualifying:next:wall",
+            58.900000005960464
+          ],
+          [
+            "qualifying:next:raf",
+            41.6
+          ],
+          [
+            "verify:start",
+            58.900000005960464
+          ],
+          [
+            "verify:end",
+            66.70000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.600000008940697,
+            "responseEnd": 19.5,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.5,
+            "responseEnd": 22.900000005960464,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 10,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 23.3000000089407,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.399999991059303
+          ],
+          [
+            "import:start",
+            18.599999994039536
+          ],
+          [
+            "import:end",
+            21.599999994039536
+          ],
+          [
+            "construct:start",
+            21.700000002980232
+          ],
+          [
+            "construct:end",
+            25.599999994039536
+          ],
+          [
+            "adapter-controls:end",
+            25.599999994039536
+          ],
+          [
+            "set-data:start",
+            26.399999991059303
+          ],
+          [
+            "set-data:end",
+            27.599999994039536
+          ],
+          [
+            "adapter-Intl:start",
+            27.599999994039536
+          ],
+          [
+            "adapter-Intl:end",
+            31.899999991059303
+          ],
+          [
+            "adapter:return",
+            31.899999991059303
+          ],
+          [
+            "await-qualification",
+            31.899999991059303
+          ],
+          [
+            "predicate:callback",
+            41.5
+          ],
+          [
+            "qualifying:first:wall",
+            41.5
+          ],
+          [
+            "qualifying:first:raf",
+            25.1
+          ],
+          [
+            "qualifying:next:wall",
+            43.099999994039536
+          ],
+          [
+            "qualifying:next:raf",
+            41.7
+          ],
+          [
+            "verify:start",
+            43.099999994039536
+          ],
+          [
+            "verify:end",
+            46.29999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2999999970197678,
+            "responseEnd": 2.8999999910593033,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.599999994039536,
+            "responseEnd": 19.200000002980232,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.399999991059303,
+            "responseEnd": 20,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 10,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 22.599999991059306,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.600000008940697
+          ],
+          [
+            "import:start",
+            19.700000002980232
+          ],
+          [
+            "import:end",
+            23
+          ],
+          [
+            "construct:start",
+            23.100000008940697
+          ],
+          [
+            "construct:end",
+            27.100000008940697
+          ],
+          [
+            "adapter-controls:end",
+            27.100000008940697
+          ],
+          [
+            "set-data:start",
+            28
+          ],
+          [
+            "set-data:end",
+            28.900000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            28.900000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            33.5
+          ],
+          [
+            "adapter:return",
+            33.5
+          ],
+          [
+            "await-qualification",
+            33.5
+          ],
+          [
+            "predicate:callback",
+            43.20000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            43.29999999701977
+          ],
+          [
+            "qualifying:first:raf",
+            25.5
+          ],
+          [
+            "qualifying:next:wall",
+            46.6000000089407
+          ],
+          [
+            "qualifying:next:raf",
+            42.2
+          ],
+          [
+            "verify:start",
+            46.6000000089407
+          ],
+          [
+            "verify:end",
+            50.900000005960464
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5,
+            "responseEnd": 3.2000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19.799999997019768,
+            "responseEnd": 20.400000005960464,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 20.600000008940697,
+            "responseEnd": 21.299999997019768,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 11,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 27.199999997019766,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.700000002980232
+          ],
+          [
+            "engine-script:start",
+            19.700000002980232
+          ],
+          [
+            "import:start",
+            23.799999997019768
+          ],
+          [
+            "import:end",
+            24.5
+          ],
+          [
+            "construct:start",
+            24.700000002980232
+          ],
+          [
+            "construct:end",
+            27.399999991059303
+          ],
+          [
+            "set-data:start",
+            27.899999991059303
+          ],
+          [
+            "set-data:end",
+            36.3999999910593
+          ],
+          [
+            "adapter:return",
+            36.3999999910593
+          ],
+          [
+            "await-qualification",
+            36.3999999910593
+          ],
+          [
+            "predicate:callback",
+            60.70000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            60.70000000298023
+          ],
+          [
+            "qualifying:first:raf",
+            30.2
+          ],
+          [
+            "qualifying:next:wall",
+            62.79999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            46.9
+          ],
+          [
+            "verify:start",
+            62.79999999701977
+          ],
+          [
+            "verify:end",
+            70.79999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5,
+            "responseEnd": 3.2000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 20,
+            "responseEnd": 20.799999997019768,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 23.899999991059303,
+            "responseEnd": 24.299999997019768,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 11,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 33.19999999403954,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.900000005960464
+          ],
+          [
+            "import:start",
+            19
+          ],
+          [
+            "import:end",
+            22.299999997019768
+          ],
+          [
+            "construct:start",
+            22.299999997019768
+          ],
+          [
+            "construct:end",
+            25.900000005960464
+          ],
+          [
+            "adapter-controls:end",
+            26
+          ],
+          [
+            "set-data:start",
+            26.799999997019768
+          ],
+          [
+            "set-data:end",
+            27.900000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            27.900000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            32.20000000298023
+          ],
+          [
+            "adapter:return",
+            32.20000000298023
+          ],
+          [
+            "await-qualification",
+            32.20000000298023
+          ],
+          [
+            "predicate:callback",
+            42.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            43
+          ],
+          [
+            "qualifying:first:raf",
+            35.3
+          ],
+          [
+            "qualifying:next:wall",
+            52.70000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            52.1
+          ],
+          [
+            "verify:start",
+            52.70000000298023
+          ],
+          [
+            "verify:end",
+            56.20000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19.099999994039536,
+            "responseEnd": 19.700000002980232,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.900000005960464,
+            "responseEnd": 20.599999994039536,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 11,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 24.499999994039534,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.400000005960464
+          ],
+          [
+            "import:start",
+            18.400000005960464
+          ],
+          [
+            "import:end",
+            21.599999994039536
+          ],
+          [
+            "construct:start",
+            21.700000002980232
+          ],
+          [
+            "construct:end",
+            25.400000005960464
+          ],
+          [
+            "adapter-controls:end",
+            25.5
+          ],
+          [
+            "set-data:start",
+            26.299999997019768
+          ],
+          [
+            "set-data:end",
+            27.299999997019768
+          ],
+          [
+            "adapter-Intl:start",
+            27.299999997019768
+          ],
+          [
+            "adapter-Intl:end",
+            31.700000002980232
+          ],
+          [
+            "adapter:return",
+            31.700000002980232
+          ],
+          [
+            "await-qualification",
+            31.700000002980232
+          ],
+          [
+            "predicate:callback",
+            42.400000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            42.5
+          ],
+          [
+            "qualifying:first:raf",
+            26.266
+          ],
+          [
+            "qualifying:next:wall",
+            44.400000005960464
+          ],
+          [
+            "qualifying:next:raf",
+            42.9
+          ],
+          [
+            "verify:start",
+            44.400000005960464
+          ],
+          [
+            "verify:end",
+            47.79999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2999999970197678,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.599999994039536,
+            "responseEnd": 19.099999994039536,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.400000005960464,
+            "responseEnd": 19.900000005960464,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 12,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 18.600000005960467,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.599999994039536
+          ],
+          [
+            "import:start",
+            18.599999994039536
+          ],
+          [
+            "import:end",
+            21.69999998807907
+          ],
+          [
+            "construct:start",
+            21.69999998807907
+          ],
+          [
+            "construct:end",
+            25.5
+          ],
+          [
+            "adapter-controls:end",
+            25.599999994039536
+          ],
+          [
+            "set-data:start",
+            26.399999991059303
+          ],
+          [
+            "set-data:end",
+            27.299999997019768
+          ],
+          [
+            "adapter-Intl:start",
+            27.299999997019768
+          ],
+          [
+            "adapter-Intl:end",
+            31.69999998807907
+          ],
+          [
+            "adapter:return",
+            31.69999998807907
+          ],
+          [
+            "await-qualification",
+            31.69999998807907
+          ],
+          [
+            "predicate:callback",
+            40.3999999910593
+          ],
+          [
+            "qualifying:first:wall",
+            40.5
+          ],
+          [
+            "qualifying:first:raf",
+            20.566
+          ],
+          [
+            "qualifying:next:wall",
+            43.3999999910593
+          ],
+          [
+            "qualifying:next:raf",
+            37.2
+          ],
+          [
+            "verify:start",
+            43.3999999910593
+          ],
+          [
+            "verify:end",
+            47.599999994039536
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.0999999940395355,
+            "responseEnd": 2.699999988079071,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.69999998807907,
+            "responseEnd": 19.19999998807907,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.5,
+            "responseEnd": 20,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 12,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 23.99999999701977,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.700000002980232
+          ],
+          [
+            "import:start",
+            17.700000002980232
+          ],
+          [
+            "import:end",
+            20.799999997019768
+          ],
+          [
+            "construct:start",
+            20.899999991059303
+          ],
+          [
+            "construct:end",
+            24.599999994039536
+          ],
+          [
+            "adapter-controls:end",
+            24.700000002980232
+          ],
+          [
+            "set-data:start",
+            25.399999991059303
+          ],
+          [
+            "set-data:end",
+            26.399999991059303
+          ],
+          [
+            "adapter-Intl:start",
+            26.399999991059303
+          ],
+          [
+            "adapter-Intl:end",
+            30.799999997019768
+          ],
+          [
+            "adapter:return",
+            30.799999997019768
+          ],
+          [
+            "await-qualification",
+            30.799999997019768
+          ],
+          [
+            "predicate:callback",
+            40.29999999701977
+          ],
+          [
+            "qualifying:first:wall",
+            40.29999999701977
+          ],
+          [
+            "qualifying:first:raf",
+            25.066
+          ],
+          [
+            "qualifying:next:wall",
+            42.3999999910593
+          ],
+          [
+            "qualifying:next:raf",
+            41.7
+          ],
+          [
+            "verify:start",
+            42.3999999910593
+          ],
+          [
+            "verify:end",
+            45.79999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 17.899999991059303,
+            "responseEnd": 18.399999991059303,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.599999994039536,
+            "responseEnd": 19.299999997019768,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 12,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 33.599999994039536,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            20.400000005960464
+          ],
+          [
+            "engine-script:start",
+            20.400000005960464
+          ],
+          [
+            "import:start",
+            24.700000002980232
+          ],
+          [
+            "import:end",
+            25.600000008940697
+          ],
+          [
+            "construct:start",
+            25.600000008940697
+          ],
+          [
+            "construct:end",
+            28.200000002980232
+          ],
+          [
+            "set-data:start",
+            28.700000002980232
+          ],
+          [
+            "set-data:end",
+            37.20000000298023
+          ],
+          [
+            "adapter:return",
+            37.29999999701977
+          ],
+          [
+            "await-qualification",
+            37.29999999701977
+          ],
+          [
+            "predicate:callback",
+            63
+          ],
+          [
+            "qualifying:first:wall",
+            63.1000000089407
+          ],
+          [
+            "qualifying:first:raf",
+            37.3
+          ],
+          [
+            "qualifying:next:wall",
+            65.20000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            54
+          ],
+          [
+            "verify:start",
+            65.20000000298023
+          ],
+          [
+            "verify:end",
+            73.70000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.7000000029802322,
+            "responseEnd": 3.5,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 20.600000008940697,
+            "responseEnd": 21.5,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 24.799999997019768,
+            "responseEnd": 25.200000002980232,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 13,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 40.7000000089407,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.899999991059303
+          ],
+          [
+            "engine-script:start",
+            18.899999991059303
+          ],
+          [
+            "import:start",
+            22.799999997019768
+          ],
+          [
+            "import:end",
+            23.5
+          ],
+          [
+            "construct:start",
+            23.599999994039536
+          ],
+          [
+            "construct:end",
+            26.099999994039536
+          ],
+          [
+            "set-data:start",
+            26.69999998807907
+          ],
+          [
+            "set-data:end",
+            34.599999994039536
+          ],
+          [
+            "adapter:return",
+            34.599999994039536
+          ],
+          [
+            "await-qualification",
+            34.599999994039536
+          ],
+          [
+            "predicate:callback",
+            58.599999994039536
+          ],
+          [
+            "qualifying:first:wall",
+            58.69999998807907
+          ],
+          [
+            "qualifying:first:raf",
+            26.2
+          ],
+          [
+            "qualifying:next:wall",
+            60.8999999910593
+          ],
+          [
+            "qualifying:next:raf",
+            59.6
+          ],
+          [
+            "verify:start",
+            60.8999999910593
+          ],
+          [
+            "verify:end",
+            69.19999998807907
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.699999988079071,
+            "responseEnd": 3.3999999910593033,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 19.099999994039536,
+            "responseEnd": 19.899999991059303,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.799999997019768,
+            "responseEnd": 23.299999997019768,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 13,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 21.299999991059302,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.600000008940697
+          ],
+          [
+            "import:start",
+            17.700000002980232
+          ],
+          [
+            "import:end",
+            20.80000001192093
+          ],
+          [
+            "construct:start",
+            20.900000005960464
+          ],
+          [
+            "construct:end",
+            24.5
+          ],
+          [
+            "adapter-controls:end",
+            24.600000008940697
+          ],
+          [
+            "set-data:start",
+            25.30000001192093
+          ],
+          [
+            "set-data:end",
+            26.30000001192093
+          ],
+          [
+            "adapter-Intl:start",
+            26.30000001192093
+          ],
+          [
+            "adapter-Intl:end",
+            30.600000008940697
+          ],
+          [
+            "adapter:return",
+            30.600000008940697
+          ],
+          [
+            "await-qualification",
+            30.600000008940697
+          ],
+          [
+            "predicate:callback",
+            38.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            39
+          ],
+          [
+            "qualifying:first:raf",
+            22.3
+          ],
+          [
+            "qualifying:next:wall",
+            42.1000000089407
+          ],
+          [
+            "qualifying:next:raf",
+            38.9
+          ],
+          [
+            "verify:start",
+            42.1000000089407
+          ],
+          [
+            "verify:end",
+            45.900000005960464
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.800000011920929,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 17.900000005960464,
+            "responseEnd": 18.400000005960464,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.700000002980232,
+            "responseEnd": 19.200000002980232,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 13,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 23,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.5
+          ],
+          [
+            "import:start",
+            18.5
+          ],
+          [
+            "import:end",
+            21.899999991059303
+          ],
+          [
+            "construct:start",
+            21.899999991059303
+          ],
+          [
+            "construct:end",
+            25.5
+          ],
+          [
+            "adapter-controls:end",
+            25.599999994039536
+          ],
+          [
+            "set-data:start",
+            26.5
+          ],
+          [
+            "set-data:end",
+            27.700000002980232
+          ],
+          [
+            "adapter-Intl:start",
+            27.700000002980232
+          ],
+          [
+            "adapter-Intl:end",
+            32.29999999701977
+          ],
+          [
+            "adapter:return",
+            32.29999999701977
+          ],
+          [
+            "await-qualification",
+            32.29999999701977
+          ],
+          [
+            "predicate:callback",
+            41.5
+          ],
+          [
+            "qualifying:first:wall",
+            41.599999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            24.8
+          ],
+          [
+            "qualifying:next:wall",
+            45.29999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            41.5
+          ],
+          [
+            "verify:start",
+            45.29999999701977
+          ],
+          [
+            "verify:end",
+            48.8999999910593
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2999999970197678,
+            "responseEnd": 2.7999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.599999994039536,
+            "responseEnd": 19.200000002980232,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.399999991059303,
+            "responseEnd": 20,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 14,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 39.10000000596047,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.099999994039536
+          ],
+          [
+            "engine-script:start",
+            19.099999994039536
+          ],
+          [
+            "import:start",
+            22.899999991059303
+          ],
+          [
+            "import:end",
+            23.69999998807907
+          ],
+          [
+            "construct:start",
+            23.799999997019768
+          ],
+          [
+            "construct:end",
+            26.299999997019768
+          ],
+          [
+            "set-data:start",
+            26.899999991059303
+          ],
+          [
+            "set-data:end",
+            34.8999999910593
+          ],
+          [
+            "adapter:return",
+            34.8999999910593
+          ],
+          [
+            "await-qualification",
+            34.8999999910593
+          ],
+          [
+            "predicate:callback",
+            59.3999999910593
+          ],
+          [
+            "qualifying:first:wall",
+            59.5
+          ],
+          [
+            "qualifying:first:raf",
+            24.866
+          ],
+          [
+            "qualifying:next:wall",
+            61.79999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            58.2
+          ],
+          [
+            "verify:start",
+            61.79999999701977
+          ],
+          [
+            "verify:end",
+            70.09999999403954
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 3.199999988079071,
+            "responseEnd": 3.8999999910593033,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 19.399999991059303,
+            "responseEnd": 20.299999997019768,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 23,
+            "responseEnd": 23.399999991059303,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 14,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 19.200000002980232,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.799999997019768
+          ],
+          [
+            "import:start",
+            18.799999997019768
+          ],
+          [
+            "import:end",
+            21.900000005960464
+          ],
+          [
+            "construct:start",
+            22
+          ],
+          [
+            "construct:end",
+            26.099999994039536
+          ],
+          [
+            "adapter-controls:end",
+            26.200000002980232
+          ],
+          [
+            "set-data:start",
+            27
+          ],
+          [
+            "set-data:end",
+            27.900000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            27.900000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            32.29999999701977
+          ],
+          [
+            "adapter:return",
+            32.29999999701977
+          ],
+          [
+            "await-qualification",
+            32.29999999701977
+          ],
+          [
+            "predicate:callback",
+            41.099999994039536
+          ],
+          [
+            "qualifying:first:wall",
+            41.099999994039536
+          ],
+          [
+            "qualifying:first:raf",
+            21.266
+          ],
+          [
+            "qualifying:next:wall",
+            44.099999994039536
+          ],
+          [
+            "qualifying:next:raf",
+            38
+          ],
+          [
+            "verify:start",
+            44.099999994039536
+          ],
+          [
+            "verify:end",
+            48.599999994039536
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5,
+            "responseEnd": 3.0999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19,
+            "responseEnd": 19.5,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.799999997019768,
+            "responseEnd": 20.400000005960464,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 14,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 25.199999997019766,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.700000002980232
+          ],
+          [
+            "import:start",
+            17.700000002980232
+          ],
+          [
+            "import:end",
+            20.700000002980232
+          ],
+          [
+            "construct:start",
+            20.700000002980232
+          ],
+          [
+            "construct:end",
+            24.700000002980232
+          ],
+          [
+            "adapter-controls:end",
+            24.799999997019768
+          ],
+          [
+            "set-data:start",
+            25.600000008940697
+          ],
+          [
+            "set-data:end",
+            26.5
+          ],
+          [
+            "adapter-Intl:start",
+            26.5
+          ],
+          [
+            "adapter-Intl:end",
+            31.100000008940697
+          ],
+          [
+            "adapter:return",
+            31.100000008940697
+          ],
+          [
+            "await-qualification",
+            31.100000008940697
+          ],
+          [
+            "predicate:callback",
+            40.5
+          ],
+          [
+            "qualifying:first:wall",
+            40.5
+          ],
+          [
+            "qualifying:first:raf",
+            26.2
+          ],
+          [
+            "qualifying:next:wall",
+            43.29999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            42.9
+          ],
+          [
+            "verify:start",
+            43.29999999701977
+          ],
+          [
+            "verify:end",
+            46.70000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7000000029802322,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 17.799999997019768,
+            "responseEnd": 18.299999997019768,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.600000008940697,
+            "responseEnd": 19.100000008940697,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 15,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 24.900000002980235,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.799999997019768
+          ],
+          [
+            "import:start",
+            17.799999997019768
+          ],
+          [
+            "import:end",
+            20.900000005960464
+          ],
+          [
+            "construct:start",
+            21
+          ],
+          [
+            "construct:end",
+            24.5
+          ],
+          [
+            "adapter-controls:end",
+            24.5
+          ],
+          [
+            "set-data:start",
+            25.299999997019768
+          ],
+          [
+            "set-data:end",
+            26.200000002980232
+          ],
+          [
+            "adapter-Intl:start",
+            26.200000002980232
+          ],
+          [
+            "adapter-Intl:end",
+            30.5
+          ],
+          [
+            "adapter:return",
+            30.5
+          ],
+          [
+            "await-qualification",
+            30.5
+          ],
+          [
+            "predicate:callback",
+            39.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            40
+          ],
+          [
+            "qualifying:first:raf",
+            26
+          ],
+          [
+            "qualifying:next:wall",
+            43.29999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            42.7
+          ],
+          [
+            "verify:start",
+            43.29999999701977
+          ],
+          [
+            "verify:end",
+            47
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.2000000029802322,
+            "responseEnd": 2.7999999970197678,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18,
+            "responseEnd": 18.5,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.700000002980232,
+            "responseEnd": 19.299999997019768,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 15,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 21.900000005960464,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.599999994039536
+          ],
+          [
+            "import:start",
+            17.599999994039536
+          ],
+          [
+            "import:end",
+            20.700000002980232
+          ],
+          [
+            "construct:start",
+            20.700000002980232
+          ],
+          [
+            "construct:end",
+            24.400000005960464
+          ],
+          [
+            "adapter-controls:end",
+            24.5
+          ],
+          [
+            "set-data:start",
+            25.299999997019768
+          ],
+          [
+            "set-data:end",
+            26.5
+          ],
+          [
+            "adapter-Intl:start",
+            26.5
+          ],
+          [
+            "adapter-Intl:end",
+            30.900000005960464
+          ],
+          [
+            "adapter:return",
+            30.900000005960464
+          ],
+          [
+            "await-qualification",
+            30.900000005960464
+          ],
+          [
+            "predicate:callback",
+            41.400000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            41.70000000298023
+          ],
+          [
+            "qualifying:first:raf",
+            22.8
+          ],
+          [
+            "qualifying:next:wall",
+            45
+          ],
+          [
+            "qualifying:next:raf",
+            39.5
+          ],
+          [
+            "verify:start",
+            45
+          ],
+          [
+            "verify:end",
+            49.20000000298023
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.4000000059604645,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 17.700000002980232,
+            "responseEnd": 18.299999997019768,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.599999994039536,
+            "responseEnd": 19.099999994039536,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 15,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 34.9,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            20
+          ],
+          [
+            "engine-script:start",
+            20
+          ],
+          [
+            "import:start",
+            24.099999994039536
+          ],
+          [
+            "import:end",
+            24.700000002980232
+          ],
+          [
+            "construct:start",
+            24.799999997019768
+          ],
+          [
+            "construct:end",
+            28.299999997019768
+          ],
+          [
+            "set-data:start",
+            28.700000002980232
+          ],
+          [
+            "set-data:end",
+            36.8999999910593
+          ],
+          [
+            "adapter:return",
+            36.8999999910593
+          ],
+          [
+            "await-qualification",
+            36.8999999910593
+          ],
+          [
+            "predicate:callback",
+            63.20000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            63.3999999910593
+          ],
+          [
+            "qualifying:first:raf",
+            38.2
+          ],
+          [
+            "qualifying:next:wall",
+            65.3999999910593
+          ],
+          [
+            "qualifying:next:raf",
+            54.9
+          ],
+          [
+            "verify:start",
+            65.3999999910593
+          ],
+          [
+            "verify:end",
+            73.3999999910593
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5999999940395355,
+            "responseEnd": 3.5999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 20.299999997019768,
+            "responseEnd": 21.099999994039536,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 24.099999994039536,
+            "responseEnd": 24.599999994039536,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 16,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 31.700000002980232,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.799999997019768
+          ],
+          [
+            "import:start",
+            19.799999997019768
+          ],
+          [
+            "import:end",
+            23.200000002980232
+          ],
+          [
+            "construct:start",
+            23.200000002980232
+          ],
+          [
+            "construct:end",
+            27.200000002980232
+          ],
+          [
+            "adapter-controls:end",
+            27.299999997019768
+          ],
+          [
+            "set-data:start",
+            28.099999994039536
+          ],
+          [
+            "set-data:end",
+            29.099999994039536
+          ],
+          [
+            "adapter-Intl:start",
+            29.099999994039536
+          ],
+          [
+            "adapter-Intl:end",
+            33.3999999910593
+          ],
+          [
+            "adapter:return",
+            33.5
+          ],
+          [
+            "await-qualification",
+            33.5
+          ],
+          [
+            "predicate:callback",
+            43.8999999910593
+          ],
+          [
+            "qualifying:first:wall",
+            44
+          ],
+          [
+            "qualifying:first:raf",
+            34.8
+          ],
+          [
+            "qualifying:next:wall",
+            52
+          ],
+          [
+            "qualifying:next:raf",
+            51.5
+          ],
+          [
+            "verify:start",
+            52
+          ],
+          [
+            "verify:end",
+            55.29999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.0999999940395355,
+            "responseEnd": 2.5999999940395355,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 20,
+            "responseEnd": 20.700000002980232,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 21,
+            "responseEnd": 21.599999994039536,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 16,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 29.400000005960464,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.599999994039536
+          ],
+          [
+            "engine-script:start",
+            18.599999994039536
+          ],
+          [
+            "import:start",
+            22.599999994039536
+          ],
+          [
+            "import:end",
+            23.5
+          ],
+          [
+            "construct:start",
+            23.599999994039536
+          ],
+          [
+            "construct:end",
+            26.19999998807907
+          ],
+          [
+            "set-data:start",
+            26.599999994039536
+          ],
+          [
+            "set-data:end",
+            35.79999999701977
+          ],
+          [
+            "adapter:return",
+            35.79999999701977
+          ],
+          [
+            "await-qualification",
+            35.79999999701977
+          ],
+          [
+            "predicate:callback",
+            61.79999999701977
+          ],
+          [
+            "qualifying:first:wall",
+            61.8999999910593
+          ],
+          [
+            "qualifying:first:raf",
+            31.3
+          ],
+          [
+            "qualifying:next:wall",
+            64.59999999403954
+          ],
+          [
+            "qualifying:next:raf",
+            48
+          ],
+          [
+            "verify:start",
+            64.59999999403954
+          ],
+          [
+            "verify:end",
+            73.29999999701977
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.199999988079071,
+            "responseEnd": 2.8999999910593033,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.799999997019768,
+            "responseEnd": 19.799999997019768,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.69999998807907,
+            "responseEnd": 23.19999998807907,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 16,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 19.199999994039537,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.400000005960464
+          ],
+          [
+            "import:start",
+            18.400000005960464
+          ],
+          [
+            "import:end",
+            21.600000008940697
+          ],
+          [
+            "construct:start",
+            21.700000002980232
+          ],
+          [
+            "construct:end",
+            25.600000008940697
+          ],
+          [
+            "adapter-controls:end",
+            25.80000001192093
+          ],
+          [
+            "set-data:start",
+            26.5
+          ],
+          [
+            "set-data:end",
+            27.5
+          ],
+          [
+            "adapter-Intl:start",
+            27.5
+          ],
+          [
+            "adapter-Intl:end",
+            32.1000000089407
+          ],
+          [
+            "adapter:return",
+            32.20000000298023
+          ],
+          [
+            "await-qualification",
+            32.20000000298023
+          ],
+          [
+            "predicate:callback",
+            41.5
+          ],
+          [
+            "qualifying:first:wall",
+            41.70000000298023
+          ],
+          [
+            "qualifying:first:raf",
+            20.9
+          ],
+          [
+            "qualifying:next:wall",
+            44.900000005960464
+          ],
+          [
+            "qualifying:next:raf",
+            37.6
+          ],
+          [
+            "verify:start",
+            44.900000005960464
+          ],
+          [
+            "verify:end",
+            48.80000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.4000000059604645,
+            "responseEnd": 3,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.5,
+            "responseEnd": 19.100000008940697,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.30000001192093,
+            "responseEnd": 19.900000005960464,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 17,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 19.099999994039536,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.900000005960464
+          ],
+          [
+            "import:start",
+            18.900000005960464
+          ],
+          [
+            "import:end",
+            22.100000008940697
+          ],
+          [
+            "construct:start",
+            22.200000002980232
+          ],
+          [
+            "construct:end",
+            26.100000008940697
+          ],
+          [
+            "adapter-controls:end",
+            26.200000002980232
+          ],
+          [
+            "set-data:start",
+            27.100000008940697
+          ],
+          [
+            "set-data:end",
+            28.100000008940697
+          ],
+          [
+            "adapter-Intl:start",
+            28.100000008940697
+          ],
+          [
+            "adapter-Intl:end",
+            32.900000005960464
+          ],
+          [
+            "adapter:return",
+            32.900000005960464
+          ],
+          [
+            "await-qualification",
+            32.900000005960464
+          ],
+          [
+            "predicate:callback",
+            42.70000000298023
+          ],
+          [
+            "qualifying:first:wall",
+            43.1000000089407
+          ],
+          [
+            "qualifying:first:raf",
+            21.266
+          ],
+          [
+            "qualifying:next:wall",
+            46.29999999701977
+          ],
+          [
+            "qualifying:next:raf",
+            38
+          ],
+          [
+            "verify:start",
+            46.29999999701977
+          ],
+          [
+            "verify:end",
+            50.400000005960464
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.4000000059604645,
+            "responseEnd": 2.9000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 19.100000008940697,
+            "responseEnd": 19.5,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.799999997019768,
+            "responseEnd": 20.400000005960464,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    },
+    {
+      "round": 17,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 26.1999999910593,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18.600000008940697
+          ],
+          [
+            "import:start",
+            18.600000008940697
+          ],
+          [
+            "import:end",
+            22
+          ],
+          [
+            "construct:start",
+            22.100000008940697
+          ],
+          [
+            "construct:end",
+            26.100000008940697
+          ],
+          [
+            "adapter-controls:end",
+            26.299999997019768
+          ],
+          [
+            "set-data:start",
+            27.200000002980232
+          ],
+          [
+            "set-data:end",
+            28.200000002980232
+          ],
+          [
+            "adapter-Intl:start",
+            28.200000002980232
+          ],
+          [
+            "adapter-Intl:end",
+            32.6000000089407
+          ],
+          [
+            "adapter:return",
+            32.6000000089407
+          ],
+          [
+            "await-qualification",
+            32.6000000089407
+          ],
+          [
+            "predicate:callback",
+            42.400000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            42.5
+          ],
+          [
+            "qualifying:first:raf",
+            28.066
+          ],
+          [
+            "qualifying:next:wall",
+            45.5
+          ],
+          [
+            "qualifying:next:raf",
+            44.8
+          ],
+          [
+            "verify:start",
+            45.5
+          ],
+          [
+            "verify:end",
+            49
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.7999999970197678,
+            "responseEnd": 3.4000000059604645,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.799999997019768,
+            "responseEnd": 19.400000005960464,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 19.600000008940697,
+            "responseEnd": 20.299999997019768,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 17,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 35.19999999403954,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.900000005960464
+          ],
+          [
+            "engine-script:start",
+            17.900000005960464
+          ],
+          [
+            "import:start",
+            22.100000008940697
+          ],
+          [
+            "import:end",
+            22.80000001192093
+          ],
+          [
+            "construct:start",
+            22.900000005960464
+          ],
+          [
+            "construct:end",
+            25.30000001192093
+          ],
+          [
+            "set-data:start",
+            25.80000001192093
+          ],
+          [
+            "set-data:end",
+            33.5
+          ],
+          [
+            "adapter:return",
+            33.5
+          ],
+          [
+            "await-qualification",
+            33.5
+          ],
+          [
+            "predicate:callback",
+            61.400000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            61.5
+          ],
+          [
+            "qualifying:first:raf",
+            36.5
+          ],
+          [
+            "qualifying:next:wall",
+            63.80000001192093
+          ],
+          [
+            "qualifying:next:raf",
+            53.1
+          ],
+          [
+            "verify:start",
+            63.80000001192093
+          ],
+          [
+            "verify:end",
+            72.40000000596046
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2,
+            "responseEnd": 2.6000000089406967,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.200000002980232,
+            "responseEnd": 19,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22.200000002980232,
+            "responseEnd": 22.600000008940697,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 18,
+      "variant": "previous",
+      "errors": [],
+      "mount": {
+        "ms": 26.899999994039533,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            19.900000005960464
+          ],
+          [
+            "import:start",
+            19.900000005960464
+          ],
+          [
+            "import:end",
+            22.900000005960464
+          ],
+          [
+            "construct:start",
+            23
+          ],
+          [
+            "construct:end",
+            26.700000002980232
+          ],
+          [
+            "adapter-controls:end",
+            26.700000002980232
+          ],
+          [
+            "set-data:start",
+            27.400000005960464
+          ],
+          [
+            "set-data:end",
+            28.400000005960464
+          ],
+          [
+            "adapter-Intl:start",
+            28.400000005960464
+          ],
+          [
+            "adapter-Intl:end",
+            32.80000001192093
+          ],
+          [
+            "adapter:return",
+            32.80000001192093
+          ],
+          [
+            "await-qualification",
+            32.80000001192093
+          ],
+          [
+            "predicate:callback",
+            43.1000000089407
+          ],
+          [
+            "qualifying:first:wall",
+            43.1000000089407
+          ],
+          [
+            "qualifying:first:raf",
+            30.066
+          ],
+          [
+            "qualifying:next:wall",
+            47.70000000298023
+          ],
+          [
+            "qualifying:next:raf",
+            46.8
+          ],
+          [
+            "verify:start",
+            47.70000000298023
+          ],
+          [
+            "verify:end",
+            50.80000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.5,
+            "responseEnd": 3,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 20.100000008940697,
+            "responseEnd": 20.600000008940697,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 20.80000001192093,
+            "responseEnd": 21.30000001192093,
+            "transferSize": 44589,
+            "encodedBodySize": 44289
+          }
+        ]
+      }
+    },
+    {
+      "round": 18,
+      "variant": "lwc",
+      "errors": [],
+      "mount": {
+        "ms": 39.1,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          10170,
+          11050
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            18
+          ],
+          [
+            "engine-script:start",
+            18
+          ],
+          [
+            "import:start",
+            21.900000005960464
+          ],
+          [
+            "import:end",
+            22.600000008940697
+          ],
+          [
+            "construct:start",
+            22.700000002980232
+          ],
+          [
+            "construct:end",
+            25.200000002980232
+          ],
+          [
+            "set-data:start",
+            25.600000008940697
+          ],
+          [
+            "set-data:end",
+            33.5
+          ],
+          [
+            "adapter:return",
+            33.5
+          ],
+          [
+            "await-qualification",
+            33.5
+          ],
+          [
+            "predicate:callback",
+            56.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            57
+          ],
+          [
+            "qualifying:first:raf",
+            23.766
+          ],
+          [
+            "qualifying:next:wall",
+            59.30000001192093
+          ],
+          [
+            "qualifying:next:raf",
+            57.1
+          ],
+          [
+            "verify:start",
+            59.30000001192093
+          ],
+          [
+            "verify:end",
+            67.80000001192093
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.1000000089406967,
+            "responseEnd": 2.5,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/lwc/standalone.js",
+            "start": 18.30000001192093,
+            "responseEnd": 19.100000008940697,
+            "transferSize": 62767,
+            "encodedBodySize": 62467
+          },
+          {
+            "path": "/lwc-adapter.mjs",
+            "start": 22,
+            "responseEnd": 22.400000005960464,
+            "transferSize": 1406,
+            "encodedBodySize": 1106
+          }
+        ]
+      }
+    },
+    {
+      "round": 18,
+      "variant": "candidate",
+      "errors": [],
+      "mount": {
+        "ms": 18.199999994039537,
+        "range": {
+          "from": 9884,
+          "to": 9999
+        },
+        "plotWidth": 928,
+        "size": [
+          1000,
+          480
+        ],
+        "pixelCounts": [
+          5963,
+          6053
+        ],
+        "initial": {
+          "time": 1760599980000,
+          "open": 213.9,
+          "high": 214.92,
+          "low": 213.66,
+          "close": 214.3,
+          "volume": 242
+        }
+      },
+      "status": "ok",
+      "diagnostics": {
+        "phases": [
+          [
+            "mount",
+            17.900000005960464
+          ],
+          [
+            "import:start",
+            17.900000005960464
+          ],
+          [
+            "import:end",
+            21
+          ],
+          [
+            "construct:start",
+            21
+          ],
+          [
+            "construct:end",
+            25
+          ],
+          [
+            "adapter-controls:end",
+            25.200000002980232
+          ],
+          [
+            "set-data:start",
+            25.900000005960464
+          ],
+          [
+            "set-data:end",
+            26.80000001192093
+          ],
+          [
+            "adapter-Intl:start",
+            26.80000001192093
+          ],
+          [
+            "adapter-Intl:end",
+            31.100000008940697
+          ],
+          [
+            "adapter:return",
+            31.200000002980232
+          ],
+          [
+            "await-qualification",
+            31.200000002980232
+          ],
+          [
+            "predicate:callback",
+            39.900000005960464
+          ],
+          [
+            "qualifying:first:wall",
+            40
+          ],
+          [
+            "qualifying:first:raf",
+            19.5
+          ],
+          [
+            "qualifying:next:wall",
+            43.1000000089407
+          ],
+          [
+            "qualifying:next:raf",
+            36.1
+          ],
+          [
+            "verify:start",
+            43.1000000089407
+          ],
+          [
+            "verify:end",
+            47.6000000089407
+          ]
+        ],
+        "canvas": null,
+        "resources": [
+          {
+            "path": "/browser.mjs",
+            "start": 2.1000000089406967,
+            "responseEnd": 2.6000000089406967,
+            "transferSize": 2958,
+            "encodedBodySize": 2658
+          },
+          {
+            "path": "/direct-adapter.mjs",
+            "start": 18.100000008940697,
+            "responseEnd": 18.600000008940697,
+            "transferSize": 1329,
+            "encodedBodySize": 1029
+          },
+          {
+            "path": "/lumen/direct.mjs",
+            "start": 18.900000005960464,
+            "responseEnd": 19.400000005960464,
+            "transferSize": 44723,
+            "encodedBodySize": 44423
+          }
+        ]
+      }
+    }
+  ]
+}

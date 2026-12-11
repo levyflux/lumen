@@ -1,0 +1,6 @@
+// Historical values only. Keys, URLs and vendor raw responses never enter cache.
+export function createHistoryCache({indexedDB=globalThis.indexedDB,now=Date.now}={}){
+ let opening;const memory=new Map();
+ async function db(){if(!indexedDB)return null;return opening??=new Promise(resolve=>{try{const req=indexedDB.open('lumen.market-history.v1',1);req.onupgradeneeded=()=>req.result.createObjectStore('history');req.onsuccess=()=>resolve(req.result);req.onerror=req.onblocked=()=>resolve(null);}catch{resolve(null);}});}
+ return {async get(key){const database=await db();let r=memory.get(key);if(database)r=await new Promise(resolve=>{try{const req=database.transaction('history').objectStore('history').get(key);req.onsuccess=()=>resolve(req.result);req.onerror=()=>resolve(null);}catch{resolve(null);}});return r&&r.expires>now()?structuredClone(r.value):null;},async put(key,value,ttl=300000){const row={expires:now()+ttl,value:structuredClone(value)};memory.delete(key);memory.set(key,row);while(memory.size>16)memory.delete(memory.keys().next().value);const database=await db();if(database)await new Promise(resolve=>{try{const tx=database.transaction('history','readwrite');tx.objectStore('history').put(row,key);tx.oncomplete=tx.onerror=tx.onabort=()=>resolve();}catch{resolve();}});},async close(){const database=await db();database?.close();memory.clear();}};
+}

@@ -1,0 +1,12 @@
+const grid=(id,name,rows,cols,areas)=>({id,name,rows,cols,areas:areas||Array.from({length:rows},(_,r)=>Array.from({length:cols},(_,c)=>r*cols+c))});
+export const LAYOUT_PRESETS=[grid('1','1 图',1,1),grid('2','2 列',1,2),grid('2-rows','2 行',2,1),grid('3-cols','3 列',1,3),grid('3-rows','3 行',3,1),grid('3-left','3 · 左大',2,2,[[0,1],[0,2]]),grid('3-right','3 · 右大',2,2,[[1,0],[2,0]]),grid('3-top','3 · 上大',2,2,[[0,0],[1,2]]),grid('3-bottom','3 · 下大',2,2,[[1,2],[0,0]]),grid('4','4 · 2×2',2,2),grid('4-cols','4 列',1,4),grid('4-rows','4 行',4,1),grid('4-left','4 · 左大',3,2,[[0,1],[0,2],[0,3]]),grid('4-top','4 · 上大',2,3,[[0,0,0],[1,2,3]]),grid('6','6 · 3×2',2,3),grid('8','8 · 4×2',2,4),grid('16','16 · 4×4',4,4)];
+export function layoutPreset(id){const p=LAYOUT_PRESETS.find(p=>p.id===String(id));if(!p)throw RangeError('Unknown layout preset');return structuredClone(p);}
+export const paneCount=p=>new Set(p.areas.flat()).size;
+export function splitWeights(values,count){
+ if(!Array.isArray(values)||values.length!==count||values.some(v=>!Number.isFinite(v)||v<.05||v>100))values=Array(count).fill(1);
+ let total=values.reduce((a,b)=>a+b,0);if(values.some(v=>v/total<.05)){values=Array(count).fill(1);total=count;}const result=values.map(v=>Math.round(v/total*1e6)/1e6);
+ result[count-1]=Math.round((1-result.slice(0,-1).reduce((a,b)=>a+b,0))*1e6)/1e6;
+ return result;
+}
+export const visiblePaneIndices=(count,{mobile=false,active=0,maximized=null}={})=>mobile||maximized!==null?[Math.max(0,Math.min(count-1,maximized??active))]:Array.from({length:count},(_,i)=>i);
+export function checkedDescriptor(value){if(!value||!Number.isInteger(value.rows)||!Number.isInteger(value.cols)||value.rows<1||value.rows>16||value.cols<1||value.cols>16||!Array.isArray(value.areas)||value.areas.length!==value.rows||value.areas.some(r=>!Array.isArray(r)||r.length!==value.cols||r.some(v=>!Number.isInteger(v)||v<0||v>15)))throw TypeError('Invalid layout grid');const count=paneCount(value);if(count>16||Math.max(...value.areas.flat())!==count-1)throw TypeError('Pane indices must be contiguous0…15');for(let n=0;n<count;n++){const cells=value.areas.flatMap((r,y)=>r.flatMap((v,x)=>v===n?[[x,y]]:[])),xs=cells.map(c=>c[0]),ys=cells.map(c=>c[1]);if((Math.max(...xs)-Math.min(...xs)+1)*(Math.max(...ys)-Math.min(...ys)+1)!==cells.length)throw TypeError('Each grid area must be a rectangle');}return {id:typeof value.id==='string'?value.id.slice(0,50):'custom',name:typeof value.name==='string'?value.name.slice(0,80):'Custom',rows:value.rows,cols:value.cols,areas:value.areas.map(r=>r.slice())};}
