@@ -30,7 +30,7 @@
 - **轻量启动。** 直接嵌入时，首张图表加载约 39.6 KB 的 JavaScript（gzip 压缩后），在浏览器内绘制 K 线，无需 iframe。独立页面另行内嵌一个小型 Rust/WASM 模块，用于将短周期 K 线聚合为长周期 K 线。
 - **彻底开源，极致自定义。** MIT 协议全源码自主可控，没有闭源黑盒、强制 Logo 或接口限制。主题样式、多窗格布局、自定义 Canvas 叠加层、指标插件与 Lumen Script 脚本（可导入 Pine Script® 语法子集）都能按自己产品流深度定制。
 - **原生覆盖交易与链上场景。** 接入任意自有 OHLCV 数据流，在同一条时间轴上结合 100 个内置指标、钱包逐笔成交标记、资金流副图、画线、K 线回放、本地回测与模拟下单。
-- **AI 原生操控能力。** 内置有类型定义的 JSON 命令接口（`chart.exec()`）、跨窗口 `agentBridge` 与本地 CLI 中继，让 AI Agent 开箱即能读取盘面状态、叠加指标、画线预警、跑回测并截图。
+- **AI 原生操控能力。** 内置有类型定义的 JSON 命令接口（`chart.exec()`）、跨窗口 `agentBridge`、本地 CLI 中继，以及供 Claude 等 MCP 客户端使用的 MCP server，让 AI Agent 开箱即能读取盘面状态、叠加指标、画线预警、跑回测并截图。
 
 <a id="gallery"></a>
 
@@ -168,6 +168,7 @@ npm ci && npm run build && npm test && npm start
 | 页面 JavaScript | 对直接挂载的图表、`Chart` 或已连接的 `<lumen-chart>` 调用 `chart.exec(command)`。旧版 iframe SDK 有独立的数据接口。 |
 | 另一个窗口 | 挂载时启用 `agentBridge: {id: 'agent-chart', origin: [location.origin], readOnly: true}`。向图表窗口发送包含 `type: 'lumen:agent'`、`chart: 'agent-chart'`、请求 `id` 和 `command` 的消息，指定精确目标源。用消息来源、源地址、图表 ID 和请求 ID 匹配回复。 |
 | 本机 CLI | 运行 `npm run example:agent`，打开并保持[示例页面](http://127.0.0.1:4180/)。本机 HTTP/SSE 中继把 CLI 命令转给该页面。 |
+| MCP 客户端（Claude Code、Claude Desktop、Cursor） | 把 `node <项目目录>/examples/agent/mcp.mjs` 注册为 stdio MCP server，再打开[示例页面](http://127.0.0.1:4180/)。工具：`chart_list_commands`、`chart_get_state`、`chart_exec`、`chart_screenshot`。默认只读，设置 `LUMEN_AGENT_ALLOW_WRITES=1` 才允许修改。[配置方法](examples/agent/README.md#mcp-server) |
 | Playwright | 在 [Agent 示例页](http://127.0.0.1:4173/examples/agent/)等到 `window.demoReady` 完成，再调用 `page.evaluate(() => window.chart.exec({cmd:'getState'}))`。该示例显式公开了图表实例。[浏览器夹具](tools/agent-browser.mjs) |
 
 <details>

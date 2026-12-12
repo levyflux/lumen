@@ -30,7 +30,7 @@ Recorded ETH/USDC bars and synthetic wallet fills in the local demo. [Desktop vi
 - **Fast, lightweight startup.** The direct embed loads about 39.6 KB of gzipped JavaScript for the first chart. It draws candles in the browser without an iframe. The standalone page embeds a small Rust/WASM module for aggregating bars.
 - **100% customizable, zero vendor lock-in.** MIT-licensed full source code you actually own. Customize themes, multi-pane layouts, canvas overlays, custom indicators, plugins, and Lumen Script (which imports a subset of Pine Script® syntax) without fighting a closed-source iframe or watermark.
 - **Built for real trading & on-chain workflows.** Stream your own OHLCV data, inspect wallet fills and wallet-flow panes alongside 100 built-in indicators, draw levels, replay bars, run local backtests, or place paper orders—all in one surface.
-- **AI-native chart control.** Drive the chart programmatically with typed JSON commands (`chart.exec()`), cross-window `agentBridge`, or a local CLI relay—so AI agents can read state, add indicators, draw levels, run backtests, and capture screenshots out of the box.
+- **AI-native chart control.** Drive the chart programmatically with typed JSON commands (`chart.exec()`), cross-window `agentBridge`, a local CLI relay, or an MCP server for Claude and other MCP clients—so AI agents can read state, add indicators, draw levels, run backtests, and capture screenshots out of the box.
 
 <a id="gallery"></a>
 
@@ -168,6 +168,7 @@ The chart accepts JSON commands and returns `{ok:true,data}` or `{ok:false,error
 | Page JavaScript | Call `chart.exec(command)` on a direct mount, a `Chart` or a connected `<lumen-chart>`. The legacy iframe SDK exposes a separate data API. |
 | Another window | Opt in at mount with `agentBridge: {id: 'agent-chart', origin: [location.origin], readOnly: true}`. Send the chart window a message with `type: 'lumen:agent'`, `chart: 'agent-chart'`, a request `id` and a `command`. Set the exact target origin. Match the reply by source, origin, chart and request ID. |
 | Local CLI | Start `npm run example:agent` and leave [the example page](http://127.0.0.1:4180/) open. A loopback HTTP/SSE relay forwards CLI commands to that page. |
+| MCP client (Claude Code, Claude Desktop, Cursor) | Register `node <checkout>/examples/agent/mcp.mjs` as a stdio MCP server, then open [the example page](http://127.0.0.1:4180/). Tools: `chart_list_commands`, `chart_get_state`, `chart_exec`, `chart_screenshot`. Read-only unless `LUMEN_AGENT_ALLOW_WRITES=1`. [Setup](examples/agent/README.md#mcp-server) |
 | Playwright | On the [agent example](http://127.0.0.1:4173/examples/agent/), wait for `window.demoReady`, then use `page.evaluate(() => window.chart.exec({cmd:'getState'}))`. The example exposes that instance explicitly. [Browser fixture](tools/agent-browser.mjs) |
 
 <details>
