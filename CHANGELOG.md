@@ -3,6 +3,7 @@
 ## 0.7.1
 
 - Export `./package.json` so tools can read `lumen-ohlcv/package.json` without `ERR_PACKAGE_PATH_NOT_EXPORTED`.
+- README: add an AI-assistant prompt for adding Lumen to a project from npm, and limit the build prompt to building from source.
 
 ## 0.7.0
 
