@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.7.0](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
+[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.7.1](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -110,6 +110,13 @@ Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. Th
 npm i lumen-ohlcv
 ```
 
+<details>
+<summary>Prompt for adding Lumen with Cursor, Codex or Claude Code</summary>
+
+> Add the npm package `lumen-ohlcv` to this project with its package manager. Import `{ Chart }` from `lumen-ohlcv/chart` and mount it in the component I name, with an explicit `height` and an `intervalMs` that matches my candle interval. Convert my OHLCV data to `{time, open, high, low, close, volume}` with `time` as integer Unix milliseconds (UTC), sorted ascending with unique timestamps, and pass it to `chart.setData(bars, symbol)`. Await `chart.ready` before calling other chart methods. For live data, call `chart.update(bar)` to replace the last bar or append a newer one. Call `chart.destroy()` when the component unmounts. Use only APIs documented in https://github.com/levyflux/lumen/blob/main/docs/api.md. Run the project's build and tests, then list the files you changed and any step that failed with its error.
+
+</details>
+
 **Open the workspace.** From a built checkout, run `npm start` and open [the standalone chart](http://127.0.0.1:4173/dist/index.html) or [the recorded demo](http://127.0.0.1:4173/examples/demo/). On a fresh clone, follow [Build & run](#build) first.
 
 **Try quick search.** Click the magnifying glass or press `⌘K` or `Ctrl+K` with the chart focused. Type `EMA 50` and press Enter to add the moving average. In the standalone chart, search for `Orbit` to jump to a sample trade. Use `Alt+Enter` to hide or restore the lower panes. Drag the standalone chart’s history strip to move through earlier bars without changing zoom.
@@ -150,7 +157,7 @@ npm ci && npm run build && npm test && npm start
 
 ### Build prompt for Cursor, Codex or Claude Code
 
-> Clone https://github.com/levyflux/lumen locally. Check Node, Python, Cargo and the Rust target. If wasm32-unknown-unknown is missing, install it with rustup. Run the locked install, build and tests above. Start the preview and give me the workspace URL and test result. Embed a chart in my page using the existing `lumen-ohlcv/chart` entry and my OHLCV data. Use the current dependencies and keep `dist/` out of commits. If a step fails, report the command and its error.
+> Clone https://github.com/levyflux/lumen locally. Check Node, Python, Cargo and the Rust target. If wasm32-unknown-unknown is missing, install it with rustup. Run the locked install, build and tests above. Start the preview and give me the workspace URL and test result. Do not add dependencies or commit `dist/`. If a step fails, report the command and its error.
 
 ## AI tool integration & controlling charts with AI
 

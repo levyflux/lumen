@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.7.0](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.zh-CN.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
+[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.7.1](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.zh-CN.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -110,6 +110,13 @@
 npm i lumen-ohlcv
 ```
 
+<details>
+<summary>用 Cursor、Codex 或 Claude Code 接入 Lumen 的提示词</summary>
+
+> 用本项目的包管理器安装 npm 包 `lumen-ohlcv`。从 `lumen-ohlcv/chart` 引入 `{ Chart }`，挂载到我指定的组件中，显式设置 `height`，`intervalMs` 与我的 K 线周期一致。把我的 OHLCV 数据转换为 `{time, open, high, low, close, volume}`，`time` 为整数 Unix 毫秒（UTC），按时间升序且不重复，再传给 `chart.setData(bars, symbol)`。调用其他图表方法前先等待 `chart.ready`。实时数据用 `chart.update(bar)` 替换最后一根或追加更新的一根。组件卸载时调用 `chart.destroy()`。只使用 https://github.com/levyflux/lumen/blob/main/docs/api.md 中记载的接口。运行项目的构建和测试，列出改动的文件；如有失败，报告具体步骤与错误。
+
+</details>
+
 **打开工作区。** 在已构建的项目目录运行 `npm start`，打开[独立图表](http://127.0.0.1:4173/dist/index.html)或[录制行情演示](http://127.0.0.1:4173/examples/demo/)。刚克隆的项目请先[从源码构建](#build)。
 
 **试试快速搜索。** 点击工具栏的放大镜，或在图表获得焦点后按 `⌘K` 或 `Ctrl+K`，输入 `EMA 50` 并回车即可叠加均线。在独立图表中搜索 `Orbit` 可定位示例成交。按 `Alt+Enter` 暂时收起或恢复副图。拖动独立图表底部的缩略图，可保持当前缩放比例回看行情。
@@ -150,7 +157,7 @@ npm ci && npm run build && npm test && npm start
 
 ### 给 Cursor、Codex 或 Claude Code 的构建提示词
 
-> 在本地克隆 https://github.com/levyflux/lumen 。检查 Node、Python、Cargo 和 Rust target；缺少 wasm32-unknown-unknown 时先用 rustup 安装。按上面的命令安装锁定依赖、构建并测试。启动预览，给我工作区地址和测试结果。使用现有的 `lumen-ohlcv/chart` 入口，把我的 OHLCV 数据嵌入我的页面。不要引入新依赖或提交 `dist/`；如有失败，报告具体命令与错误。
+> 在本地克隆 https://github.com/levyflux/lumen 。检查 Node、Python、Cargo 和 Rust target；缺少 wasm32-unknown-unknown 时先用 rustup 安装。按上面的命令安装锁定依赖、构建并测试。启动预览，给我工作区地址和测试结果。不要引入新依赖或提交 `dist/`；如有失败，报告具体命令与错误。
 
 ## AI 工具接入与用 AI 操作图表
 
