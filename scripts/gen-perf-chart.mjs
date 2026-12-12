@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 const dir=new URL('../docs/perf/',import.meta.url);
 const subset='rc48-desktop-cvm.jsonl';
 const engines=['lwc','lumen-def@rc48','lumen-min@rc48'],counts=[10000,100000,1000000];
-const labels=['Lightweight Charts 5.3.0','Lumen rc.48 default','Lumen rc.48 extras off'];
+const labels=['TradingView Lightweight Charts 5.3.0','Lumen rc.48 default','Lumen rc.48 extras off'];
 const sha=data=>createHash('sha256').update(data).digest('hex');
 const lines=data=>data.trim().split(/\r?\n/).map(line=>JSON.parse(line));
 const selected=r=>engines.includes(r.engine)&&counts.includes(r.case.count)&&r.case.viewport==='desktop'&&r.case.layers==='cvm'&&r.case.scenario==='normal';
@@ -95,7 +95,7 @@ export function render(s,dark){
  out.push(`<path d="M32 662H928" stroke="${rule}"/>`);
  text(32,689,'Lumen: modules needed for the first chart mount. Lightweight Charts: the full library in one response.',15);
  text(32,716,s.machine+' · '+s.dateUTC+' UTC · median of 3 runs per cell',14,muted);
- text(32,742,'Source: '+s.source+' · TradingView not benchmarked.',14,muted);
+ text(32,742,'Archived results from '+s.source+'  ·  See the README for the separate Advanced Charts test.',14,muted);
  text(32,767,'Pan/zoom includes API and draw. CPU frequency and scheduling affect p95 across browser sessions.',14,muted);
  return out.join('\n')+'\n</g></svg>\n';
 }

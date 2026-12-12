@@ -3,9 +3,29 @@
 Historical result filenames below identify archived measurements. Current tools write fresh reports locally.
 
 
+## Three-library history benchmark
+
+This experiment measures replacing history on a **warm** chart. It is separate from the archived rc.48 cold-start experiment. The recorded run used an Apple M4 Max, headless Chromium and 1440 × 900 CSS-pixel chart containers at DPR 1. The Lumen build was based on commit `8237990` with local daily axis and legend changes. The test uses one-minute bars and loads no event plugin. The three charts have candles and volume. Their toolbars, axes and plot areas differ.
+
+- **Inputs.** Each chart starts with 512 bars. The fixture creates identical arrays of 10k, 100k and 1M deterministic, continuous, one-minute OHLCV bars in browser memory. Each size runs three times, rotating which library goes first. The chart returns to 512 bars between trials.
+- **Load.** Start the clock before supplying the new history. Lumen receives the array through `setData`. Lightweight Charts receives price and volume series, including the cost of converting millisecond times to seconds and mapping the arrays. Advanced Charts switches symbols through the widget API and its asynchronous `getBars` callback delivers the full array. The timer includes setting a 160-bar range and waiting two animation-frame callbacks. Data generation, remote script downloads and initial chart construction are outside the timer.
+- **Access pattern.** [Advanced Charts normally requests history in batches](https://www.tradingview.com/charting-library-docs/latest/connecting_data/datafeed-api/required-methods/). Our adapter deliberately sends all rows in the first response. A request before the oldest bar receives an empty response. This tests the cost of loading an entire dataset for local review. A paged feed can avoid that cost.
+- **Interaction.** Each trial uses 12 programmatic 40-bar pans and 12 changes between 160 and 120 visible bars. Each step includes two frame callbacks, so small differences can reflect scheduling. The per-run p95 is observation 23 of 24 in ascending order. We publish the median of three per-run results. These elapsed times include frame waits and cannot be compared to the older render-step times.
+- **Checks.** Every range must report the requested endpoint timestamps. After the 24 steps, we time the first jump to the oldest 160 bars and the return to the newest 160 separately. Both checks use the same two-frame timing. We check canvas pixels for both candle directions after stopping each timer. A second nonempty history delivery invalidates the trial.
+- **Memory.** Chromium's `Runtime.getHeapUsage` is sampled after forced garbage collection before and after each trial, with the input array held at both points. The retained delta adds `usedSize` to `backingStorageSize` so typed arrays are counted. The unit is decimal MB. This measures the renderer isolate, including any activity in the starter page sharing it. It does not capture peak or total process memory.
+- **Scripts.** At the end of warm-up the runner takes the unique successful chart script URLs observed for each engine and recompresses each response separately at gzip level 9. This includes lazy JavaScript loaded by then. It excludes the playground shell, non-script resources and data. The result is a payload estimate, distinct from a first-paint cutoff or on-wire bytes.
+
+The third-party [Advanced Charts starter](https://www.tradingview.com/charting-library-docs/latest/getting_started/Online-Editors/) runs in its own browser page. The two open-source builds use local assets. The runner uses the starter's documented widget API in a disposable browser session. Its hosted version can change. The [recorded samples](perf/history.json) include library versions, input bounds, response counts, raw timings and resource digests. [Reproduce the run](../benchmarks/README.md#three-library-history-benchmark).
+
+### What happened on the first long jump?
+
+In each recorded trial Advanced Charts requested 329 bars initially. We supplied the entire history. A second request for 29 bars before the first timestamp received zero rows. During the 1M-bar tests, the three oldest-window jumps took 3,034, 3,100 and 3,100 ms, rounded. The median return to the latest window took 33.3 ms. The timings include the adapter and the chart. They do not isolate the source of the delay.
+
+The input arrays already occupy memory before the baseline. Counting only the JS heap would omit most of Lumen’s typed-array storage. With backing storage included, the additional retained memory at 1M bars was 48.2 MB for Lumen, 835.9 MB for Lightweight Charts and 1,052.9 MB for Advanced Charts. Chart scripts measured at warm-up were 112,809, 62,491 and 1,126,233 gzip bytes respectively. The README badge measures an earlier stage, the first chart. Optional chunks and scheduling can change the warm-up totals.
+
 ## rc.48 desktop comparison
 
-Source: the maintainer's external **lumen-review** report for rc.48. The desktop fixture used candles, volume and two moving averages on an Apple M4 Max with headless Chromium software rendering. The run covered 300 benchmark measurements in one session; each reported cell is the median of three repetitions. The comparator was Lightweight Charts (LWC) 5.3.0. No TradingView hosted-platform or mobile-device benchmark was run in this comparison.
+Source: the maintainer's external **lumen-review** report for rc.48. The desktop fixture used candles, volume and two moving averages on an Apple M4 Max with headless Chromium software rendering. The run covered 300 benchmark measurements in one session; each reported cell is the median of three repetitions. This earlier run compared Lumen with TradingView Lightweight Charts (LWC) 5.3.0 only. Its cold paint and step clocks differ from the warm history test above.
 
 | Metric | LWC 5.3.0 | Lumen rc.48 default | Lumen rc.48 extras off |
 | --- | ---: | ---: | ---: |

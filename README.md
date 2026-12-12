@@ -12,7 +12,7 @@
 
 <p align="center"><img src="docs/demo/workspace.en.png" width="960" alt="BTC/USD with wallet trades, a 24-hour watchlist and a draggable history strip"></p>
 
-<p align="center"><a href="#quick-start"><strong>Quick start</strong></a> · <a href="#docs"><strong>Docs</strong></a> · <a href="#gallery"><strong>Gallery</strong></a></p>
+<p align="center"><a href="#quick-start"><strong>Quick start</strong></a> · <a href="#docs"><strong>Docs</strong></a> · <a href="#gallery"><strong>Gallery</strong></a> · <a href="#performance"><strong>Benchmarks</strong></a></p>
 
 The standalone workspace uses simulated prices and wallet trades.
 
@@ -290,23 +290,40 @@ Bridge origins must match the sender exactly (HTTP or HTTPS). Read-only mode app
 
 > Operate the designated Lumen chart through its JSON command interface. Call listCommands to discover schemas and read-only flags, then getState to identify the symbol, time range and indicator keys. Use only commands returned by this chart. In read-only sessions use read-only commands exclusively. Apply requested changes one at a time, check ok after every call, and re-read state before describing the result. Report validation errors with their paths. Keep credentials private and describe backtests and paper fills as simulations.
 
+<a id="performance"></a>
+
 ## Performance comparison
 
-Apple M4 Max, headless Chromium with software rendering. The rc.48 desktop benchmark displayed 160 bars with volume and two moving averages. Each cell is the median of three runs in one session.
+**How long does it take to load a full history for local review, and how much memory stays in use?** Each library started with 512 bars, then received the same synthetic one-minute history and displayed 160 candles with volume. Apple M4 Max, headless Chromium, 1440 × 900. Times and memory are medians of three runs.
 
-| Desktop measurement | Lumen rc.48 default | Lightweight Charts 5.3.0 | TradingView |
-|---|---:|---:|---|
-| Cold first paint, 10k / 100k / 1M bars (ms) | 11 / 12 / 16 | 59 / 238 / 2,528 | Not benchmarked |
-| JS heap growth, 1M bars (MB) | 384 | 1,218 | Not benchmarked |
-| Gzip bytes received by first mount | 39,971 (first chart) | 62,467 (whole library) | Not benchmarked |
-| Pan/zoom step p95, 10k / 100k / 1M (ms) | 1.88 / 1.27 / 1.33 | 0.99 / 2.01 / 10.89 | Not benchmarked |
+| Warm chart | Lumen rc.52¹ | TradingView Lightweight Charts 5.3.0 | TradingView Advanced Charts 33.1.0 |
+|---|---:|---:|---:|
+| Load 10k bars (ms) | 22.0 | 30.4 | 33.3 |
+| Load 100k bars (ms) | 18.7 | 97.0 | 33.0 |
+| Load 1M bars (ms) | 32.3 | 1,028.1 | 57.7 |
+| 1M · first jump to oldest bars (ms) | 33.1 | 33.6 | 3,099.6 |
+| 1M · return to latest bars (ms) | 33.4 | 33.7 | 33.3 |
+| 1M · pan/zoom step p95 (ms) | 34.2 | 34.1 | 34.0 |
+| 1M · additional retained memory (MB) | 48.2 | 835.9 | 1,052.9 |
+| Scripts at warm-up (gzip bytes) | 112,809 | 62,491 | 1,126,233 |
+
+**Lumen’s advantage here was loading a large history and keeping it in memory.** At 1M bars it retained about 48 MB beyond the input. Both Lumen and Lightweight Charts reached the oldest window in under 34 ms, while Advanced Charts took about 3.1 seconds. All three returned to the newest bars in under 34 ms. Ordinary pan/zoom times were close, and Lightweight Charts loaded the fewest script bytes.
+
+¹ We tested a local rc.52 development build of Lumen. Timings include two animation-frame callbacks and exclude initial downloads. Memory is the increase in JS heap and backing storage after garbage collection. Advanced Charts [normally requests data on demand](https://www.tradingview.com/charting-library-docs/latest/connecting_data/datafeed-api/required-methods/). This stress test supplies all bars at once. Results apply to bulk imports only and cannot predict performance on TradingView.com or a paged feed.
+
+[Method and limits](docs/performance.md#three-library-history-benchmark) · [27 raw samples](docs/perf/history.json) · [Reproduce](benchmarks/README.md#three-library-history-benchmark)
+
+<details>
+<summary>Archived cold start · Lumen rc.48 and TradingView Lightweight Charts 5.3.0</summary>
+
+This earlier test timed cold first paint with volume and two moving averages. For 10k, 100k and 1M bars, Lumen default took 11, 12 and 16 ms. Lightweight Charts took 59, 238 and 2,528 ms and had lower pan/zoom p95 at 10k. The two experiments use different clocks. [Historical method and full results](docs/performance.md#rc48-desktop-comparison)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/perf/perf-comparison.dark.svg">
-  <img src="docs/perf/perf-comparison.light.svg" alt="First paint, heap growth, gzip bytes and pan/zoom p95 from the desktop comparison above">
+  <img src="docs/perf/perf-comparison.light.svg" alt="First paint, heap growth, gzip bytes and pan/zoom p95 for the archived rc.48 test">
 </picture>
 
-Lightweight Charts had lower pan/zoom p95 at 10k; Lumen had lower p95 at 100k and 1M. CPU frequency affects tails across sessions. The header badge shows the current first-mount size (39,641 B gzip measured with Node.js 22). [Method and extras-off results](docs/performance.md#rc48-desktop-comparison)
+</details>
 
 <a id="docs"></a>
 

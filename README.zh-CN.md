@@ -12,7 +12,7 @@
 
 <p align="center"><img src="docs/demo/workspace.zh.png" width="960" alt="BTC/USD 图表、钱包成交、24 小时行情列表和可拖动的历史缩略图"></p>
 
-<p align="center"><a href="#quick-start"><strong>快速开始</strong></a> · <a href="#docs"><strong>文档</strong></a> · <a href="#gallery"><strong>图集</strong></a></p>
+<p align="center"><a href="#quick-start"><strong>快速开始</strong></a> · <a href="#docs"><strong>文档</strong></a> · <a href="#gallery"><strong>图集</strong></a> · <a href="#performance"><strong>性能实测</strong></a></p>
 
 独立工作区展示的是模拟行情和钱包成交。
 
@@ -290,23 +290,40 @@ console.table(result.stats);
 
 > 只通过指定 Lumen 图表的 JSON 命令接口操作。先调用 listCommands 获取 schema 和只读标记，再用 getState 确认品种、时间范围和指标实例键。只使用该图表列出的命令；只读会话只调用标记为只读的命令。依次执行用户请求的更改，每次检查 ok，再次读取状态后报告结果。校验失败时返回具体路径。保护凭据，将回测和模拟成交明确标为模拟结果。
 
+<a id="performance"></a>
+
 ## 性能对比
 
-rc.48 桌面基准使用 Apple M4 Max、无头 Chromium 和软件渲染。屏幕显示 160 根 K 线、成交量和两条均线。每格取同一会话三次运行的中位数。
+**整段历史放在浏览器里复盘，要等多久、占多少内存？** 在 Apple M4 Max 上用无头 Chromium 测试，图表尺寸为 1440 × 900。三款库各用 512 根 K 线预热，再整批载入同一组模拟分钟行情，初始显示 160 根 K 线和成交量。耗时与内存均取三轮中位数。
 
-| 桌面测量 | Lumen rc.48 默认配置 | Lightweight Charts 5.3.0 | TradingView |
-|---|---:|---:|---|
-| 冷首绘，1 万 / 10 万 / 100 万根（ms） | 11 / 12 / 16 | 59 / 238 / 2,528 | 未基准测试 |
-| JS 堆增量，100 万根（MB） | 384 | 1,218 | 未基准测试 |
-| 首挂结束前收到的 gzip 字节 | 39,971（首图） | 62,467（整库） | 未基准测试 |
-| 平移缩放每步 p95，1 万 / 10 万 / 100 万根（ms） | 1.88 / 1.27 / 1.33 | 0.99 / 2.01 / 10.89 | 未基准测试 |
+| 预热后实测 | Lumen rc.52¹ | TradingView Lightweight Charts 5.3.0 | TradingView Advanced Charts 33.1.0 |
+|---|---:|---:|---:|
+| 载入 1 万根（ms） | 22.0 | 30.4 | 33.3 |
+| 载入 10 万根（ms） | 18.7 | 97.0 | 33.0 |
+| 载入 100 万根（ms） | 32.3 | 1,028.1 | 57.7 |
+| 100 万根，首次跳至起点（ms） | 33.1 | 33.6 | 3,099.6 |
+| 100 万根，跳回最新（ms） | 33.4 | 33.7 | 33.3 |
+| 100 万根，平移缩放单步 p95（ms） | 34.2 | 34.1 | 34.0 |
+| 100 万根，额外保留内存（MB） | 48.2 | 835.9 | 1,052.9 |
+| 预热后脚本体积（gzip 字节） | 112,809 | 62,491 | 1,126,233 |
+
+**Lumen 在这次测试中载入最快，占用的额外内存最少。** 首次跳到历史起点时，Lumen 和 Lightweight Charts 都在 34 ms 内完成，Advanced Charts 用了约 3.1 秒。回到最新一段时三者都在 34 ms 内。局部平移和缩放的耗时接近，Lightweight Charts 加载的脚本体积最小。
+
+¹ Lumen 测试使用本地 rc.52 开发构建。计时含两次动画帧回调，不含首次下载。内存为垃圾回收后 JS 堆及缓冲区的增量。Advanced Charts [通常按需取数](https://www.tradingview.com/charting-library-docs/latest/connecting_data/datafeed-api/required-methods/)，这里一次返回整段历史。结果仅适用于整批载入，不能推算 TradingView 官网或分页行情的速度。
+
+[方法与限制](docs/performance.md#three-library-history-benchmark) · [27 次原始记录](docs/perf/history.json) · [复测命令](benchmarks/README.md#three-library-history-benchmark)
+
+<details>
+<summary>历史冷启动测试 · Lumen rc.48 与 TradingView Lightweight Charts 5.3.0</summary>
+
+旧测试使用成交量和两条均线，测量从冷启动到首绘的耗时。载入 1 万、10 万、100 万根时，Lumen 默认配置分别为 11、12、16 ms，Lightweight Charts 分别为 59、238、2,528 ms。1 万根时 Lightweight Charts 平移缩放 p95 更低。两组测试的计时方式不同。[历史测试方法及完整结果](docs/performance.md#rc48-desktop-comparison)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/perf/perf-comparison.dark.svg">
-  <img src="docs/perf/perf-comparison.light.svg" alt="上表桌面对比的首绘、内存、gzip 字节与平移缩放 p95">
+  <img src="docs/perf/perf-comparison.light.svg" alt="rc.48 归档对比的首绘、内存、gzip 字节与平移缩放 p95">
 </picture>
 
-这组测量中，1 万根时 Lightweight Charts 的平移缩放 p95 更低，10 万和 100 万根时 Lumen 更低。CPU 调频会影响跨会话的尾延迟。页首徽章显示当前构建首次挂载的资源体积（Node.js 22 下实测为 39,641 B gzip）。[测量方法与关闭附加功能的结果](docs/performance.md#rc48-desktop-comparison)
+</details>
 
 <a id="docs"></a>
 

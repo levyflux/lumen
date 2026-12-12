@@ -61,7 +61,8 @@ test('archived cells reproduce every plotted label and both parseable SVGs',asyn
   }
   assert.deepEqual(labels.sort(),expected.sort());
   assert.doesNotMatch(xml,new RegExp(String.fromCharCode(105,103,110,105,120)+'|/(Users|home)/|[A-Z]:\\\\Users','i'));
-  assert.equal(xml.match(/TradingView[^<]*/g)?.join(''),'TradingView not benchmarked.');
+  assert.match(xml,/>TradingView Lightweight Charts 5\.3\.0<\/text>/);
+  assert.match(xml,/separate Advanced Charts test/);
  }
 });
 

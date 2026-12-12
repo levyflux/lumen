@@ -2,6 +2,24 @@
 
 Historical comparisons need local builds from the matching releases. Before running them, place the corresponding standalone HTML or direct module in its named `benchmarks/direct/reference-*` fixture directory. The regular build and unit tests use the current sources.
 
+## Three-library history benchmark
+
+To inspect the [archived measurements](../docs/perf/history.json) offline, run `node benchmarks/history/summary.mjs`. See [the protocol and limits](../docs/performance.md#three-library-history-benchmark) before interpreting the results.
+
+For a new run, build Lumen as described in [Getting started](../docs/getting-started.md). Then run the following from the repository root with Chromium available to Playwright.
+
+```sh
+npm ci --prefix benchmarks
+node benchmarks/history/run.mjs
+node benchmarks/history/summary.mjs benchmarks/local-history-<timestamp>.json
+```
+
+Use the filename printed by the runner in the last command. Add `--smoke` to the run command to exercise one small case per engine. Smoke files are intentionally ineligible for a full summary.
+
+This optional test requires network access to [TradingView's JSFiddle starter](https://jsfiddle.net/TradingView/8301r7nc/) and its chart assets. It uses a fresh browser context with no account, no saves and a synthetic in-memory datafeed. It runs a test widget in the starter's preview. Only measurements and hashes are written to the local report. The runner does not ship Advanced Charts, read a private checkout or change browser security settings. The two local libraries use requests fulfilled directly from their installed assets. Allow enough memory for one million objects per engine.
+
+The starter can change. Compare the version strings, asset digests, Node version and browser build before comparing runs. A failure to load the starter or verify its ranges invalidates the run. No live benchmark runs as part of `npm test`.
+
 ## Reproduce the rc.4 gate
 
 Install the benchmark dependencies with `npm ci --prefix benchmarks`. Use the same Chrome build and display conditions throughout. For the cold gate run `node benchmarks/direct/reproduce.mjs` twice. Keep both windows and every sample, then run `node benchmarks/direct/reproduce.mjs --cpu-pairs` once for the 12 adjacent pairs against rc.2.

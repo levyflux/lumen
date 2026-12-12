@@ -5,7 +5,7 @@
 <text x="32" y="43" font-size="30" font-weight="650" fill="#15293b" >Desktop chart performance</text>
 <text x="32" y="73" font-size="16" font-weight="400" fill="#485d6e" >Recorded rc.48 benchmark   /   Candles, volume and two moving averages   /   Lower is better</text>
 <rect x="32" y="99" width="14" height="14" rx="2" fill="#526377"/>
-<text x="55" y="112" font-size="14" font-weight="400" fill="#15293b" >Lightweight Charts 5.3.0</text>
+<text x="55" y="112" font-size="14" font-weight="400" fill="#15293b" >TradingView Lightweight Charts 5.3.0</text>
 <rect x="334" y="99" width="14" height="14" rx="2" fill="#00795c"/>
 <text x="357" y="112" font-size="14" font-weight="400" fill="#15293b" >Lumen rc.48 default</text>
 <rect x="636" y="99" width="14" height="14" rx="2" fill="#945000"/>
@@ -77,6 +77,6 @@
 <path d="M32 662H928" stroke="#b9c6cf"/>
 <text x="32" y="689" font-size="15" font-weight="400" fill="#15293b" >Lumen: modules needed for the first chart mount. Lightweight Charts: the full library in one response.</text>
 <text x="32" y="716" font-size="14" font-weight="400" fill="#485d6e" >Apple M4 Max, headless Chromium, software rendering · 2026-12-10 UTC · median of 3 runs per cell</text>
-<text x="32" y="742" font-size="14" font-weight="400" fill="#485d6e" >Source: lumen-bench-lwc/results/raw-rc48.jsonl · TradingView not benchmarked.</text>
+<text x="32" y="742" font-size="14" font-weight="400" fill="#485d6e" >Archived results from lumen-bench-lwc/results/raw-rc48.jsonl  ·  See the README for the separate Advanced Charts test.</text>
 <text x="32" y="767" font-size="14" font-weight="400" fill="#485d6e" >Pan/zoom includes API and draw. CPU frequency and scheduling affect p95 across browser sessions.</text>
 </g></svg>
