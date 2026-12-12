@@ -10,11 +10,20 @@
 
 </div>
 
-<p align="center"><img src="docs/demo/hero.en.gif" width="800" alt="Pan across ETH/USDC candles, switch price styles, draw a trend line and open a four-pane layout"></p>
+<p align="center"><img src="docs/demo/workspace.en.png" width="960" alt="BTC/USD with wallet trades, a 24-hour watchlist and a draggable history strip"></p>
 
 <p align="center"><a href="#quick-start"><strong>Quick start</strong></a> · <a href="#docs"><strong>Docs</strong></a> · <a href="#gallery"><strong>Gallery</strong></a></p>
 
+The standalone workspace uses simulated prices and wallet trades.
+
+<details>
+<summary>Watch the ETH/USDC demo on desktop and mobile</summary>
+
+<p align="center"><img src="docs/demo/hero.en.gif" width="800" alt="Pan across ETH/USDC candles, switch price styles, draw a trend line and open a four-pane layout"></p>
+
 Recorded ETH/USDC bars and synthetic wallet fills in the local demo. [Desktop video](docs/demo/hero.en.mp4) · [Mobile video](docs/demo/mobile.en.mp4)
+
+</details>
 
 ## Why Lumen
 
@@ -96,6 +105,8 @@ Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. Th
 ## 30-second quick start
 
 **Open the workspace.** From a built checkout, run `npm start` and open [the standalone chart](http://127.0.0.1:4173/dist/index.html) or [the recorded demo](http://127.0.0.1:4173/examples/demo/). On a fresh clone, follow [Build & run](#build) first.
+
+**Try quick search.** Click the magnifying glass or press `⌘K` or `Ctrl+K` with the chart focused. Type `EMA 50` and press Enter to add the moving average. In the standalone chart, search for `Orbit` to jump to a sample trade. Use `Alt+Enter` to hide or restore the lower panes. Drag the standalone chart’s history strip to move through earlier bars without changing zoom.
 
 **Embed two candles.** Save this HTML beside `package.json` and open it through the same preview. The import map resolves the public `lumen-ohlcv/chart` entry in a plain browser. A bundler that resolves the installed package can use the same import without the map. The bars are synthetic and times are UTC milliseconds.
 
@@ -295,7 +306,7 @@ Apple M4 Max, headless Chromium with software rendering. The rc.48 desktop bench
   <img src="docs/perf/perf-comparison.light.svg" alt="First paint, heap growth, gzip bytes and pan/zoom p95 from the desktop comparison above">
 </picture>
 
-Lightweight Charts had lower pan/zoom p95 at 10k; Lumen had lower p95 at 100k and 1M. CPU frequency affects tails across sessions. The header badge measures the **current rc.52 build graph** (39,635 B gzip). [Method and extras-off results](docs/performance.md#rc48-desktop-comparison)
+Lightweight Charts had lower pan/zoom p95 at 10k; Lumen had lower p95 at 100k and 1M. CPU frequency affects tails across sessions. The header badge shows the current first-mount size (39,641 B gzip measured with Node.js 22). [Method and extras-off results](docs/performance.md#rc48-desktop-comparison)
 
 <a id="docs"></a>
 

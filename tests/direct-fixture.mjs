@@ -64,6 +64,12 @@ window.harness={
  updateFirst,
  appendFirst,
  addFirstWalletAndMetric,
+ addCrowdedTrades(){
+  charts.get('first').setTrades(Array.from({length:10000},(_,i)=>({
+   time:start+i*450,side:i%2?'buy':'sell',price:100+Math.floor(i*450/step),
+   wallet:'Index '+(i%100),walletId:'acct-'+(i%100),amount:2
+  })));
+ },
  resizeFirst(width){first.parentElement.style.width=width+'px';},
  unhandledKeys:()=>[...keyLog],
  resetKeyLog(){keyLog=[];},

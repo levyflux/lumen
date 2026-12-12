@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2384aaff' d='M2 17 9 3h5L7 17zm7 4L17 5h5l-8 16z'/%3E%3C/svg%3E">
   <title>Lumen · 行情工作台</title>
   <style>/*STYLE*/</style>
 </head>
@@ -24,6 +25,7 @@
   <div class="market-group" part="market-heading">
     <div class="brand" aria-label="Lumen"><svg aria-hidden="true"><use href="#icon-brand"/></svg><b>Lumen</b></div>
     <div class="symbol-control select-field">
+      <span class="coin" id="coin" aria-hidden="true"></span>
       <select id="market-pick" aria-label="品种"></select>
       <svg aria-hidden="true"><use href="#icon-chevron"/></svg>
     </div>
@@ -31,6 +33,10 @@
     <div class="quote-block"><strong id="quote">—</strong><b id="change" aria-label="24 小时涨跌">—</b></div>
   </div>
   <span class="source" part="feed-status" id="status">本地模拟</span>
+  <button type="button" class="top-action" id="quick-search" aria-label="快速搜索" title="快速搜索" aria-keyshortcuts="Control+K Meta+K" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <span>快速搜索</span><kbd aria-hidden="true">Ctrl K</kbd>
+  </button>
   <nav class="periods" id="period" aria-label="K 线周期"></nav>
   <div class="top-actions">
     <button id="bar-replay" class="top-action replay-desktop" type="button" aria-label="K 线回放" title="K 线回放" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4v16M9 5l12 7-12 7Z"/></svg></button>
@@ -66,6 +72,9 @@
         </details>
       </div>
     </details>
+    <button class="top-action icon-action" type="button" id="focus" aria-pressed="false" aria-label="放大主图" title="放大主图" aria-keyshortcuts="Alt+Enter">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="maximize-icon" d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5"/><path class="restore-icon" d="M8 4v5H3m18 0h-5V4m0 16v-5h5M3 15h5v5"/></svg>
+    </button>
     <button class="top-action icon-action" id="latest" type="button" aria-label="回到最新 K 线" title="回到最新 K 线"><svg aria-hidden="true"><use href="#icon-latest"/></svg></button>
     <button class="top-action icon-action" id="mobile-tools" type="button" aria-expanded="false" aria-controls="chart-tools" aria-label="画线工具" title="画线工具"><svg aria-hidden="true"><use href="#icon-pen"/></svg></button>
     <button class="top-action icon-action" id="chart-settings" type="button" aria-haspopup="dialog" aria-label="图表设置" title="图表设置"><svg aria-hidden="true"><use href="#icon-appearance"/></svg></button>
@@ -154,6 +163,16 @@
         </div>
       </div>
     </div>
+    <nav class="navigator" id="navigator" aria-label="历史导航" hidden>
+      <div class="time-presets">
+        <button id="range-six" type="button" aria-label="6 小时">6h</button>
+        <button id="range-day" type="button" aria-label="1 天">1D</button>
+        <button id="range-all" type="button">全部</button>
+        <button id="reset" type="button" title="复位" aria-label="复位" aria-keyshortcuts="Alt+R"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+      </div>
+      <div class="timeline"><canvas id="history" aria-hidden="true"></canvas><i id="windowbox" aria-hidden="true"></i><input id="scrub" type="range" aria-label="历史范围"></div>
+      <div class="window-summary"><span id="window-bars"></span><b id="window-return" title="区间涨跌幅"></b></div>
+    </nav>
     <button id="browse-studies" type="button" hidden aria-controls="plot-scroll">浏览副图 ↓</button>
     <div id="trade-detail" class="trade-detail" aria-live="polite" hidden></div>
     <div id="drawhint"></div>
@@ -168,6 +187,11 @@
       <button id="panel-close" class="icon-action" type="button" aria-label="关闭行情明细" title="关闭行情明细"><svg aria-hidden="true"><use href="#icon-close"/></svg></button>
     </header>
     <div class="panel-content">
+      <section class="watch">
+        <div class="side-title"><h3>市场观察</h3><small>24h · USD</small></div>
+        <div id="markets"></div>
+        <div class="session-range"><span>24 小时最低</span><span>24 小时最高</span><b id="min"></b><b id="max"></b></div>
+      </section>
       <section class="inspector">
         <div class="side-title"><h3>所选 K 线</h3><small>UTC</small></div>
         <p id="inspect-time">—</p><dl id="fields"></dl>
@@ -177,10 +201,7 @@
         <div class="side-title"><h3>可见区间</h3></div>
         <p id="range-date"></p><p id="stats"></p>
       </section>
-      <section class="watch">
-        <div class="side-title"><h3>市场观察</h3><small>USD</small></div>
-        <div id="markets"></div>
-      </section>
+
       <section class="activity">
         <div class="side-title"><h3>钱包成交</h3><button id="toggle-trades" type="button" aria-pressed="true" title="显示或隐藏钱包成交标记">标记</button></div>
         <div class="flow-filter"><div class="select-field"><select id="wallet" aria-label="钱包筛选"><option value="">全部钱包</option></select><svg aria-hidden="true"><use href="#icon-chevron"/></svg></div>
@@ -200,15 +221,14 @@
 <p id="keyboard" class="sr">左右键平移并逐根查看，Shift 加方向键快速平移，＋／－ 缩放。Enter 按当前收盘价放点。触屏双指缩放，单指拖动平移。选画线工具后在价格区放置端点，Esc 取消。平移工具可选择并拖动标注或端点。Delete 删除所选，Ctrl 或 Cmd 加 Z 撤销，加 Shift 重做。Alt+H 水平线、Alt+T 趋势线、Alt+F 斐波那契、Alt+R 重置、Alt+Shift+R 射线。右键打开图表菜单。</p>
 <div class="sr" id="announce" role="status"></div>
 <div hidden>
-  <span id="coin"></span><span id="pair"></span><span id="min"></span><span id="max"></span>
-  <canvas id="session-line"></canvas><canvas id="history"></canvas><i id="windowbox"></i><input id="scrub" type="range" aria-label="历史范围">
+  <span id="pair"></span>
+  <canvas id="session-line"></canvas>
   <select id="tool"><option>平移</option><option>水平线</option><option>趋势线</option><option>矩形</option><option>斐波那契</option><option>垂直线</option><option>箭头</option><option>测量</option><option>文字</option><option>射线</option><option>多头仓位</option><option>空头仓位</option><option>平行通道</option><option>延长线</option><option>箭头标记</option></select>
-  <button id="focus" type="button">专注</button><button id="replay" type="button">回放</button>
+  <button id="replay" type="button">回放</button>
   <button id="save" type="button">导出</button><button id="line" type="button" aria-pressed="false">折线</button>
   <button id="ma" type="button" aria-pressed="false">附加 MA 20</button><input type="checkbox" id="log">
-  <button id="range-six" type="button">6 小时</button><button id="range-day" type="button">1 天</button><button id="range-all" type="button">全部</button>
   <button id="percent" type="button" aria-pressed="false">百分比价格轴</button><button id="log-short" type="button" aria-pressed="false">对数价格轴</button>
-  <button id="less" type="button">缩小</button><button id="more" type="button">放大</button><button id="reset" type="button">复位</button>
+  <button id="less" type="button">缩小</button><button id="more" type="button">放大</button>
 </div>
 <script>/*APP*/</script>
 </body>

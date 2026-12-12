@@ -10,11 +10,20 @@
 
 </div>
 
-<p align="center"><img src="docs/demo/hero.zh.gif" width="800" alt="平移 ETH/USDC K 线、切换主图样式、画趋势线并打开四窗格布局"></p>
+<p align="center"><img src="docs/demo/workspace.zh.png" width="960" alt="BTC/USD 图表、钱包成交、24 小时行情列表和可拖动的历史缩略图"></p>
 
 <p align="center"><a href="#quick-start"><strong>快速开始</strong></a> · <a href="#docs"><strong>文档</strong></a> · <a href="#gallery"><strong>图集</strong></a></p>
 
+独立工作区展示的是模拟行情和钱包成交。
+
+<details>
+<summary>查看 ETH/USDC 桌面和移动端演示</summary>
+
+<p align="center"><img src="docs/demo/hero.zh.gif" width="800" alt="平移 ETH/USDC K 线、切换主图样式、画趋势线并打开四窗格布局"></p>
+
 本机演示使用录制的 ETH/USDC 行情和合成的钱包成交样本。[桌面视频](docs/demo/hero.zh.mp4) · [移动端视频](docs/demo/mobile.zh.mp4)
+
+</details>
 
 ## 为什么用 Lumen
 
@@ -96,6 +105,8 @@
 ## 30 秒快速开始
 
 **打开工作区。** 在已构建的项目目录运行 `npm start`，打开[独立图表](http://127.0.0.1:4173/dist/index.html)或[录制行情演示](http://127.0.0.1:4173/examples/demo/)。刚克隆的项目请先[从源码构建](#build)。
+
+**试试快速搜索。** 点击工具栏的放大镜，或在图表获得焦点后按 `⌘K` 或 `Ctrl+K`，输入 `EMA 50` 并回车即可叠加均线。在独立图表中搜索 `Orbit` 可定位示例成交。按 `Alt+Enter` 暂时收起或恢复副图。拖动独立图表底部的缩略图，可保持当前缩放比例回看行情。
 
 **嵌入两根 K 线。** 将下面的 HTML 存在 `package.json` 同级目录，用同一预览服务打开。import map 让浏览器直接解析公开入口 `lumen-ohlcv/chart`；已能解析该包的打包器可直接使用同一条 import。样本为合成行情，时间为 UTC 毫秒。
 
@@ -295,7 +306,7 @@ rc.48 桌面基准使用 Apple M4 Max、无头 Chromium 和软件渲染。屏幕
   <img src="docs/perf/perf-comparison.light.svg" alt="上表桌面对比的首绘、内存、gzip 字节与平移缩放 p95">
 </picture>
 
-这组测量中，1 万根时 Lightweight Charts 的平移缩放 p95 更低，10 万和 100 万根时 Lumen 更低。CPU 调频会影响跨会话的尾延迟。页首徽章来自**当前 rc.52 的构建依赖图**（39,635 B gzip）。[测量方法与关闭附加功能的结果](docs/performance.md#rc48-desktop-comparison)
+这组测量中，1 万根时 Lightweight Charts 的平移缩放 p95 更低，10 万和 100 万根时 Lumen 更低。CPU 调频会影响跨会话的尾延迟。页首徽章显示当前构建首次挂载的资源体积（Node.js 22 下实测为 39,641 B gzip）。[测量方法与关闭附加功能的结果](docs/performance.md#rc48-desktop-comparison)
 
 <a id="docs"></a>
 

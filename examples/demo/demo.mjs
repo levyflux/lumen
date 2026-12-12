@@ -32,7 +32,25 @@ window.demoWatchlist=installWatchlistLauncher({entries:[{id:'recorded-eth',symbo
 // Native chart toolbar is the only first-screen header; all prose lives in Info.
 const root=chart.element.shadowRoot,style=document.createElement('style');style.textContent=`.embedded .topbar{height:38px!important;min-height:38px!important;display:flex!important;align-items:center;gap:8px;padding:0 8px}.embedded .market-group{display:flex!important;min-width:0;flex:none}.embedded #title{display:block!important;font:var(--type-title) var(--sans);white-space:nowrap}.embedded .brand,.embedded .symbol-control,.embedded .quote-block,.embedded #status{display:none!important}.embedded #period{display:flex!important;align-items:center;gap:2px;overflow:auto;min-width:0;flex:1;scrollbar-width:none}.embedded #period button{font:var(--type-toolbar) var(--sans);height:28px;min-height:28px;white-space:nowrap;border:0;border-radius:4px;padding:0 8px;background:transparent;color:var(--muted)}.embedded #period button[aria-pressed=true]{background:var(--raised);color:var(--ink)}.embedded .top-actions{display:flex!important;flex:none;gap:2px}.embedded .top-actions .top-action{width:28px;min-width:28px;min-height:28px;padding:4px;justify-content:center}.embedded .top-actions .top-action>span,.embedded .top-actions .menu-chevron{display:none}.embedded #panels{display:none!important}.embedded #history-note{display:none!important}.embedded #plot-scroll{min-height:0}.embedded.lw{--toolbar-height:38px!important;grid-template-rows:38px minmax(0,1fr)!important}@media(max-width:600px){.embedded .topbar{padding:0 4px;gap:4px}.embedded #title{font-size:12px}.embedded #period{max-width:112px}.embedded #period button{font-size:12px;padding:0 6px}.embedded .top-actions .top-action{width:28px}.embedded .demo-desktop{display:none!important}}`;
 style.textContent+='.embedded .indicator-menu>summary{width:auto!important;padding:4px 8px!important}.embedded .indicator-menu>summary>span{display:inline!important}@media(max-width:600px){.embedded .indicator-menu>summary{width:28px!important;padding:4px!important}.embedded .indicator-menu>summary>span{display:none!important}}';
+style.textContent+=`
+.embedded .topbar .market-group { padding:0; }
+.embedded .topbar #quick-search { margin:0; }
+.embedded .topbar #title { font-weight:600; }
+@media(max-width:820px){
+ .embedded .topbar .demo-desktop { display:none!important; }
+ .embedded .topbar { justify-content:start; gap:4px; }
+ .embedded .topbar #period { margin-right:auto; }
+ .embedded .topbar #quick-search { min-width:30px; width:30px; }
+}
+`;
 root.append(style);const watch=root.querySelector('[data-watchlist-open]');if(watch){watch.classList.add('top-action','demo-desktop');watch.setAttribute('aria-label','自选行情');watch.title='自选行情';watch.innerHTML=iconSVG('layout');}
+const transfer=watch?.nextElementSibling;
+if(transfer){
+  transfer.classList.add('top-action','demo-desktop');
+  transfer.title=transfer.textContent;
+  transfer.setAttribute('aria-label',transfer.title);
+  transfer.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h17l-5-5M21 17H4l5 5"/></svg>';
+}
 root.getElementById('title').hidden=false;root.getElementById('title').textContent='ETH / USDC';
 const period=root.getElementById('period');for(const interval of feed.info().intervals){const button=document.createElement('button');button.type='button';button.dataset.demoInterval=interval;button.textContent=interval==='1d'?'1D':interval;button.title='真实 1m 聚合 · '+interval;button.setAttribute('aria-pressed',String(interval===chart.interval));button.onclick=async()=>{await chart.setInterval(interval);for(const b of period.children)b.setAttribute('aria-pressed',String(b===button));$('demo-notes').textContent=root.getElementById('history-note').textContent;};period.append(button);}
 function control(label,icon,run,desktop=false){const b=document.createElement('button');b.className='top-action'+(desktop?' demo-desktop':'');b.type='button';b.title=label;b.setAttribute('aria-label',label);b.innerHTML=iconSVG(icon);b.onclick=run;root.querySelector('.top-actions').append(b);return b;}

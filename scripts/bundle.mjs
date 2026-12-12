@@ -109,7 +109,7 @@ async function bundle(entry,format,options={}){
  return build({stdin:{contents:(format==='esm'?directCore:core)+'\n'+(format==='esm'?"import {html as __WORKSPACE_HTML__,css as __WORKSPACE_CSS__,layout as __WORKSPACE_LAYOUT__} from './direct-assets.mjs';\n"+entry:entry.replaceAll('__WORKSPACE_LAYOUT__',JSON.stringify(isolated.layout))),resolveDir:join(root,'src')},bundle:true,minifyIdentifiers:true,minifyWhitespace:true,minifySyntax:true,metafile:true,format,target:'es2022',write:false,legalComments:'none',charset:'utf8',...options});
 }
 const standaloneBuild=await bundle(standalone.replace('WASM_BASE64',wasm.toString('base64')),'iife',{define:{__DIRECT_ONLY__:'false'}});
-const js=standaloneBuild.outputFiles[0].text,fullCSS=await minifyCSS(optimized.css);
+const js=standaloneBuild.outputFiles[0].text,fullCSS=await minifyCSS(optimized.css+'\n'+await read('src/standalone.css'));
 const html=compactTemplate.replace('/*STYLE*/',()=>fullCSS).replace('/*APP*/',()=>js.replace(/<\/script/gi,'<\\/script')).replace('</head>',()=>'<!--\n'+runtimeNotices(notices,standaloneBuild.metafile)+'\n-->\n</head>');
 // The complete workspace is a post-paint dynamic entry. Do not turn this back
 // into a static import: asset/style/parser costs are intentionally after paint.

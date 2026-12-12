@@ -4,6 +4,8 @@
 
 用 Tab、Shift+Tab 遍历工具栏，Enter 打开当前指标选择器、外观设置或绘图工具组。指标页签和目录支持方向键以及 Home、End。绘图菜单按 Esc 返回触发按钮；选定工具后，焦点移至画布以放置绘图。外观设置中的 Tab 在模态窗口内循环。布局弹窗和模拟交易面板支持 Esc 关闭。移动抽屉的把手支持上下方向键调整高度，按 Esc 收起。
 
+图表获得焦点时，按 Ctrl+K 或 ⌘K 打开快速搜索。上下方向键选择结果，回车执行，Esc 关闭。成交结果遵循当前钱包和买卖方向筛选。Alt+Enter 可以暂时收起或恢复副图，保留指标选择。独立图表的历史滑块支持左右方向键，每次移动一根 K 线。
+
 工作区键盘焦点使用 2 CSS px 的强调色轮廓。移动绘图分组与抽屉按钮的高度目标为 44 CSS px。紧凑工具栏、成交标记和绘图锚点仍需在实际宿主尺寸下验证命中区域、间距和焦点轮廓裁切。所有绘图工具能否仅用键盘精确定位仍待验证。
 
 启用减弱动态时，图表效果和数字价格跳过动画，面板抑制过渡，响铃期间标签页标题保持稳定。声音和振动沿用告警设置。行情和尺寸变化仍触发必要的画布重绘。
@@ -38,38 +40,38 @@
 | price-label-ink / down | #ffffff / #854b00 | a/light/accessible, b/light/accessible, c/light/accessible | 4.5 | 6.991 |
 | up / panel | #195c92 / #ffffff | a/light/accessible, b/light/accessible, c/light/accessible | 3 | 7.030 |
 | down / panel | #854b00 / #ffffff | a/light/accessible, b/light/accessible, c/light/accessible | 3 | 6.991 |
-| ink / panel | #d1d4dc / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 4.5 | 12.070 |
-| muted / raised | #9598a1 / #242832 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 4.5 | 5.113 |
-| axis / panel | #9598a1 / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 4.5 | 6.208 |
-| up / panel | #089981 / #131722 | a/dark/default, b/dark/default, c/dark/default | 4.5 | 5.015 |
-| down / panel | #f23645 / #131722 | a/dark/default, b/dark/default, c/dark/default | 4.5 | 4.593 |
-| price-label-ink / up | #0b0e11 / #089981 | a/dark/default, b/dark/default, c/dark/default | 4.5 | 5.422 |
-| price-label-ink / down | #0b0e11 / #f23645 | a/dark/default, b/dark/default, c/dark/default | 4.5 | 4.966 |
-| accent / panel | #5b9cff / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 6.515 |
-| accent / raised | #5b9cff / #242832 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 5.366 |
-| line-strong / raised | #ffffff57 / #242832 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 3.033 |
-| line-strong / panel | #ffffff57 / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 3.124 |
-| up / panel | #089981 / #131722 | a/dark/default, b/dark/default, c/dark/default | 3 | 5.015 |
-| down / panel | #f23645 / #131722 | a/dark/default, b/dark/default, c/dark/default | 3 | 4.593 |
-| study-1 / panel | #7cc4ff / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 9.543 |
-| study-2 / panel | #a8afe4 / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 8.452 |
-| study-3 / panel | #95c5b7 / #131722 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 9.331 |
-| study-4 / panel | #c7a2db / #131722 | a/dark/default, a/dark/accessible | 3 | 8.198 |
-| study-5 / panel | #a6bd77 / #131722 | a/dark/default, a/dark/accessible | 3 | 8.665 |
-| up / panel | #4c9aff / #131722 | a/dark/accessible, b/dark/accessible, c/dark/accessible | 4.5 | 6.284 |
-| down / panel | #f5a524 / #131722 | a/dark/accessible, b/dark/accessible, c/dark/accessible | 4.5 | 8.770 |
+| ink / panel | #e6ecf5 / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 4.5 | 15.897 |
+| muted / raised | #9aa9bf / #202938 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 4.5 | 6.130 |
+| axis / panel | #9aa9bf / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 4.5 | 7.914 |
+| up / panel | #22c8a0 / #0d111a | a/dark/default, b/dark/default, c/dark/default | 4.5 | 8.845 |
+| down / panel | #ff6679 / #0d111a | a/dark/default, b/dark/default, c/dark/default | 4.5 | 6.679 |
+| price-label-ink / up | #0b0e11 / #22c8a0 | a/dark/default, b/dark/default, c/dark/default | 4.5 | 9.066 |
+| price-label-ink / down | #0b0e11 / #ff6679 | a/dark/default, b/dark/default, c/dark/default | 4.5 | 6.846 |
+| accent / panel | #8bb5ff / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 9.127 |
+| accent / raised | #8bb5ff / #202938 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 7.071 |
+| line-strong / raised | #ffffff57 / #202938 | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 3.021 |
+| line-strong / panel | #ffffff57 / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 3.100 |
+| up / panel | #22c8a0 / #0d111a | a/dark/default, b/dark/default, c/dark/default | 3 | 8.845 |
+| down / panel | #ff6679 / #0d111a | a/dark/default, b/dark/default, c/dark/default | 3 | 6.679 |
+| study-1 / panel | #7cc4ff / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 10.067 |
+| study-2 / panel | #a8afe4 / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 8.917 |
+| study-3 / panel | #95c5b7 / #0d111a | a/dark/default, a/dark/accessible, b/dark/default, b/dark/accessible, c/dark/default, c/dark/accessible | 3 | 9.844 |
+| study-4 / panel | #c7a2db / #0d111a | a/dark/default, a/dark/accessible | 3 | 8.649 |
+| study-5 / panel | #a6bd77 / #0d111a | a/dark/default, a/dark/accessible | 3 | 9.141 |
+| up / panel | #4c9aff / #0d111a | a/dark/accessible, b/dark/accessible, c/dark/accessible | 4.5 | 6.630 |
+| down / panel | #f5a524 / #0d111a | a/dark/accessible, b/dark/accessible, c/dark/accessible | 4.5 | 9.252 |
 | price-label-ink / up | #0b0e11 / #4c9aff | a/dark/accessible, b/dark/accessible, c/dark/accessible | 4.5 | 6.795 |
 | price-label-ink / down | #0b0e11 / #f5a524 | a/dark/accessible, b/dark/accessible, c/dark/accessible | 4.5 | 9.483 |
-| up / panel | #4c9aff / #131722 | a/dark/accessible, b/dark/accessible, c/dark/accessible | 3 | 6.284 |
-| down / panel | #f5a524 / #131722 | a/dark/accessible, b/dark/accessible, c/dark/accessible | 3 | 8.770 |
+| up / panel | #4c9aff / #0d111a | a/dark/accessible, b/dark/accessible, c/dark/accessible | 3 | 6.630 |
+| down / panel | #f5a524 / #0d111a | a/dark/accessible, b/dark/accessible, c/dark/accessible | 3 | 9.252 |
 | study-4 / panel | #8a536f / #ffffff | b/light/default, b/light/accessible | 3 | 5.920 |
 | study-5 / panel | #586b14 / #ffffff | b/light/default, b/light/accessible | 3 | 5.952 |
-| study-4 / panel | #efaed0 / #131722 | b/dark/default, b/dark/accessible | 3 | 9.916 |
-| study-5 / panel | #cfce78 / #131722 | b/dark/default, b/dark/accessible | 3 | 10.869 |
+| study-4 / panel | #efaed0 / #0d111a | b/dark/default, b/dark/accessible | 3 | 10.462 |
+| study-5 / panel | #cfce78 / #0d111a | b/dark/default, b/dark/accessible | 3 | 11.466 |
 | study-4 / panel | #825486 / #ffffff | c/light/default, c/light/accessible | 3 | 5.896 |
 | study-5 / panel | #526d1b / #ffffff | c/light/default, c/light/accessible | 3 | 5.895 |
-| study-4 / panel | #dda4e8 / #131722 | c/dark/default, c/dark/accessible | 3 | 8.991 |
-| study-5 / panel | #b4d47a / #131722 | c/dark/default, c/dark/accessible | 3 | 10.772 |
+| study-4 / panel | #dda4e8 / #0d111a | c/dark/default, c/dark/accessible | 3 | 9.485 |
+| study-5 / panel | #b4d47a / #0d111a | c/dark/default, c/dark/accessible | 3 | 11.364 |
 
 用 `node tools/contrast-report.mjs --table --zh` 重新生成表格。在项目根目录运行 `npm start`，另开终端执行 `node tools/a11y-browser.mjs`，脚本将键盘和减弱动态检查结果写入 `a11y-browser-results.json`。
 

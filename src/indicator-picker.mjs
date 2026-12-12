@@ -2,7 +2,7 @@ import {css as widgetCSS} from '../dist/deferred-widget-css.mjs';
 import {installWidgetStyles} from './widget-styles.mjs';
 import {categories as baseCategories,buildIndicatorIndex,filterIndicatorIndex,pickerPreferences} from './indicator-picker-model.mjs';
 import {indicatorPickerCSS} from './indicator-picker-style.mjs';
-export function mountIndicatorPicker({root,collection,listIndicators,subscribeIndicators,isBuiltinIndicator,loadBuiltinIndicators}){
+export function mountIndicatorPicker({root,collection,onAdded,listIndicators,subscribeIndicators,isBuiltinIndicator,loadBuiltinIndicators}){
  if(typeof __DIRECT_ONLY__!=='undefined'&&__DIRECT_ONLY__)installWidgetStyles(root.getRootNode(),widgetCSS);
  const doc=root.ownerDocument,now=()=>doc.defaultView.performance?.now?.()??performance.now();
  const descriptions={SMA:'等权平均价格，观察周期趋势',EMA:'近期价格权重更高的移动平均',VWAP:'UTC 每日重置的成交量加权均价',BOLL:'移动均价与标准差构成的波动通道',RSI:'Wilder 平滑的价格相对强弱',MACD:'快慢指数均线差与信号线',VOL:'真实成交量与成交量移动平均',STOCH:'收盘价在近期高低区间中的位置',ATR:'Wilder 平滑的真实波动幅度',OBV:'按涨跌方向累计的成交量'};
@@ -32,6 +32,19 @@ export function mountIndicatorPicker({root,collection,listIndicators,subscribeIn
  const fixed=make('div',''),scroll=make('div',''),active=make('section','');fixed.className='indicator-fixed';scroll.className='indicator-scroll';active.className='indicator-active';active.setAttribute('aria-label','已添加指标');active.append(make('h3','已添加指标'),instances);fixed.append(heading,tabs,scriptOpen,search,views,categories,count);scroll.append(catalog,more,active);dialog.append(fixed,scroll,error);root.append(style,dialog);
  const legacy=root.parentElement.querySelector('.legacy-study-controls'),slot=legacy?doc.createComment('legacy study slot'):null;if(legacy){legacy.before(slot);scroll.append(legacy);}
  function run(action){try{action();error.textContent='';}catch(e){error.textContent=e.message;}}
+ // Search and the catalog must agree on script launch, recents and anchor placement.
+ function activate(def,params){
+  if(def.scriptKey){
+   dialog.close();menu.open=false;
+   root.dispatchEvent(new doc.defaultView.CustomEvent('lumen:script-editor',{detail:{key:def.scriptKey},bubbles:true,composed:true}));
+   return;
+  }
+  const key=collection.add(def.id,params);
+  preference().use(def.id);renderInstances();
+  if(mode==='recent')renderCatalog();
+  onAdded?.(def);
+  if(def.clickAnchor)anchorAt(key);
+ }
  function renderCatalog(){
   scriptOpen.hidden=activeTab!=='custom';const started=now();const pref=preference();if(dirty){index=buildIndicatorIndex(listIndicators());dirty=false;revision++;}
   const available=index.filter(item=>activeTab==='builtin'?isBuiltinIndicator(item.def.id):!isBuiltinIndicator(item.def.id)),favorites=pref.favorites,recent=pref.recent,names=activeTab==='builtin'?['全部类别',...baseCategories.filter(c=>available.some(item=>item.category===c))]:['全部类别',...new Set(available.map(d=>d.category))];if(!names.includes(category))category='全部类别';
@@ -44,7 +57,7 @@ export function mountIndicatorPicker({root,collection,listIndicators,subscribeIn
   let group;
   for(const {def,category:groupName}of visible){
    if(group!==groupName){group=groupName;const heading=make('h3',group);heading.className='indicator-category-title';catalog.append(heading);}
-   const card=make('div','');card.className='indicator-choice';card.dataset.indicatorId=def.id;const button=make('button',''),name=make('span',def.name);name.className='indicator-name';button.type='button';button.dataset.addIndicator=def.id;button.title=def.name+' · '+(def.pane==='overlay'?'主图叠加':'独立窗格');button.setAttribute('aria-label','添加 '+def.id);button.onclick=()=>run(()=>{if(def.scriptKey){dialog.close();menu.open=false;root.dispatchEvent(new doc.defaultView.CustomEvent('lumen:script-editor',{detail:{key:def.scriptKey},bubbles:true,composed:true}));return;}const key=collection.add(def.id);pref.use(def.id);renderInstances();if(mode==='recent')renderCatalog();if(def.clickAnchor)anchorAt(key);});const description=make('small',(typeof def.description==='string'?def.description:'')||(isBuiltinIndicator(def.id)?descriptions[def.id]||'内置技术指标':'宿主注册的自定义指标')),pane=make('small',(def.pane==='overlay'?'主图叠加':'独立窗格')+' · '+(def.inputs.map(i=>i.label+' '+i.default).join(' / ')||'无参数'));if(!isBuiltinIndicator(def.id)){name.translate=false;description.translate=false;button.dataset.uiLiteral=def.name;}button.append(name,description,pane);
+   const card=make('div','');card.className='indicator-choice';card.dataset.indicatorId=def.id;const button=make('button',''),name=make('span',def.name);name.className='indicator-name';button.type='button';button.dataset.addIndicator=def.id;button.title=def.name+' · '+(def.pane==='overlay'?'主图叠加':'独立窗格');button.setAttribute('aria-label','添加 '+def.id);button.onclick=()=>run(()=>activate(def));const description=make('small',(typeof def.description==='string'?def.description:'')||(isBuiltinIndicator(def.id)?descriptions[def.id]||'内置技术指标':'宿主注册的自定义指标')),pane=make('small',(def.pane==='overlay'?'主图叠加':'独立窗格')+' · '+(def.inputs.map(i=>i.label+' '+i.default).join(' / ')||'无参数'));if(!isBuiltinIndicator(def.id)){name.translate=false;description.translate=false;button.dataset.uiLiteral=def.name;}button.append(name,description,pane);
    const star=make('button',favorites.has(def.id)?'★':'☆');if(!isBuiltinIndicator(def.id))star.dataset.uiLiteral=def.name;star.type='button';star.className='indicator-star';star.dataset.favoriteIndicator=def.id;star.setAttribute('aria-label','收藏 '+def.id);star.setAttribute('aria-pressed',String(favorites.has(def.id)));star.title=(favorites.has(def.id)?'取消收藏 ':'收藏 ')+def.name;star.onclick=()=>{pref.toggle(def.id);renderCatalog();};card.append(button,star);catalog.append(card);
   }
   if(!matches.length)catalog.append(make('p',category==='钱包/链上'?'钱包/链上指标需要宿主提供真实数据；不合成市场宽度或链上指标。':mode==='favorites'?'尚无匹配收藏，使用 ☆ 收藏指标':mode==='recent'?'尚无最近使用的匹配指标':'无匹配指标'));
@@ -80,5 +93,5 @@ export function mountIndicatorPicker({root,collection,listIndicators,subscribeIn
  const unsubscribe=subscribeIndicators(()=>{dirty=true;renderCatalog();renderInstances();});renderCatalog();renderInstances();
  async function load(){catalog.setAttribute('aria-busy','true');try{await loadBuiltinIndicators?.();if(!disposed){renderCatalog();renderInstances();error.textContent='';}}catch(e){if(!disposed){error.textContent='指标载入失败 · '+e.message;const retry=make('button','重试');retry.type='button';retry.onclick=load;error.append(retry);}}finally{if(!disposed)catalog.setAttribute('aria-busy','false');}}
  load();if(menu.open)show();
- return {refresh(){const previous=prefScope;preference();renderInstances();if(previous!==prefScope)renderCatalog();},focusKey(key){show();renderInstances();const item=[...instances.children].find(n=>n.dataset.indicatorKey===key);if(item){item.open=true;item.scrollIntoView({block:'nearest'});item.querySelector('input,select')?.focus();}},destroy(){stopAnchor?.();disposed=true;unsubscribe();menu.removeEventListener('toggle',onToggle);if(dialog.open)dialog.close();if(legacy&&slot?.isConnected){slot.replaceWith(legacy);}dialog.remove();style.remove();}};
+ return {activate,refresh(){const previous=prefScope;preference();renderInstances();if(previous!==prefScope)renderCatalog();},focusKey(key){show();renderInstances();const item=[...instances.children].find(n=>n.dataset.indicatorKey===key);if(item){item.open=true;item.scrollIntoView({block:'nearest'});item.querySelector('input,select')?.focus();}},destroy(){stopAnchor?.();disposed=true;unsubscribe();menu.removeEventListener('toggle',onToggle);if(dialog.open)dialog.close();if(legacy&&slot?.isConnected){slot.replaceWith(legacy);}dialog.remove();style.remove();}};
 }

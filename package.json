@@ -95,7 +95,7 @@
     "bench": "node scripts/bench.mjs",
     "build": "python3 build.py",
     "start": "python3 -m http.server 4173 --bind 127.0.0.1",
-    "test:browser": "node tests/workspace-browser.mjs && node tests/drawing-browser.mjs && node tests/wallet-markers-browser.mjs && node tests/wallet-list-browser.mjs && node tests/tail-bridge-browser.mjs && node tests/direct-browser.mjs",
+    "test:browser": "node tests/workspace-browser.mjs && node tests/navigation-browser.mjs && node tests/drawing-browser.mjs && node tests/wallet-markers-browser.mjs && node tests/wallet-list-browser.mjs && node tests/tail-bridge-browser.mjs && node tests/direct-browser.mjs",
     "example:dex": "node examples/real-markets/serve.mjs dex",
     "example:cex": "node examples/real-markets/serve.mjs cex",
     "test:markets": "node tests/real-markets-browser.mjs",

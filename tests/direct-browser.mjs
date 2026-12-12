@@ -448,6 +448,74 @@ async function inspectorLive(page){
  console.log('PASS opening the inspector shows the latest replaced and appended candle');
 }
 
+async function quickActions(page){
+ await page.evaluate(()=>harness.mountTwo());
+ await expectQuote(page,'first','180.25');
+ await expectQuote(page,'second','580.25');
+ const local=(id,part)=>page.locator(selector(id,part));
+ const first=local('first','#plot'),second=local('second','#plot');
+ await page.locator('#host-input').press('Control+k');
+ assert.equal(await page.locator('.quick-dialog').count(),0);
+ await first.press('Meta+k');
+ const search=local('first','.quick-dialog input');
+ await search.fill('EMA 37');
+ await local('first','#quick-results [role=option]').filter({hasText:'EMA 37'}).waitFor();
+ assert.equal(await local('second','.quick-dialog').count(),0);
+ await search.press('Enter');
+ await page.waitForFunction(()=>harness.chartElement('first').shadowRoot.getElementById('plot').lumenView.indicators.some(row=>row.params.period===37));
+ assert.deepEqual(await second.evaluate(p=>p.lumenView.indicators),[]);
+ await second.press('Control+k');
+ const other=local('second','.quick-dialog input');
+ await other.fill('trend line');
+ await local('second','#quick-results [role=option]').first().waitFor();
+ await other.press('Escape');
+ assert.ok(await second.evaluate(p=>p.getRootNode().activeElement===p));
+ await first.press('Alt+Enter');await settle(page);
+ assert.equal(await local('first','[data-legend-pane]').count(),0);
+ assert.equal(await local('second','[data-legend-pane]').count(),6);
+ await first.press('Control+k');
+ await search.waitFor();
+ await page.evaluate(()=>harness.destroyFirst());
+ await page.locator('.quick-dialog').waitFor({state:'detached'});
+ await second.press('Control+k');
+ await other.waitFor();
+ await other.press('Escape');
+ console.log('PASS quick actions stay with the focused chart, restore focus and dispose on unmount');
+}
+
+async function crowdedSearch(page){
+ await page.evaluate(()=>{harness.mountOne();harness.addCrowdedTrades();});
+ const local=part=>page.locator(selector('first',part));
+ await local('#trade-count').filter({hasText:'10000'}).waitFor({state:'attached'});
+ await local('#plot').press('Control+k');
+ const input=local('.quick-dialog input'),items=local('#quick-results [role=option]');
+ await local('[data-group=wallet]').click();
+ await items.first().waitFor();
+ assert.equal(await items.count(),40);
+ assert.equal(await items.first().getAttribute('aria-setsize'),'10000');
+ for(let i=0;i<41;i++)await input.press('ArrowDown');
+ assert.equal(await input.getAttribute('aria-activedescendant'),'quick-option-41');
+ await input.fill('acct-82');
+ assert.equal(await items.first().getAttribute('aria-setsize'),'100');
+ await input.press('Escape');
+ await local('#trade-side').evaluate(el=>{el.value='buy';el.dispatchEvent(new Event('change'));});
+ await local('#quick-search').click();
+ await input.fill('acct-82');
+ await local('.quick-dialog [role=status]').waitFor();
+ assert.equal(await items.count(),0);
+ await input.fill('acct-99');
+ assert.equal(await items.first().getAttribute('aria-setsize'),'100');
+ await input.press('Enter');
+ const detail=local('#trade-detail');
+ await detail.locator('.trade-wallet').waitFor();
+ // Another layout pass must keep the receipt even if the badge cannot fit.
+ await page.evaluate(()=>harness.resizeFirst(500));await settle(page);
+ assert.ok(await detail.isVisible());
+ assert.equal(await detail.locator('.trade-wallet').textContent(),'Index 99');
+ assert.equal(await detail.locator('time').getAttribute('datetime'),'2026-12-03T11:14:59.550Z');
+ console.log('PASS paged wallet search, side filter and exact receipt after a crowded redraw');
+}
+
 async function walletBadge(page){
  await page.goto(origin+'/product/examples/direct.html');
  const group=page.locator('.trade-marker.trade-cluster[data-primary="true"]');
@@ -478,6 +546,8 @@ async function walletBadge(page){
 try{
  browser=await chromium.launch(testBrowserOptions());
  await isolated({width:1440,height:900},desktop);
+ await isolated({width:1440,height:900},quickActions);
+ await isolated({width:1280,height:800},crowdedSearch);
  await isolated({width:390,height:844},touch,{mobile:true});
  await isolated({width:390,height:844},walletBadge,{mobile:true});
  await isolated({width:1440,height:900},inspectorLive);

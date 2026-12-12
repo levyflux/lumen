@@ -163,7 +163,14 @@ function createTradeLayer(root, detail, opts = {}) {
     if(!button || !plot)return;
     const chart=detail.offsetParent;
     if(!chart)return;
-    const box=chart.getBoundingClientRect(), pin=button.getBoundingClientRect();
+    const box=chart.getBoundingClientRect();
+    let pin=button.getBoundingClientRect();
+    // A search or list selection can belong to a crowded candle whose badge
+    // has no collision-free slot. Pin the receipt to that candle instead.
+    if(button.hidden&&selectedPoint?.button===button&&selectedPoint.point){
+      const {x,y}=selectedPoint.point,origin=root.getBoundingClientRect();
+      pin={left:origin.left+x,right:origin.left+x,top:origin.top+y,width:0,height:0};
+    }
     if(detail.dataset.preview==='true'){
       const origin=root.getBoundingClientRect();
       detail.style.maxWidth=Math.max(0,Math.min(280,plot.width-16))+'px';
@@ -253,7 +260,16 @@ function createTradeLayer(root, detail, opts = {}) {
     if(method==='previewGroup')detail.hidden=true;
     else{detail.textContent='正在载入成交详情…';detail.hidden=false;positionDetail();}
     if(!__DIRECT_ONLY__){walletUI=createWalletDetailUI(walletContext());walletUI[method](...args);return;}
-    walletUIPromise??=import('./wallet-detail-ui.mjs').then(({createWalletDetailUI})=>{walletUI=createWalletDetailUI(walletContext());const intent=walletIntent,g=intent?.args[0];if(g?.button.isConnected&&!g.button.hidden&&selection===intent.selection&&(intent.method!=='previewGroup'||hovered===g&&g.hoverPreview))walletUI[intent.method](...intent.args);}).catch(()=>{walletUIPromise=null;if(!detail.hidden){detail.textContent='成交详情暂不可用 · 再次点击重试';}});
+    walletUIPromise??=import('./wallet-detail-ui.mjs').then(({createWalletDetailUI})=>{
+      walletUI=createWalletDetailUI(walletContext());
+      const intent=walletIntent,group=intent?.args[0];
+      if(!group?.button.isConnected||selection!==intent.selection)return;
+      if(intent.method==='previewGroup'&&(group.button.hidden||hovered!==group||!group.hoverPreview))return;
+      walletUI[intent.method](...intent.args);
+    }).catch(()=>{
+      walletUIPromise=null;
+      if(!detail.hidden)detail.textContent='成交详情暂不可用 · 再次点击重试';
+    });
   }
   function showMembers(...args){requestWalletUI('showMembers',args);}
   function showGroup(...args){requestWalletUI('showGroup',args);}
@@ -372,12 +388,13 @@ function createTradeLayer(root, detail, opts = {}) {
     for(const [key,item] of groups)if(!bins.has(key)){if(hovered===item){hovered=null;if(detail.dataset.preview==='true')clearSelection();}if(focused===item)focused=null;item.button.remove();groups.delete(key);}
     placements=placeMarkers(candidates,{bounds:bounds||{left:0,right:width,top,bottom},edgeBounds,protectedRects,candleRects,slotWidth:Math.abs(x(start+1)-x(start))});
     let current;
-    for(const p of placements){const item=groups.get(p.key),button=item.button;applyMarkerPlacementState(button,p);if(p.hidden)continue;
+    for(const p of placements){const item=groups.get(p.key),button=item.button;applyMarkerPlacementState(button,p);
+      if(selection!==null){const i=item.trades.findIndex(t=>t.key===selection);if(i>=0)current={item,index:i};}
+      if(p.hidden)continue;
       item.densePosition=p;
       if(item.left!==p.x){button.style.left=p.x+'px';item.left=p.x;}if(item.top!==p.y){button.style.top=p.y+'px';item.top=p.y;}if(item.width!==p.size){button.style.width=p.size+'px';item.width=p.size;}if(item.height!==p.height){button.style.height=p.height+'px';item.height=p.height;}
-      if(selection!==null){const i=item.trades.findIndex(t=>t.key===selection);if(i>=0)current={item,index:i};}
     }
-    if(selection!==null){if(!current||current.item.button.hidden)clearSelection();else if(memberListOpen)showMembers(current.item,current.index);else showGroup(current.item,current.index);}
+    if(selection!==null){if(!current)clearSelection();else if(memberListOpen)showMembers(current.item,current.index);else showGroup(current.item,current.index);}
     if(selection===null&&hovered?.hoverPreview){if(hovered.button.isConnected&&!hovered.button.hidden)previewGroup(hovered);else detail.hidden=true;}
     paintAnchors();
   }
@@ -516,7 +533,7 @@ function createTradeLayer(root, detail, opts = {}) {
       if(position.mode==='edge'){button.style.setProperty('--edge-tick',position.tickOffset+'px');button.style.setProperty('--edge-count',position.pillOffset+'px');pill.hidden=true;pill.textContent='';}
     }
     if (selection !== null) {
-      if (!current||current.item.button.hidden) clearSelection();
+      if (!current) clearSelection();
       else if (selectedButton !== current.item.button || current.contentsChanged) {
         if(memberListOpen && current.item.members.size>1)showMembers(current.item,current.index);
         else showGroup(current.item,current.index);
@@ -533,7 +550,12 @@ function createTradeLayer(root, detail, opts = {}) {
   function selectTrade(key) {
     for(const group of groups.values()){
       const i=group.trades.findIndex(trade=>trade.key===key);
-      if(i>=0){showGroup(group,i);return true;}
+      if(i>=0){
+        clearTimeout(hoverTimer);
+        for(const item of groups.values())item.hoverPreview=false;
+        showGroup(group,i);
+        return true;
+      }
     }
     return false;
   }

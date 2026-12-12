@@ -104,6 +104,7 @@ GHOST · 本地复制|Local bar copy|本地复制
 Lumen · 行情工作台|Lumen · Market workspace
 off|Off|关闭
 共 {n} 根 K 线|{n} bars
+已加载 {n} 根 K 线|{n} bars loaded
 加载行情…|Loading market data…
 买|Buy
 卖|Sell
@@ -119,6 +120,35 @@ off|Off|关闭
 品种|Symbol
 24 小时涨跌|24-hour change
 本地模拟|Local simulation
+快速搜索|Quick search
+历史导航|History navigator
+区间涨跌幅|Visible change
+可见 K 线 {n} 根|{n} bars
+24 小时最低|24h low
+24 小时最高|24h high
+放大主图|Maximize price chart
+还原副图|Restore panes
+搜索指标、绘图、钱包或操作|Search indicators, drawings, wallets or actions
+图表操作搜索|Chart command search
+查无结果，请尝试其他关键词|No matches. Try another keyword.
+选择结果|Select
+执行操作|Run
+快捷操作加载失败，请重试|Could not load quick actions. Try again.
+图表类型|Chart type
+图表视图|Chart view
+切换钱包标记|Toggle wallet markers
+线形图|Line chart
+面积图|Area chart
+普通蜡烛|Candlesticks
+空心蜡烛图|Hollow candles
+美国线|OHLC bars
+平均蜡烛|Heikin Ashi
+图表恢复默认范围|Reset visible range
+前往最新|Go to latest
+指标周期超出允许范围|Period outside the allowed range
+指标已添加|Indicator added
+已定位 K 线，当前未显示该成交标记|Bar located. This trade marker is hidden.
+图表操作失败，请重试|Chart action failed. Try again.
 K 线周期|Chart interval
 K 线回放|Bar replay
 指标|Indicators
@@ -201,6 +231,8 @@ EMA 20 · 副图|EMA 20 · Separate pane
 正在载入图表…|Loading chart…
 指标显隐|Indicator visibility
 当前蜡烛指标读数|Indicator values for this bar
+返回主图 ↑|Back to price ↑
+正在载入…|Loading…
 浏览副图 ↓|Browse panes ↓
 仓位测算|Position sizing
 关闭仓位测算|Close position sizing

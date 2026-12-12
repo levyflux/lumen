@@ -15,6 +15,7 @@ function mountWorkspaceAppearance(redraw,{root,body,appearanceSize}) {
     mobile:matchMedia('(max-width: 700px)')
   };
   const {desktop,mobile}=sizes;
+  const wide = !body.classList.contains('embedded') && matchMedia('(min-width: 1240px)');
   const themes = {a: 'dark', b: 'light', c: 'dark'};
   const schemes = new Set(['default', 'dark', 'light']);
   const preferenceKey = 'lumen.workspace-appearance.v1';
@@ -33,7 +34,7 @@ function mountWorkspaceAppearance(redraw,{root,body,appearanceSize}) {
   }
 
   function syncPanel() {
-    const defaultOpen = activeTheme === 'b' && desktop.matches && !body.classList.contains('embedded');
+    const defaultOpen = !!wide && (activeTheme === 'b' && desktop.matches || activeTheme === 'a' && wide.matches);
     const open = sideByTheme[activeTheme] ?? defaultOpen;
     body.classList.toggle('panels-open', open);
     panel.hidden = !open;
@@ -176,12 +177,14 @@ function mountWorkspaceAppearance(redraw,{root,body,appearanceSize}) {
   if(root!==document)body.ownerDocument.addEventListener('pointerdown',closeOutside);
   const onDesktop=()=>{syncPanel();redraw();};
   const onMobile=()=>setTools(false);
+  if(wide)wide.addEventListener('change',onDesktop);
   desktop.addEventListener('change',onDesktop);
   mobile.addEventListener('change',onMobile);
   syncAppearance();
   return {get ready(){return sheetReady;},destroy(){
     cleanupMobile();
     if(root!==document)body.ownerDocument.removeEventListener('pointerdown',closeOutside);
+    if(wide)wide.removeEventListener('change',onDesktop);
     desktop.removeEventListener('change',onDesktop);
     mobile.removeEventListener('change',onMobile);
   }};

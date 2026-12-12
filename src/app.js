@@ -104,10 +104,11 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
   const signatures={...metricNames,VWAP:'VWAP · UTC',SUPER:'Supertrend (10, 3)',DONCH:'Donchian 20',KELT:'Keltner (20, 2)',STOCHRSI:'Stoch RSI (14, 14, 3, 3)',ADX:'ADX 14',CCI:'CCI 20',MFI:'MFI 14',WR:'Williams %R 14',BOLL:'BOLL (20, 2)',SMA:'SMA 20',EMA:'EMA 20',EMA_PANE:'EMA 20 · 副图',RSI:'RSI 14',MACD:'MACD (12, 26, 9)',STOCH:'STOCH (14, 3)',ATR:'ATR 14',OBV:'OBV',ROC:'ROC 12'};
   const plotScroll=$('plot-scroll'), plotStack=$('plot-stack'), browseStudies=$('browse-studies');
   const hiddenStudies=new Set();
+  let focused=false;
   const defaultPanes=['EMA_PANE','RSI','MACD','STOCH','ATR','OBV'];
   const studyPicker=mountStudyPicker({
     overlays:$('overlay'),panes:$('study'),root:$('study-options'),preset:$('study-preset'),clear:$('study-clear'), defaultPanes, initialPanes,
-    onChange(keys){renderFrame.studyPlan=undefined;for(const key of keys)hiddenStudies.delete(key);schedule();}
+    onChange(keys){if(focused)focusChart(false);renderFrame.studyPlan=undefined;for(const key of keys)hiddenStudies.delete(key);schedule();}
   });
   const overlayStyle={
     EMA:{ink:1},SMA:{ink:2},VWAP:{ink:3},BOLL:{ink:4},DONCH:{ink:5},KELT:{ink:3,dash:[6,4]},SUPER:{ink:1}
@@ -116,6 +117,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
   const compactLabels={EMA_PANE:'EMA 20',STOCH:'随机 K/D',SUPER:'Supertrend',DONCH:'Donchian',KELT:'Keltner',STOCHRSI:'Stoch RSI',WR:'%R'};
   let extraStudyHeight=0;
   function refreshStudyScroll(){
+    browseStudies.dataset.back=String(plotScroll.scrollTop>0);
     browseStudies.textContent=plotScroll.scrollTop>0?'返回主图 ↑':'浏览副图 ↓';
   }
   plotScroll.addEventListener('scroll',refreshStudyScroll,{passive:true});
@@ -168,7 +170,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
   const indicatorChanged=()=>{indicatorState=undefined;publicDefaults.clear();indicatorUI?.refresh();schedule();};
   if(bootstrapModels)bootstrapModels.indicatorsChanged=indicatorChanged;
   const indicatorCollection=bootstrapModels?.indicators||createIndicatorCollection({scope:location.pathname+':'+(drawingScope||markerScope||'standalone'),onChange:indicatorChanged});
-  const indicatorArgs={collection:indicatorCollection,listIndicators,subscribeIndicators,isBuiltinIndicator,loadBuiltinIndicators};
+  const indicatorArgs={onAdded:def=>{if(focused&&def.pane==='separate')focusChart(false);},collection:indicatorCollection,listIndicators,subscribeIndicators,isBuiltinIndicator,loadBuiltinIndicators};
   indicatorUI=__DIRECT_ONLY__?mountDeferredUI({root:$('public-indicators'),menu:root.querySelector('.indicator-menu'),load:()=>import('./optional-editors.mjs'),mount:'mountIndicatorPicker',args:indicatorArgs}):mountIndicatorPicker({root:$('public-indicators'),...indicatorArgs});
   const scripts=mountScriptLauncher({root,element:body,collection:indicatorCollection,controls:()=>alerts,queued:bootstrapModels?.scriptsQueue});
   let mobileSymbol;
@@ -246,6 +248,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
   const flowModel=createWalletFlow({scope:location.pathname+':'+(drawingScope||markerScope||'chart'),options:flowOptions||{},onChange(){flowDirty=true;schedule();}});
   flowUI=__DIRECT_ONLY__?mountDeferredUI({root:$('wallet-flow-controls'),menu:$('wallet-flow-menu'),load:()=>import('./optional-editors.mjs'),mount:'mountWalletFlowControls',args:{model:flowModel,formatVolume}}):mountWalletFlowControls({root:$('wallet-flow-controls'),model:flowModel,formatVolume});
 
+  let displayedTrades=[];
   function filterTrades(){
     const active=$('wallet').value;
     const side=$('trade-side').value;
@@ -264,20 +267,28 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
       return;
     }
     if(rows.length&&!tradeLayer)tradeLayer=markerFactory($('trade-layer'),$('trade-detail'),{formatPrice,formatVolume,visibility:avatars.visibility,effects:fx,appearance:()=>appearance.view?.options.wallet,whaleUsd:()=>appearance.view?.options.wallet.whaleUsd??flowModel.options.whaleUsd,onVisibilityChange:refreshAvatarSettings,redraw:schedule});
+    displayedTrades=rows;
     tradeLayer?.setTrades(rows);$('trades-list').replaceChildren();
     if(!rows.length){$('trades-list').textContent='暂无成交记录';schedule();return;}
-    renderTradeList($('trades-list'),rows,formatPrice,(t,side)=>{
-        if(!count){announce('暂无对应 K 线');return;}
-        const index=Math.floor(timeIndex(t.time));
-        if(index<0||index>=count||hostInterval&&t.time>=barTime(index)+hostInterval){announce('成交时间不在当前历史中');return;}
-        if(!showTrades)$('toggle-trades').click();
-        if($('tool').value!=='平移'){$('tool').value='平移';$('tool').dispatchEvent(new Event('change'));}
-        initializeView();
-        stopReplay();pan(index+Math.ceil(span*.55));hover=null;inspectedTime=barTime(index);
-        draw();tradeLayer.selectTrade(rows.indexOf(t));canvas.focus();announce(t.wallet+' '+side+' '+formatPrice(t.price));
-
-    });
+    renderTradeList($('trades-list'),rows,formatPrice,selectTrade);
     schedule();
+  }
+  function selectTrade(t,side){
+    const indexInList=displayedTrades.indexOf(t);
+    if(indexInList<0){announce('暂无成交记录');return;}
+    if(!count){announce('暂无对应 K 线');return;}
+    const index=Math.floor(timeIndex(t.time));
+    if(index<0||index>=count||hostInterval&&t.time>=barTime(index)+hostInterval){announce('成交时间不在当前历史中');return;}
+    if(!showTrades)$('toggle-trades').click();
+    if($('tool').value!=='平移'){$('tool').value='平移';$('tool').dispatchEvent(new Event('change'));}
+    initializeView();
+    if(!embedded&&body.ownerDocument.defaultView.matchMedia('(max-width: 850px)').matches&&!inspectorPanel.hidden)$('panel-close').click();
+    stopReplay();pan(index+Math.ceil(span*.55));hover=null;inspectedTime=barTime(index);
+    draw();
+    const selected=tradeLayer.selectTrade(indexInList);
+    canvas.focus({preventScroll:true});
+    if(selected)announce(t.wallet+' '+side+' '+formatPrice(t.price),true);
+    else announce('已定位 K 线，当前未显示该成交标记');
   }
   function receiveTrades(input){
     legacyTrades=[...input];rebuildTrades();
@@ -342,7 +353,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
     if(event.altKey&&event.key.toLowerCase()==='r'&&!event.shiftKey){event.preventDefault();reset();return;}
     if(event.altKey&&event.key.toLowerCase()==='a'){event.preventDefault();alerts.createAt(alertHoverPrice);}
     else if(event.altKey&&shortcuts[event.key.toLowerCase()]){event.preventDefault();$('tool').value=shortcuts[event.key.toLowerCase()];$('tool').dispatchEvent(new Event('change'));}
-    else if(event.key==='Escape'){event.preventDefault();$('tool').value='平移';$('tool').dispatchEvent(new Event('change'));}
+    else if(event.key==='Escape'&&$('tool').value!=='平移'){event.preventDefault();$('tool').value='平移';$('tool').dispatchEvent(new Event('change'));}
     else if(['Delete','Backspace'].includes(event.key)&&selectedDrawing>=0&&!event.defaultPrevented){event.preventDefault();deleteSelection();}
   }
   body.ownerDocument.addEventListener('keydown',onDrawingShortcut);
@@ -363,11 +374,16 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
     writeText($('quote'),count?(quoteText??formatPrice(bars[count*5-2])):'—');
     if(count!==displayedCount){
       displayedCount=count;
-      writeText($('stats'),count?'共 '+count.toLocaleString()+' 根 K 线':'暂无成交数据');
+      writeText($('stats'),count?(embedded?'共 ':'已加载 ')+count.toLocaleString()+' 根 K 线':'暂无成交数据');
     }
   }
   const overview=historyOverview($('history'),$('scrub'),$('windowbox'));
-  $('scrub').oninput=()=>{initializeView();stopReplay();pan(Number($('scrub').value)+span);};
+  const navigatorView=embedded?null:mountNavigator(root);
+  if(!embedded)$('navigator').append(browseStudies);
+  $('scrub').oninput=()=>{
+    initializeView();stopReplay();defaultWindow=false;hover=null;inspectedTime=null;
+    pan(Number($('scrub').value)+span);
+  };
   const pickTool=mountToolRail($('tool-rail'),$('tool'));
   function studyControls(){
     $('log').onchange=schedule;
@@ -606,6 +622,10 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
         if(pane==='overlay')overlayKeys.push(row.key);
       }
       if(ma&&!studyPicker.overlays.has('SMA'))overlayKeys.push('SMA');
+      const canFocus=!minimal&&selectedPanes.some(key=>!hiddenStudies.has(key));
+      $('focus').hidden=!canFocus;
+      if(focused&&!canFocus)focusChart(false);
+      if(focused)selectedPanes.length=0;
       plan=renderFrame.studyPlan={rows:addedIndicators,flow:flowVisible,minimal,ma,selectedPanes,overlayKeys,paneNames:minimal?[]:selectedPanes.filter(key=>!hiddenStudies.has(key))};
     }
     const {selectedPanes,overlayKeys,paneNames}=plan;
@@ -692,6 +712,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
     const timeRange=count?getTimeWindow(start,end,width,future):null;
     const visibleDates=timeRange?.dates??'';
     overview(bars,count,end,span,visibleDates);
+    navigatorView?.(bars,count,end,span,period);
     writeText($('range-date'),visibleDates);
     const latestHidden=!count||end===count;
     if($('latest').hidden!==latestHidden)$('latest').hidden=latestHidden;
@@ -1413,20 +1434,58 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
     if(!count)return;
     initialViewPending=false;
     const cutoff=ms===Infinity?0:Math.max(0,Math.ceil(timeIndex(barTime(count-1)+(timestamps?hostInterval||1:period*60000)-ms)));
-    span=Math.max(1,count-cutoff);latest();
+    defaultWindow=false;span=Math.max(1,count-cutoff);latest();
   }
   $('range-six').onclick=()=>showRange(6*3600000);$('range-day').onclick=()=>showRange(86400000);$('range-all').onclick=()=>showRange(Infinity);
   $('percent').onclick=()=>{$('percent').setAttribute('aria-pressed',String(percentScale=!percentScale));schedule();};
   $('log').oninput=()=>$('log-short').setAttribute('aria-pressed',String($('log').checked));
   $('log-short').onclick=()=>$('log').click();
   function focusChart(on){
-    body.classList.toggle('focused',on);$('focus').setAttribute('aria-pressed',on);
-    $('focus').textContent=on?'退出专注':'专注';
-    if(on)canvas.focus({preventScroll:true});else $('focus').focus({preventScroll:true});
+    focused=on;renderFrame.studyPlan=undefined;
+    const button=$('focus');
+    button.setAttribute('aria-pressed',String(on));
+    button.title=on?'还原副图':'放大主图';
+    button.setAttribute('aria-label',button.title);
+    plotScroll.scrollTop=0;
     schedule();
   }
-  $('focus').onclick=()=>focusChart(!body.classList.contains('focused'));
-  root.addEventListener('keydown',e=>{if(e.key==='Escape'&&body.classList.contains('focused')&&!e.defaultPrevented)focusChart(false);});
+  $('focus').onclick=()=>focusChart(!focused);
+  const searchButton=$('quick-search');
+  const keyHint=searchButton.querySelector('kbd');
+  if(keyHint&&/Mac|iPhone|iPad/.test(body.ownerDocument.defaultView.navigator?.platform))keyHint.textContent='⌘ K';
+  let quickSearch;
+  async function openSearch(){
+    if(searchButton.hasAttribute('aria-busy')||quickSearch?.open)return;
+    searchButton.setAttribute('aria-busy','true');
+    try{
+      const {openQuickSearch}=await import('./quick-search.mjs');
+      if(disposed)return;
+      quickSearch=openQuickSearch({
+        root,body,canvas,embedded,localLabel,announce,drawingTools,appearance,indicatorUI,indicatorArgs,
+        getTrades(){
+          const visibility=avatars?.visibility;
+          return visibility&&(visibility.mode!=='all'||visibility.hidden.length)
+            ?displayedTrades.filter(visibility.allows):displayedTrades;
+        },
+        selectTrade,formatPrice
+      });
+      quickSearch.addEventListener('close',event=>{
+        if(quickSearch===event.target)quickSearch=undefined;
+      },{once:true});
+    }catch{if(!disposed)announce('快捷操作加载失败，请重试');}
+    finally{searchButton.removeAttribute('aria-busy');}
+  }
+  searchButton.onclick=openSearch;
+  function onWorkspaceKey(e){
+    if(e.defaultPrevented||e.isComposing||e.repeat||e.shiftKey||e.composedPath().some(el=>el.matches?.('input,textarea,select,[contenteditable],dialog')))return;
+    if(!e.altKey&&(e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){
+      e.preventDefault();openSearch();
+    }else if(e.altKey&&!e.ctrlKey&&!e.metaKey&&e.key==='Enter'&&!$('focus').hidden){
+      e.preventDefault();focusChart(!focused);
+    }else if(e.key==='Escape'&&focused&&$('trade-detail').hidden&&$('tool').value==='平移'){
+      e.preventDefault();focusChart(false);
+    }
+  }
   $('save').onclick=async()=>{
     if(!count)return;
     const saveButton=$('save');saveButton.disabled=true;saveButton.setAttribute('aria-busy','true');
@@ -1603,6 +1662,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
     uiGeometry.invalidate(true);schedule();
   }
   const releaseAppearance=mountWorkspaceAppearance(appearanceChanged,{root,body,appearanceSize});
+  root.addEventListener('keydown',onWorkspaceKey);
   const observer=new ResizeObserver(([entry])=>{
     const {width,height}=entry.contentRect;
     if(Math.round(width)!==drawnWidth || Math.round(height)!==drawnHeight || devicePixelRatio!==drawnDpr)schedule();
@@ -1673,6 +1733,7 @@ function mountWorkspace({root=document,body=document.body,embedded:useHostData=f
     },
     destroy(){
       releaseLanguage?.();renderFrame.styleCache?.destroy();renderFrame.legendBounds?.destroy();
+      root.removeEventListener('keydown',onWorkspaceKey);quickSearch?.close();
       mobile.destroy();appearance.destroy();plotStack.removeEventListener('wheel',onPlotWheel);contextRequest++;contextMenu?.destroy();drawingUI?.destroy();uiGeometry.destroy();releasePerf?.();fx?.destroy();disposed=true;overlayLayer.destroy();scripts.destroy();studyPicker.destroy();indicatorUI.destroy();flowUI?.destroy?.();indicatorCollection.destroy();alerts.destroy();protectedRegistry.clear();body.ownerDocument.removeEventListener('keydown',onMarkerShortcut);body.ownerDocument.removeEventListener('keydown',onDrawingShortcut);
       observer.disconnect();
       releaseAppearance.destroy();

@@ -16,10 +16,13 @@ The reference is the owner's local, read-only 1440×900 TradingView Advanced Cha
 | Code / addresses / hashes | Explicit mono only where needed |
 | Spacing | 4px steps; border/stroke widths, badges, geometry and legacy viewport allocation are deliberate exceptions |
 | Controls / panel radius | 4px / 6px |
-| Up / down | #089981 / #f23645 |
-| Background / panel | #0f0f0f / #131722 |
-| Grid | #ffffff0a (3.9% alpha); fewer horizontal price lines |
-| Crosshair chip | #363a45, primary text, 11px |
+| Base up / down | #089981 / #f23645 |
+| Dark workspace up / down | #22c8a0 / #ff6679 |
+| Background / panel / toolbar | #0f0f0f / #0d111a / #141a26 |
+| Grid | #ffffff0d (5.1% alpha) |
+| Crosshair chip | #303c50, primary text, 11px |
+
+The standalone chart uses a 24-hour watchlist and a history slider. The footer change compares the first visible open with the last visible close, using the underlying candles for every chart style. The watchlist opens by default on the standard theme at 1240px and above. A saved panel choice takes precedence.
 
 Alternate accessible up/down colors remain available. Tool icons are original simple paths in `src/icons.mjs`: 18px, 1.5px stroke, currentColor, shared caps/joins. Existing buttons retain their real tools/shortcuts/aria labels; the icon library does not imply every host exposes every control. Buttons have consistent hover/press/active/focus states and tooltips. No fake instruments/timeframes are added.
 

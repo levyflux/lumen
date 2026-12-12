@@ -60,13 +60,18 @@ function marketTile(button,market,data,index,formatPrice) {
   const last=data[data.length-2],change=(last/data[start*5]-1)*100;
   const price=el('span','market-price',formatPrice(last));
   price.append(el('small',change>=0?'rise':'fall',(change>=0?'+':'')+change.toFixed(2)+'%'));
-  const spark=el('canvas','spark');spark.width=148;spark.height=48;spark.ariaHidden='true';
   const values=Array.from({length:48},(_,i)=>data[5*(start+Math.round(i*(sample-start-1)/47))+3]);
-  const low=Math.min(...values),high=Math.max(...values),pen=spark.getContext('2d');
-  pen.strokeStyle=change>=0?'#469f7a':'#ce7779';pen.lineWidth=2.8;pen.beginPath();
-  values.forEach((v,i)=>{const x=i*147/47,y=44-(v-low)/(high-low||1)*40;i?pen.lineTo(x,y):pen.moveTo(x,y);});pen.stroke();
+  const low=Math.min(...values),high=Math.max(...values);
+  const svg=tag=>button.ownerDocument.createElementNS('http://www.w3.org/2000/svg',tag);
+  const line=svg('svg'),trace=svg('polyline');
+  line.setAttribute('viewBox','0 0 148 48');
+  line.setAttribute('preserveAspectRatio','none');
+  line.setAttribute('aria-hidden','true');
+  line.classList.add('spark-line',change>=0?'rise':'fall');
+  trace.setAttribute('points',values.map((v,i)=>(i*147/47).toFixed(1)+','+(44-(v-low)/(high-low||1)*40).toFixed(1)).join(' '));
+  line.append(trace);
   button.className='watch-row';button.setAttribute('aria-label',name+' · '+symbol);button.title=name+' · 近 24 小时';
-  button.replaceChildren(coin,title,spark,price);
+  button.replaceChildren(coin,title,line,price);
 }
 
 function historyOverview(canvas,slider,windowBox) {
@@ -136,7 +141,8 @@ function demoTradeAvatar(index) {
 
 function mountToolRail(root,picker) {
   const buttons=[...root.querySelectorAll('button')];
-  const kinds=new Map(buttons.map(button=>[button,button.getAttribute('aria-label')]));
+  // Option values are stable across translations of the rail's accessible names.
+  const kinds=new Map(buttons.map((button,i)=>[button,picker.options[i].value]));
   root.addEventListener('click',event=>{
     const button=event.target.closest('button');
     if(!button)return;
@@ -152,4 +158,28 @@ function mountToolRail(root,picker) {
   picker.addEventListener('change',reflect);
   reflect();
   return index=>buttons[index]?.click();
+}
+
+// The demo has contiguous, fixed-interval candles. Its range presets operate on
+// raw market bars even when the chart is displaying a derived price style.
+function mountNavigator(root) {
+  const get=id=>root.getElementById(id);
+  get('navigator').hidden=false;
+  const slider=get('scrub'),summary=get('window-bars'),change=get('window-return');
+  const presets=[[get('range-six'),360],[get('range-day'),1440],[get('range-all'),Infinity]];
+  let previousBars,previousEnd,previousSpan;
+  return (bars,count,end,span,period)=>{
+    if(previousBars===bars&&previousEnd===end&&previousSpan===span)return;
+    previousBars=bars;previousEnd=end;previousSpan=span;
+    slider.style.setProperty('--window-width',100*span/count+'%');
+    for(const [button,minutes] of presets){
+      const matches=end===count&&(minutes===Infinity?span===count:span*period===minutes);
+      button.setAttribute('aria-pressed',String(matches));
+    }
+    writeText(summary,'可见 K 线 '+span+' 根');
+    const first=bars[(end-span)*5],last=bars[end*5-2];
+    const pct=first?(last-first)/Math.abs(first)*100:null;
+    change.className=pct===null?'':pct<0?'fall':'rise';
+    writeText(change,pct===null?'—':(pct>=0?'+':'')+pct.toFixed(2)+'%');
+  };
 }
