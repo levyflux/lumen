@@ -104,6 +104,12 @@ Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. Th
 
 ## 30-second quick start
 
+**Install.** Add the package to a project that uses a bundler such as Vite or webpack, then import the chart from `lumen-ohlcv/chart` as in the embed below. To look around first, open the [live demo](https://levyflux.github.io/lumen/).
+
+```sh
+npm i lumen-ohlcv
+```
+
 **Open the workspace.** From a built checkout, run `npm start` and open [the standalone chart](http://127.0.0.1:4173/dist/index.html) or [the recorded demo](http://127.0.0.1:4173/examples/demo/). On a fresh clone, follow [Build & run](#build) first.
 
 **Try quick search.** Click the magnifying glass or press `⌘K` or `Ctrl+K` with the chart focused. Type `EMA 50` and press Enter to add the moving average. In the standalone chart, search for `Orbit` to jump to a sample trade. Use `Alt+Enter` to hide or restore the lower panes. Drag the standalone chart’s history strip to move through earlier bars without changing zoom.
