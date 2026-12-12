@@ -13,7 +13,7 @@ node tools/check-pine-corpus.mjs
 npm pack --offline --dry-run --ignore-scripts
 ```
 
-The build compiles the Rust engine from `src/lib.rs` with the Cargo lockfile, then bundles the standalone page, styles, modules and workers into `dist/`. Run `npm start` and open [the standalone workspace](http://127.0.0.1:4173/dist/index.html). The npm package includes the built runtime. Packing reads the existing build.
+The build compiles the small Rust/WASM bar-aggregation module from `src/lib.rs` with the Cargo lockfile, then bundles the standalone page, styles, modules and workers into `dist/`. Run `npm start` and open [the standalone workspace](http://127.0.0.1:4173/dist/index.html). The npm package includes the built runtime. Packing reads the existing build.
 
 `lib/` contains the public JavaScript entry points and `src/` contains their implementation. The optional comparison harness in `benchmarks/` has its own dependency lockfile.
 
@@ -50,5 +50,14 @@ Run `node scripts/gen-perf-chart.mjs` to reproduce the light and dark comparison
 - Datafeeds and plugins: exercise validation, unsubscribe, failed setup and disposal. Use synthetic or recorded input and label its provenance.
 - Renderer and UI: exercise the original user action, keyboard focus and narrow viewports. Record the browser, fixture and timing metric for performance claims. [Measurement scopes](docs/performance.md#rc48-desktop-comparison)
 - Public API: update runtime, declarations, docs and both language entry pages together. Check the named exports and packed contents from a consumer's perspective.
+
+## Third-party data plugins
+
+Plugins that draw data from an outside service (sentiment, on-chain metrics, news counts and similar) are welcome as examples:
+
+- Put them under `examples/plugins/` and draw through the public plugin API, for example `api.addMarkers()` as in [session-highlight.mjs](examples/plugins/session-highlight.mjs). Do not reuse wallet-trade markers for non-trade data.
+- Start with a fixture-only pull request: a small synthetic fixture that anyone can run offline, covering both an ordinary case and the case the plugin highlights.
+- A live provider connection is optional and must be opt-in. Keep API keys and other credentials out of the repository.
+- Document how the plugin derives its signal and how each data point is matched to a candle. If the data only makes sense on some intervals (for example daily counts on 1D), clear the overlay on the others.
 
 For a bug report, include the version, minimal reproduction, expected result and observed result. Remove private data and credentials. For a pull request, list checks actually run and any browser or platform coverage still needed.

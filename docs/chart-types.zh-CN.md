@@ -342,7 +342,7 @@
 | drawing-fibonacci | 斐波那契 |
 | drawing-rectangle | 矩形 |
 | perpetual | BTC 永续（归档快照） |
-| pine | Pine 均线脚本 |
+| pine | 均线脚本（Lumen Script） |
 | wallet | 钱包标记（合成交易样本） |
 | crypto | 加密工作区（录制行情） |
 | dex | DEX 池（归档快照） |

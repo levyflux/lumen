@@ -1,4 +1,6 @@
-# Pine compatibility
+# Lumen Script: Pine Script® syntax compatibility
+
+TradingView and Pine Script are trademarks of TradingView, Inc. Lumen is an independent project and is not affiliated with or endorsed by TradingView.
 
 ## Current compatibility
 

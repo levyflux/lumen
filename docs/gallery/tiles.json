@@ -160,8 +160,8 @@
   },
   {
     "id": "pine",
-    "titleEn": "Pine moving-average script",
-    "titleZh": "Pine 均线脚本",
+    "titleEn": "Moving-average script (Lumen Script)",
+    "titleZh": "均线脚本（Lumen Script）",
     "anchor": "gallery-scenes",
     "scene": "pine"
   },
