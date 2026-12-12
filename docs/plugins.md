@@ -32,6 +32,8 @@ By default history is requested over the latest 300 intervals. Override `history
 
 Optional `onTrade(trade)` records use the existing wallet format: real `wallet`, optional stable `walletId`/avatar, `side:'buy'|'sell'`, time, price, amount and an optional labelled HTTPS source. Do not invent wallet identities from anonymous exchange prints. They feed the existing wallet-marker layer. These callbacks do **not** automatically fire price alerts: a host must explicitly supply tagged live ticks through `setAlertBaseline` / `pushAlertTick`, while excluding history and reconnect replay. The live ETH example already owns that filtering and is unchanged.
 
+Already have a datafeed written for the Charting Library JS API? [Wrap it with `lumen-ohlcv/datafeed-compat`](migrate-datafeed.md).
+
 ## Plugin contract
 
 ```js
