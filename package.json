@@ -59,6 +59,7 @@
       "import": "./dist/direct.dev.mjs",
       "default": "./dist/direct.dev.mjs"
     },
+    "./package.json": "./package.json",
     "./market-providers": {
       "types": "./types/market-providers.d.ts",
       "import": "./lib/market-providers.mjs",
