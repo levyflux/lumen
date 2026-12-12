@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
+import {createRequire} from 'node:module';
 import {mkdtempSync, readFileSync, rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -28,6 +29,7 @@ function declaredValues(path) {
 
 test('public ESM entry names match their value declarations', async () => {
   for (const [subpath, entry] of Object.entries(pkg.exports)) {
+    if (subpath === './package.json') continue;
     assert.ok(entry.types, subpath);
     const specifier = subpath === '.' ? pkg.name : pkg.name + subpath.slice(1);
     if (subpath === './index.html') {
@@ -42,6 +44,12 @@ test('public ESM entry names match their value declarations', async () => {
   assert.equal(icon.stops.length, 3);
   assert.equal(icon.foreground, icon.stops[0]);
   assert.equal(icon.background, icon.stops[2]);
+});
+
+test('package metadata is readable through the exports map', () => {
+  assert.equal(pkg.exports['./package.json'], './package.json');
+  const require = createRequire(import.meta.url);
+  assert.equal(require('lumen-ohlcv/package.json').version, pkg.version);
 });
 
 test('npm package contains every current runtime chunk and excludes stale modules and maps', () => {
@@ -59,7 +67,7 @@ test('npm package contains every current runtime chunk and excludes stale module
     assert.ok(![...paths].some(path => path.endsWith('.map')));
     assert.ok(![...paths].some(path => path.startsWith('dist/.build/')));
     for (const entry of Object.values(pkg.exports)) {
-      for (const target of Object.values(entry)) assert.ok(paths.has(target.slice(2)), target);
+      for (const target of typeof entry === 'string' ? [entry] : Object.values(entry)) assert.ok(paths.has(target.slice(2)), target);
     }
     for (const path of ['LICENSE', 'THIRD_PARTY_NOTICES.txt', 'README.zh-CN.md', 'SECURITY.md', 'docs/getting-started.md', 'docs/hero.png'])
       assert.ok(paths.has(path), path);

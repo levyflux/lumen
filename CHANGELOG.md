@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Export `./package.json` so tools can read `lumen-ohlcv/package.json` without `ERR_PACKAGE_PATH_NOT_EXPORTED`.
+
 ## 0.7.0
 
 First stable release on npm as `lumen-ohlcv`.
