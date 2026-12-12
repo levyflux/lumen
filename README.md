@@ -27,7 +27,7 @@ Recorded ETH/USDC bars and synthetic wallet fills in the local demo. [Desktop vi
 
 ## Why Lumen
 
-- **Fast, lightweight startup.** First mount is ~39.6 KB gzip with a Rust/WASM engine running directly in the browser—no heavy iframe, no server round-trip, and smooth interaction on desktop and mobile.
+- **Fast, lightweight startup.** The direct embed loads about 39.6 KB of gzipped JavaScript for the first chart. It draws candles in the browser without an iframe. The standalone page embeds a small Rust/WASM module for aggregating bars.
 - **100% customizable, zero vendor lock-in.** MIT-licensed full source code you actually own. Customize themes, multi-pane layouts, canvas overlays, custom indicators, plugins, and Pine-compatible scripts without fighting a closed-source iframe or watermark.
 - **Built for real trading & on-chain workflows.** Stream your own OHLCV data, inspect wallet fills and wallet-flow panes alongside 100 built-in indicators, draw levels, replay bars, run local backtests, or place paper orders—all in one surface.
 - **AI-native chart control.** Drive the chart programmatically with typed JSON commands (`chart.exec()`), cross-window `agentBridge`, or a local CLI relay—so AI agents can read state, add indicators, draw levels, run backtests, and capture screenshots out of the box.
@@ -133,7 +133,7 @@ Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. Th
 
 ## Build & run
 
-Install Node.js 22 (22.4 or newer), npm, Python 3 and stable Rust with Cargo and rustup. The build compiles the Rust engine and writes the standalone page, modules and workers to the ignored `dist/` directory.
+Install Node.js 22 (22.4 or newer), npm, Python 3 and stable Rust with Cargo and rustup. The build compiles a small Rust/WASM bar-aggregation module and writes the standalone page, modules and workers to the ignored `dist/` directory.
 
 ```sh
 git clone https://github.com/levyflux/lumen.git

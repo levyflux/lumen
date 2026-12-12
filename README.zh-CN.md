@@ -27,7 +27,7 @@
 
 ## 为什么用 Lumen
 
-- **轻量快开，性能可控。** 首帧仅 ~39.6 KB gzip，Rust/WASM 渲染引擎直接在浏览器运行——无重型 iframe 开销、无需服务端，桌面与移动端都能快速出图、顺滑交互。
+- **轻量启动。** 直接嵌入时，首张图表加载约 39.6 KB 的 JavaScript（gzip 压缩后），在浏览器内绘制 K 线，无需 iframe。独立页面另行内嵌一个小型 Rust/WASM 模块，用于将短周期 K 线聚合为长周期 K 线。
 - **彻底开源，极致自定义。** MIT 协议全源码自主可控，没有闭源黑盒、强制 Logo 或接口限制。主题样式、多窗格布局、自定义 Canvas 叠加层、指标插件与 Pine 风格脚本都能按自己产品流深度定制。
 - **原生覆盖交易与链上场景。** 接入任意自有 OHLCV 数据流，在同一条时间轴上结合 100 个内置指标、钱包逐笔成交标记、资金流副图、画线、K 线回放、本地回测与模拟下单。
 - **AI 原生操控能力。** 内置有类型定义的 JSON 命令接口（`chart.exec()`）、跨窗口 `agentBridge` 与本地 CLI 中继，让 AI Agent 开箱即能读取盘面状态、叠加指标、画线预警、跑回测并截图。
@@ -133,7 +133,7 @@
 
 ## 构建与运行
 
-准备 Node.js 22（22.4 或更新版本）、npm、Python 3，以及带 Cargo 和 rustup 的稳定版 Rust。构建会编译 Rust 引擎，将独立页面、模块和 Worker 写入已忽略的 `dist/` 目录。
+准备 Node.js 22（22.4 或更新版本）、npm、Python 3，以及带 Cargo 和 rustup 的稳定版 Rust。构建会编译一个小型 Rust/WASM K 线聚合模块，并将独立页面、模块和 Worker 写入已忽略的 `dist/` 目录。
 
 ```sh
 git clone https://github.com/levyflux/lumen.git

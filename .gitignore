@@ -33,3 +33,5 @@
 !/tools/*.mjs
 /benchmarks/direct/reference-*/direct.mjs
 /benchmarks/direct/reference-*/index.html
+# Dev capture outputs from tools/dev*-capture.mjs are regenerated locally.
+/docs/dev*.png

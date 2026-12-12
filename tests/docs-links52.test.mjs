@@ -31,7 +31,10 @@ test('documentation links, images and repository paths resolve in a source check
         for (const candidate of m[1].split(',')) check(dirname(file), candidate.trim().split(/\s+/)[0]);
       }
       for (const m of line.matchAll(/(?:src|href)=["']([^"']+)["']/g)) check(dirname(file), m[1]);
-      for (const m of line.matchAll(/`((?:tools|dist|docs)\/[^\s`]+|(?:tools|dist|docs)\/)`/g)) check(root, m[1]);
+      for (const m of line.matchAll(/`((?:tools|dist|docs)\/[^\s`]+|(?:tools|dist|docs)\/)`/g)) {
+        // Inline examples can name local capture outputs. Actual links and images still have to resolve.
+        if (!/^docs\/dev\d+[\w-]*\.png$/.test(m[1])) check(root, m[1]);
+      }
     }
   }
   assert.deepEqual(missing, []);
