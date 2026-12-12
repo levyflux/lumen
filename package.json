@@ -74,6 +74,11 @@
       "import": "./lib/datafeed-compat.mjs",
       "default": "./lib/datafeed-compat.mjs"
     },
+    "./dex": {
+      "types": "./types/dex.d.ts",
+      "import": "./lib/dex.mjs",
+      "default": "./lib/dex.mjs"
+    },
     "./package.json": "./package.json",
     "./market-providers": {
       "types": "./types/market-providers.d.ts",

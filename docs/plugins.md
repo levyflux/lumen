@@ -34,6 +34,8 @@ Optional `onTrade(trade)` records use the existing wallet format: real `wallet`,
 
 Already have a datafeed written for the Charting Library JS API? [Wrap it with `lumen-ohlcv/datafeed-compat`](migrate-datafeed.md).
 
+Charting a DEX pool? [`lumen-ohlcv/dex`](onchain-swaps.md) turns Uniswap V2/V3 `Swap` logs into candles and large-trade markers.
+
 ## Plugin contract
 
 ```js

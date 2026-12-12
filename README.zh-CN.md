@@ -345,7 +345,7 @@ console.table(result.stats);
 
 | 目标 | 文档 |
 | --- | --- |
-| 接入自己的 K 线或行情源 | [第一个图表](docs/getting-started.md) · [行情接口](docs/datafeed.md) · [复用已有的 Charting Library datafeed](docs/migrate-datafeed.md) |
+| 接入自己的 K 线或行情源 | [第一个图表](docs/getting-started.md) · [行情接口](docs/datafeed.md) · [复用已有的 Charting Library datafeed](docs/migrate-datafeed.md) · [用链上 Swap 生成 K 线](docs/onchain-swaps.md) |
 | 添加指标、绘图工具和画布图层 | [指标目录](docs/indicators.md) · [绘图](docs/drawings.md) · [插件](docs/plugins.md) |
 | 查看钱包事件与净流量 | [钱包流与样本来源](docs/wallet-flow.md) |
 | 构建多窗格联动工作区 | [布局](docs/layouts.md) · [图表设置](docs/settings.md) |

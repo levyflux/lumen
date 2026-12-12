@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add `lumen-ohlcv/dex`: decode Uniswap V2/V3 `Swap` logs into candles and large-trade markers, tested against recorded Ethereum mainnet logs. [Guide](docs/onchain-swaps.md)
 - Add an MCP server for the agent example (`examples/agent/mcp.mjs`) with `chart_list_commands`, `chart_get_state`, `chart_exec` and `chart_screenshot`. Read-only by default. [Setup](examples/agent/README.md#mcp-server)
 - Add `lumen-ohlcv/datafeed-compat`: `fromChartingLibraryDatafeed` wraps an existing Charting Library JS API datafeed as a Lumen datafeed. [Guide](docs/migrate-datafeed.md)
 - Add `LumenChart` components for React (`lumen-ohlcv/react`) and Vue (`lumen-ohlcv/vue`) with optional peer dependencies. [React and Vue](docs/getting-started.md#react-and-vue)
