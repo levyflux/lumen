@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add `lumen-ohlcv/datafeed-compat`: `fromChartingLibraryDatafeed` wraps an existing Charting Library JS API datafeed as a Lumen datafeed. [Guide](docs/migrate-datafeed.md)
 - Add `LumenChart` components for React (`lumen-ohlcv/react`) and Vue (`lumen-ohlcv/vue`) with optional peer dependencies. [React and Vue](docs/getting-started.md#react-and-vue)
 
 ## 0.7.1

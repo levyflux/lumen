@@ -344,7 +344,7 @@ This earlier test timed cold first paint with volume and two moving averages. Fo
 
 | To… | Start here |
 | --- | --- |
-| Embed candles from your own bars or datafeed | [First chart](docs/getting-started.md) · [Datafeed contract](docs/datafeed.md) |
+| Embed candles from your own bars or datafeed | [First chart](docs/getting-started.md) · [Datafeed contract](docs/datafeed.md) · [Reuse a Charting Library datafeed](docs/migrate-datafeed.md) |
 | Add indicators, drawings and canvas overlays | [Indicator catalog](docs/indicators.md) · [Drawings](docs/drawings.md) · [Plugins](docs/plugins.md) |
 | Inspect wallet events and net flow | [Wallet flow and sample provenance](docs/wallet-flow.md) |
 | Build a synchronized multi-pane workspace | [Layouts](docs/layouts.md) · [Workspace settings](docs/settings.md) |
