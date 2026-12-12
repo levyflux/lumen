@@ -155,7 +155,7 @@ rustup target add wasm32-unknown-unknown
 npm ci && npm run build && npm test && npm start
 ```
 
-### Build-from-source prompt for Cursor, Codex or Claude Code
+### Build prompt for Cursor, Codex or Claude Code
 
 > Clone https://github.com/levyflux/lumen locally. Check Node, Python, Cargo and the Rust target. If wasm32-unknown-unknown is missing, install it with rustup. Run the locked install, build and tests above. Start the preview and give me the workspace URL and test result. Do not add dependencies or commit `dist/`. If a step fails, report the command and its error.
 

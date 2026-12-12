@@ -155,7 +155,7 @@ rustup target add wasm32-unknown-unknown
 npm ci && npm run build && npm test && npm start
 ```
 
-### 给 Cursor、Codex 或 Claude Code 的源码构建提示词
+### 给 Cursor、Codex 或 Claude Code 的构建提示词
 
 > 在本地克隆 https://github.com/levyflux/lumen 。检查 Node、Python、Cargo 和 Rust target；缺少 wasm32-unknown-unknown 时先用 rustup 安装。按上面的命令安装锁定依赖、构建并测试。启动预览，给我工作区地址和测试结果。不要引入新依赖或提交 `dist/`；如有失败，报告具体命令与错误。
 
