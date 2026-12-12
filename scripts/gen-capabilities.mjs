@@ -49,7 +49,7 @@ export function galleryTiles(c) {
     const name=c.tools[group][0];add('drawing-'+id,en,name,'drawings','drawing',name);
   }
   add('perpetual','BTC perpetual (archived snapshot)','BTC 永续（归档快照）','gallery-scenes','perpetual');
-  add('pine','Pine moving-average script','Pine 均线脚本','gallery-scenes','pine');
+  add('pine','Moving-average script (Lumen Script)','均线脚本（Lumen Script）','gallery-scenes','pine');
   add('wallet','Wallet markers (synthetic trades)','钱包标记（合成交易样本）','gallery-scenes','wallet');
   add('crypto','Crypto workspace (recorded bars)','加密工作区（录制行情）','gallery-scenes','crypto');
   add('dex','DEX pool (archived snapshot)','DEX 池（归档快照）','gallery-scenes','dex');

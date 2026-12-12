@@ -1,0 +1,59 @@
+name: Deploy demo site
+# Publishes the standalone workspace and the offline examples to GitHub Pages.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: rustup target add wasm32-unknown-unknown
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            dist/.build/target
+          key: ${{ runner.os }}-wasm-${{ hashFiles('Cargo.lock') }}
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      # The examples import ../../dist, ../../lib and ../../src, so keep the checkout layout.
+      - name: Assemble site
+        run: |
+          mkdir _site
+          cp -R dist lib src examples docs _site/
+          rm -rf _site/dist/.build
+          find _site/dist -name '*.map' -delete
+          cat > _site/index.html <<'HTML'
+          <!DOCTYPE html>
+          <meta charset="utf-8">
+          <title>Lumen</title>
+          <meta http-equiv="refresh" content="0; url=dist/index.html">
+          <p><a href="dist/index.html">Open the Lumen workspace</a> · <a href="examples/demo/">Recorded demo</a> · <a href="https://github.com/levyflux/lumen">Source</a></p>
+          HTML
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

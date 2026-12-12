@@ -342,7 +342,7 @@ Capture IDs describe scenes to record. The capture manifest lists successful ima
 | drawing-fibonacci | Fibonacci retracement |
 | drawing-rectangle | Rectangle |
 | perpetual | BTC perpetual (archived snapshot) |
-| pine | Pine moving-average script |
+| pine | Moving-average script (Lumen Script) |
 | wallet | Wallet markers (synthetic trades) |
 | crypto | Crypto workspace (recorded bars) |
 | dex | DEX pool (archived snapshot) |

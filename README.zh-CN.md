@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.6.2-rc.52](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.zh-CN.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
+[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.7.0](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.zh-CN.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -12,7 +12,7 @@
 
 <p align="center"><img src="docs/demo/workspace.zh.png" width="960" alt="BTC/USD 图表、钱包成交、24 小时行情列表和可拖动的历史缩略图"></p>
 
-<p align="center"><a href="#quick-start"><strong>快速开始</strong></a> · <a href="#docs"><strong>文档</strong></a> · <a href="#gallery"><strong>图集</strong></a> · <a href="#performance"><strong>性能实测</strong></a></p>
+<p align="center"><a href="https://levyflux.github.io/lumen/"><strong>在线演示</strong></a> · <a href="#quick-start"><strong>快速开始</strong></a> · <a href="#docs"><strong>文档</strong></a> · <a href="#gallery"><strong>图集</strong></a> · <a href="#performance"><strong>性能实测</strong></a></p>
 
 独立工作区展示的是模拟行情和钱包成交。
 
@@ -28,7 +28,7 @@
 ## 为什么用 Lumen
 
 - **轻量启动。** 直接嵌入时，首张图表加载约 39.6 KB 的 JavaScript（gzip 压缩后），在浏览器内绘制 K 线，无需 iframe。独立页面另行内嵌一个小型 Rust/WASM 模块，用于将短周期 K 线聚合为长周期 K 线。
-- **彻底开源，极致自定义。** MIT 协议全源码自主可控，没有闭源黑盒、强制 Logo 或接口限制。主题样式、多窗格布局、自定义 Canvas 叠加层、指标插件与 Pine 风格脚本都能按自己产品流深度定制。
+- **彻底开源，极致自定义。** MIT 协议全源码自主可控，没有闭源黑盒、强制 Logo 或接口限制。主题样式、多窗格布局、自定义 Canvas 叠加层、指标插件与 Lumen Script 脚本（可导入 Pine Script® 语法子集）都能按自己产品流深度定制。
 - **原生覆盖交易与链上场景。** 接入任意自有 OHLCV 数据流，在同一条时间轴上结合 100 个内置指标、钱包逐笔成交标记、资金流副图、画线、K 线回放、本地回测与模拟下单。
 - **AI 原生操控能力。** 内置有类型定义的 JSON 命令接口（`chart.exec()`）、跨窗口 `agentBridge` 与本地 CLI 中继，让 AI Agent 开箱即能读取盘面状态、叠加指标、画线预警、跑回测并截图。
 
@@ -57,7 +57,7 @@
 </table>
 
 <details>
-<summary>展开其余 20 个场景 · RSI、MACD、布局、绘图、Pine 与模拟交易</summary>
+<summary>展开其余 20 个场景 · RSI、MACD、布局、绘图、脚本与模拟交易</summary>
 
 钱包成交为合成样本，DEX 与永续合约使用历史快照，外汇与股票设置面板使用离线样本。
 
@@ -80,7 +80,7 @@
 <tr>
 <td><a href="docs/chart-types.zh-CN.md#drawings"><img src="docs/gallery/gallery-drawing-rectangle.zh.png" width="240" alt=""><br>矩形</a></td>
 <td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-perpetual.zh.png" width="240" alt=""><br>BTC 永续（归档快照）</a></td>
-<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-pine.zh.png" width="240" alt=""><br>Pine 均线脚本</a></td>
+<td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-pine.zh.png" width="240" alt=""><br>均线脚本（Lumen Script）</a></td>
 </tr>
 <tr>
 <td><a href="docs/chart-types.zh-CN.md#gallery-scenes"><img src="docs/gallery/gallery-wallet.zh.png" width="240" alt=""><br>钱包标记（合成交易样本）</a></td>
@@ -336,15 +336,17 @@ console.table(result.stats);
 | 查看钱包事件与净流量 | [钱包流与样本来源](docs/wallet-flow.md) |
 | 构建多窗格联动工作区 | [布局](docs/layouts.md) · [图表设置](docs/settings.md) |
 | 回放、回测或模拟交易 | [回放](docs/replay.md) · [回测](docs/backtest.md) · [模拟交易](docs/paper-trading.md) |
-| 导入脚本、行情文件或配置服务商 | [Pine 兼容范围](docs/pine-compat.md) · [行情源配置](docs/market-providers.md) |
+| 导入脚本、行情文件或配置服务商 | [Pine Script® 语法兼容范围](docs/pine-compat.md) · [行情源配置](docs/market-providers.md) |
 
 ## 使用限制与语言
 
-Pine 兼容子集的 56 个原创样例中，51 个通过、2 个近似运行、3 个不支持。提醒依赖页面保持打开并收到行情，模拟交易不会向券商下单。实时覆盖取决于宿主行情源与用户权限。[Pine 范围](docs/pine-compat.md) · [提醒条件](docs/alerts.md)
+Lumen Script 对 Pine Script® 语法子集的 56 个原创样例中，51 个通过、2 个近似运行、3 个不支持。提醒依赖页面保持打开并收到行情，模拟交易不会向券商下单。实时覆盖取决于宿主行情源与用户权限。[脚本兼容范围](docs/pine-compat.md) · [提醒条件](docs/alerts.md)
 
 图表设置支持即时切换中文和英文。品种名、用户注释与行情源的诊断信息保留原文。[工作区语言](docs/i18n.zh-CN.md)
 
 [所有示例与联网条件](docs/getting-started.md#example-directory) · [API](docs/api.md) · [触屏操作](docs/mobile.md) · [贡献指南](CONTRIBUTING.md) · [安全报告](SECURITY.md) · [MIT 许可证](LICENSE)
+
+<sub>TradingView、Lightweight Charts 与 Pine Script 是 TradingView, Inc. 的商标。Lumen 是独立项目，与 TradingView 无隶属或背书关系。</sub>
 
 [ci-badge]: https://github.com/levyflux/lumen/actions/workflows/check.yml/badge.svg
 [ci-run]: https://github.com/levyflux/lumen/actions/workflows/check.yml

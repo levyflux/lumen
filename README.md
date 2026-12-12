@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.6.2-rc.52](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
+[![CI][ci-badge]][ci-run] [![MIT](docs/badges/license.svg)](LICENSE) [![0.7.0](docs/badges/version.svg)](CHANGELOG.md) [![First mount ≈ 39.6 KB gzip](docs/badges/size.svg)](tools/first-chart-bytes.mjs) [![100 indicators](docs/badges/indicators.svg)](docs/chart-types.md) [![Zero server](docs/badges/server.svg)](docs/getting-started.md)
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -12,7 +12,7 @@
 
 <p align="center"><img src="docs/demo/workspace.en.png" width="960" alt="BTC/USD with wallet trades, a 24-hour watchlist and a draggable history strip"></p>
 
-<p align="center"><a href="#quick-start"><strong>Quick start</strong></a> · <a href="#docs"><strong>Docs</strong></a> · <a href="#gallery"><strong>Gallery</strong></a> · <a href="#performance"><strong>Benchmarks</strong></a></p>
+<p align="center"><a href="https://levyflux.github.io/lumen/"><strong>Live demo</strong></a> · <a href="#quick-start"><strong>Quick start</strong></a> · <a href="#docs"><strong>Docs</strong></a> · <a href="#gallery"><strong>Gallery</strong></a> · <a href="#performance"><strong>Benchmarks</strong></a></p>
 
 The standalone workspace uses simulated prices and wallet trades.
 
@@ -28,7 +28,7 @@ Recorded ETH/USDC bars and synthetic wallet fills in the local demo. [Desktop vi
 ## Why Lumen
 
 - **Fast, lightweight startup.** The direct embed loads about 39.6 KB of gzipped JavaScript for the first chart. It draws candles in the browser without an iframe. The standalone page embeds a small Rust/WASM module for aggregating bars.
-- **100% customizable, zero vendor lock-in.** MIT-licensed full source code you actually own. Customize themes, multi-pane layouts, canvas overlays, custom indicators, plugins, and Pine-compatible scripts without fighting a closed-source iframe or watermark.
+- **100% customizable, zero vendor lock-in.** MIT-licensed full source code you actually own. Customize themes, multi-pane layouts, canvas overlays, custom indicators, plugins, and Lumen Script (which imports a subset of Pine Script® syntax) without fighting a closed-source iframe or watermark.
 - **Built for real trading & on-chain workflows.** Stream your own OHLCV data, inspect wallet fills and wallet-flow panes alongside 100 built-in indicators, draw levels, replay bars, run local backtests, or place paper orders—all in one surface.
 - **AI-native chart control.** Drive the chart programmatically with typed JSON commands (`chart.exec()`), cross-window `agentBridge`, or a local CLI relay—so AI agents can read state, add indicators, draw levels, run backtests, and capture screenshots out of the box.
 
@@ -57,7 +57,7 @@ Six ways to read price, followed by three overlays on the same recorded market. 
 </table>
 
 <details>
-<summary>20 more scenes · RSI, MACD, layouts, drawing tools, Pine and paper trading</summary>
+<summary>20 more scenes · RSI, MACD, layouts, drawing tools, scripting and paper trading</summary>
 
 Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. The forex and stock tiles show provider settings with offline fixtures.
 
@@ -80,7 +80,7 @@ Wallet trades are synthetic. DEX and perpetual charts use archived snapshots. Th
 <tr>
 <td><a href="docs/chart-types.md#drawings"><img src="docs/gallery/gallery-drawing-rectangle.en.png" width="240" alt=""><br>Rectangle</a></td>
 <td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-perpetual.en.png" width="240" alt=""><br>BTC perpetual (archived snapshot)</a></td>
-<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-pine.en.png" width="240" alt=""><br>Pine moving-average script</a></td>
+<td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-pine.en.png" width="240" alt=""><br>Moving-average script (Lumen Script)</a></td>
 </tr>
 <tr>
 <td><a href="docs/chart-types.md#gallery-scenes"><img src="docs/gallery/gallery-wallet.en.png" width="240" alt=""><br>Wallet markers (synthetic trades)</a></td>
@@ -336,15 +336,17 @@ This earlier test timed cold first paint with volume and two moving averages. Fo
 | Inspect wallet events and net flow | [Wallet flow and sample provenance](docs/wallet-flow.md) |
 | Build a synchronized multi-pane workspace | [Layouts](docs/layouts.md) · [Workspace settings](docs/settings.md) |
 | Replay bars, backtest or paper trade | [Replay](docs/replay.md) · [Backtesting](docs/backtest.md) · [Paper trading](docs/paper-trading.md) |
-| Import scripts, files or provider feeds | [Pine compatibility](docs/pine-compat.md) · [Market providers](docs/market-providers.md) |
+| Import scripts, files or provider feeds | [Pine Script® syntax compatibility](docs/pine-compat.md) · [Market providers](docs/market-providers.md) |
 
 ## Limits and language
 
-The Pine-compatible subset passes 51 of 56 original fixtures. Two run with approximations and three are unsupported. Alerts require an open page and incoming data. Paper trades do not place broker orders. Live market coverage depends on the host feed and provider permissions. [Pine scope](docs/pine-compat.md) · [Alert delivery](docs/alerts.md)
+Lumen Script's Pine Script® syntax subset passes 51 of 56 original fixtures. Two run with approximations and three are unsupported. Alerts require an open page and incoming data. Paper trades do not place broker orders. Live market coverage depends on the host feed and provider permissions. [Script compatibility scope](docs/pine-compat.md) · [Alert delivery](docs/alerts.md)
 
 Chart settings let you switch between English and Chinese without reloading. Symbols, user annotations and provider diagnostics retain their original text. [Workspace language](docs/i18n.md)
 
 [Example directory and network requirements](docs/getting-started.md#example-directory) · [API](docs/api.md) · [Mobile controls](docs/mobile.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+
+<sub>TradingView, Lightweight Charts and Pine Script are trademarks of TradingView, Inc. Lumen is an independent project and is not affiliated with or endorsed by TradingView.</sub>
 
 [ci-badge]: https://github.com/levyflux/lumen/actions/workflows/check.yml/badge.svg
 [ci-run]: https://github.com/levyflux/lumen/actions/workflows/check.yml

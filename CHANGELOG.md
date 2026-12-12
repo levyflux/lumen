@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.7.0
+
+First stable release on npm as `lumen-ohlcv`.
+
+- Add chart quick search (`⌘K` / `Ctrl+K`), price focus and a draggable history navigator to the standalone workspace.
+- Name the scripting feature Lumen Script. It imports a subset of Pine Script® syntax; both READMEs and the compatibility page note that Lumen is independent of TradingView.
+- Describe the Rust/WASM module accurately: it aggregates bars for the standalone page; the first-mount chart is plain JavaScript.
+- Slim the npm package to runtime files, types and docs. Build-only files (`Cargo.*`, `build.py`, `scripts/`, `examples/`) are no longer published.
+- Stop tracking generated dev captures (`docs/dev*.png`); the capture tools write them locally.
+- Add guidelines for third-party data plugins to CONTRIBUTING.
+
 ## 0.6.2-rc.52
 
 - Stabilize the compact drawing toolbar on touch screens. Place controls on whole CSS pixels and apply sheet height corrections only to the canvas size that produced the price measurement.
