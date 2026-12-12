@@ -59,11 +59,33 @@
       "import": "./dist/direct.dev.mjs",
       "default": "./dist/direct.dev.mjs"
     },
+    "./react": {
+      "types": "./types/react.d.ts",
+      "import": "./lib/react.mjs",
+      "default": "./lib/react.mjs"
+    },
+    "./vue": {
+      "types": "./types/vue.d.ts",
+      "import": "./lib/vue.mjs",
+      "default": "./lib/vue.mjs"
+    },
     "./package.json": "./package.json",
     "./market-providers": {
       "types": "./types/market-providers.d.ts",
       "import": "./lib/market-providers.mjs",
       "default": "./lib/market-providers.mjs"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
     }
   },
   "files": [
@@ -103,11 +125,13 @@
   },
   "devDependencies": {
     "@d3fc/d3fc-shape": "6.0.1",
-    "d3-path": "3.1.0",
     "d3-array": "3.2.5",
+    "d3-path": "3.1.0",
     "d3-time": "3.1.1",
     "esbuild": "0.28.2",
-    "playwright": "1.60.0"
+    "playwright": "1.60.0",
+    "react": "19.3.1",
+    "vue": "3.5.47"
   },
   "types": "./types/lumen.d.ts"
 }

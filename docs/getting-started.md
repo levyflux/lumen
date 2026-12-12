@@ -34,6 +34,32 @@ In a page served from the package root, include this complete fragment. The time
 
 Use the named `Chart` export from `lumen-ohlcv/chart` in a package-based host. Call `chart.destroy()` when the host removes the component. [API entries and lifecycle](api.md)
 
+## React and Vue
+
+`lumen-ohlcv/react` and `lumen-ohlcv/vue` export a `LumenChart` component. React 18+ or Vue 3.3+ is an optional peer dependency; install the one your app uses.
+
+```jsx
+import {LumenChart} from 'lumen-ohlcv/react';
+
+<LumenChart data={bars} title="ETH / USDC" theme="dark" height={360}
+  options={{intervalMs: 60_000}} ref={chartRef} onReady={chart => chart.indicators.add('EMA')} />
+```
+
+```vue
+<script setup>
+import {LumenChart} from 'lumen-ohlcv/vue';
+</script>
+<template>
+  <LumenChart :data="bars" title="ETH / USDC" theme="dark" :height="360"
+    :options="{intervalMs: 60_000}" ref="chart" @ready="onReady" />
+</template>
+```
+
+- Replacing `data` calls `setData`. The view is kept when only the bars change and reset when `title` changes. For live ticks, call `update(bar)` on the chart instance instead of rebuilding the array.
+- `trades` and `theme` update in place. `options` and `height` are read at mount; change the component key to remount with new ones.
+- The React ref is the `Chart` instance. The Vue component ref exposes `chart`, a shallow ref to the same instance.
+- The chart is destroyed when the component unmounts.
+
 ## Example directory
 
 Paths are relative to the extracted project. The chart needs no backend. Some examples explicitly use a provider or an example service.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add `LumenChart` components for React (`lumen-ohlcv/react`) and Vue (`lumen-ohlcv/vue`) with optional peer dependencies. [React and Vue](docs/getting-started.md#react-and-vue)
+
 ## 0.7.1
 
 - Export `./package.json` so tools can read `lumen-ohlcv/package.json` without `ERR_PACKAGE_PATH_NOT_EXPORTED`.
